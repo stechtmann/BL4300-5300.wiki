@@ -5,7 +5,8 @@
 - Overview of databases
 - Importance of BASH scripts
 - Key parts of a BASH script
-- Accessing databases from the command line (E-utilities)
+- Accessing databases from the command line (E-utilities)  
+- Running custom scripts
 
 # In class assignment
 *Part 1*  
