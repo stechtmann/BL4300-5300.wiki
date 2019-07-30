@@ -1,1 +1,1 @@
-Week 1
+[Weekly Assignment 1](https://github.com/stechtmann/BL4300-5300/wiki/Weekly-Assignment-1)
