@@ -10,6 +10,7 @@
 # In class assignments
 *Part 1 - Web application*  
 - BLAST Accession number XXXX against the RefSeq database  
+- Post the top hit including e-value, bit-score, percent identity, and percent similarity.
 
 *Part 2 - Command line*
 - Download the genbank file for *D. melanogaster*
