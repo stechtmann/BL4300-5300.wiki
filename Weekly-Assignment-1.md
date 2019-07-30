@@ -1,5 +1,5 @@
 **Part 1**  
-In groups of two or three choose one of the following commands and prepare an example activity to show the class.Y ou will need to explain the tool, why you would use it, and when you would want to use it.  As part of this demonstrate this tool to the class using filters.fasta.  You should not use powerpoint for this, just the command line or whiteboard 
+In groups of two or three choose one of the following commands and prepare an example activity to show the class.Y ou will need to explain the tool, why you would use it, and when you would want to use it.  As part of this demonstrate this tool to the class using `filters.fasta`.  You should not use powerpoint for this, just the command line or whiteboard 
 1. `find`  
 1. `cat`  
 1. `head, tail, less`  
@@ -12,6 +12,6 @@ In groups of two or three choose one of the following commands and prepare an ex
 1. piping
 
 **Part 2**  
-- Create a set of four piped commands that use at least two of the unix filters per command to manipulate WA1.fasta.  
+- Create a set of four piped commands that use at least two of the unix filters per command to manipulate `WA1.fasta`.  
 - Create a `.md` file on your github page that documents the commands and the purpose as well as the input and expected output.  
 - Make a tab delimited README file in ~/BL4300_5300/week2/README on Colossus that contains each of the names of the files in the week2 directory, a tab over, and a brief description of the contents.
