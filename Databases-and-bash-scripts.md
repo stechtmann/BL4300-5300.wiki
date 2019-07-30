@@ -2,7 +2,8 @@
 
 # Class notes  
 - FAIR data
-- Overview of databases
+- Overview of databases and accession numbers  
+- Types of sequencing data available from NCBI
 - Accessing databases from the command line (E-utilities)  
 - Anatomy of key data files from NCBI
 
