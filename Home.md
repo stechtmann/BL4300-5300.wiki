@@ -9,6 +9,6 @@ This is the jumping off point for BL4300-5300
 # Introduction to the Command Line and Linux
 [Introduction](https://github.com/stechtmann/BL4300-5300/wiki/Introduction)  
 [Reproducible Research and Github](https://github.com/stechtmann/BL4300-5300/wiki/Reproducible-Research-and-Github)  
-[Basic Unix Commands](https://github.com/stechtmann/BL4300-5300/wiki/Basic-Unix-Commands-1)
+[Basic Unix Commands](https://github.com/stechtmann/BL4300-5300/wiki/Basic-Unix-Commands-1)  
 [More Unix Commands](https://github.com/stechtmann/BL4300-5300/wiki/More-Unix-Commands)  
 # Accessing Data
