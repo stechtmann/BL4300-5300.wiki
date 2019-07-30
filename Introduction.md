@@ -19,4 +19,4 @@ The primary assessment tools for this class will be through the following
 5) Class participation
 
 # Syllabus 
-See the syllabus for more information about the class schedule and information regarding the course.
+See the Syllabus for more information about the class schedule and information regarding the course.
