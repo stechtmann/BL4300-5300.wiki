@@ -3,17 +3,15 @@
 # Class notes  
 - FAIR data
 - Overview of databases
-- Importance of BASH scripts
-- Key parts of a BASH script
 - Accessing databases from the command line (E-utilities)  
-- Running custom scripts
+- Anatomy of key data files from NCBI
 
 # In class assignment
 *Part 1*  
-- Write a BASH script to do the following:
-  - Download a multi-fasta for a set of accession numbers  
-  - Count the lines in the fasta file  
-  - print the names of the sequences into a new file
+- Download the genbank file *H influenzae* genome from NCBI using E-utilites package
 
 *Part 2*
-- For loop exercise
+- Extract the taxonomy for the list of accession numbers found at XXX.  
+
+*Part 3*
+-  Use E-utilities to determine how many papers Dr. Techtmann has published.
