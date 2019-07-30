@@ -12,3 +12,7 @@ Optional reading
 
 # In Class exercise 
 Good practices for bioinformatics and genomic analysis involves reproducible research.  This starts with having well documented code.  In the lab you have a lab notebook in which you record every step in your protocol and workflow so that others can repeat your experiment.  How do you do this when your workflow is all on a computer? 
+
+```markdown
+example.py test test
+```
