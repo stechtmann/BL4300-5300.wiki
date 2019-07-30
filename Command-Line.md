@@ -1,6 +1,7 @@
-# Pre-class reading
+# Pre-class reading  
 [Software carpentry Unix shell introduction ](https://v4.software-carpentry.org/shell/index.html)  
   - Introduction, Files and Directories, Creating and deleting  
+
 [Ten simple rules for biologists learning to program ](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005871)
 
 Optional reading  
