@@ -13,8 +13,8 @@ Good practices for bioinformatics and genomic analysis involves reproducible res
 
 Markdown is a very useful to comment your code and create formatted text files that can be shared and used to make reproducible code that can be shared with others.
 
-Navigate to [github](https://github.com/)  
-Sign up for an account or log in if you already have one.  
+1. Navigate to [github](https://github.com/)  
+1. Sign up for an account or log in if you already have one.  
 
 *Exercise Part 1*  
 - Edit the README.md file.
@@ -23,8 +23,12 @@ Sign up for an account or log in if you already have one.
   - Scroll to the bottom of the page.
   - Under the "Commit changes" section  write a brief description of what you did.  
   - In the text box below write a more detailed description of what you've done.  
-  - Press the green commit changes button.
+  - Press the green commit changes button.  
 
-```markdown
-example.py test test
-```
+*Exercise Part 2*  
+- Send your instructions to a partner
+- Have them follow the instructions
+- Revise your instructions based on your partners success or failures
+- Commit your changes
+
+*Report back to the class*
