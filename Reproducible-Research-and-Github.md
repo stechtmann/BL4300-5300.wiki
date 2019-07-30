@@ -7,6 +7,10 @@
 [Identifying and Overcoming Threats to Reproducibility, Replicability, Robustness, and Generalizability in Microbiome Research ](https://mbio.asm.org/content/9/3/e00525-18)
 
 # Class notes
+* Discussion of what is reproducible research and why is it important.  
+* What is the command line and why do we use it?  
+* What is markdown?  
+* Why use github?  
 
 # In Class exercise 
 Good practices for bioinformatics and genomic analysis involves reproducible research.  This starts with having well documented code.  In the lab you have a lab notebook in which you record every step in your protocol and workflow so that others can repeat your experiment.  How do you do this when your workflow is all on a computer? 
