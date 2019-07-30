@@ -9,6 +9,7 @@
 # Class notes
 * Discussion of what is reproducible research and why is it important.  
 * What is the command line and why do we use it?  
+* What is a README  
 * What is markdown?  
 * Why use github?  
 
