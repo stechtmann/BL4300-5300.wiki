@@ -18,4 +18,24 @@ This is the jumping off point for BL4300-5300
 [Alignments](https://github.com/stechtmann/BL4300-5300/wiki/Alignments)  
 [BLAST](https://github.com/stechtmann/BL4300-5300/wiki/BLAST)
 
-# Genome Sequence Analysis  
+# Genome Sequence Analysis 
+**Sequencing and QA/QC**  
+[Genome Sequencing]  
+[Fastq quality filtering]  
+**Reference Based Genome Assemblies**  
+[Mapping reads to a reference]  
+[Variant Identification]  
+***De novo* Genome Assemblies**  
+[*De novo* Assemblies 1 - De Bruijn Graphs]  
+[*De novo* Assemblies 2 - Prokaryotes versus Eukaryotes]  
+[*De novo* Assemblies 3 - Dealing with heterozygosity?]  
+**Genome Annotation**  
+[Genome Annotation 1 - Prokaryotes]  
+[Genome Annotation 2 - Eukaryotes]  
+[Assigning Function 1 - BLAST and HMMs]  
+[Assigning Function 2 - KEGG and GO]  
+
+# Genome Scale Metabolic Modeling  
+# Gene Expression  
+# Microbiomics  
+# Metagenomics  
