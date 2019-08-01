@@ -1,4 +1,5 @@
 # Pre class reading
+[bowtie2 paper](https://www.nature.com/articles/nmeth.19230)
 
 # Class Notes
 - Review of Alignments
