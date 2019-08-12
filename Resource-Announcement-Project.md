@@ -22,14 +22,14 @@ Two people will be using the same dataset.  Please sign up for the dataset of ch
 [Resource announcement signup sheet](https://docs.google.com/spreadsheets/d/1vwm1s-4wR0ha4o4fAiGu8lUBnOlwmQZxzdddz7g6g1s/edit?usp=sharing)
 
 # Approximate timeline  
-Sign up - 9/16/19  
-Set up project repository - 9/23/19  
-QA/QC of data -  9/30/19  
-Assembly of data - 10/7/19  
-Annotation of data - 10/14/19  
-Analysis of data - 10/21/19  
-Deposit data - 10/21/19  
-Finish report - 10/28/19  
+Sign up - **9/16/19**  
+Set up project repository - **9/23/19**  
+QA/QC of data -  **9/30/19**  
+Assembly of data - **10/7/19**  
+Annotation of data - **10/14/19**  
+Analysis of data - **10/21/19**  
+Deposit data - **10/21/19**  
+Finish report - **11/1/19**  
 
 # SRA Resources
 [SRA Home](https://www.ncbi.nlm.nih.gov/sra)  
