@@ -29,7 +29,7 @@ Assembly of data - **10/7/19**
 Annotation of data - **10/14/19**  
 Analysis of data - **10/21/19**  
 Deposit data - **10/21/19**  
-Finish report - **11/1/19**  
+Finish report - **11/4/19**  
 
 # SRA Resources
 [SRA Home](https://www.ncbi.nlm.nih.gov/sra)  
