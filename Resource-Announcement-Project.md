@@ -18,7 +18,7 @@ You will find the raw data for your project.  There should be three files that s
 [Resource announcement datasets](https://drive.google.com/drive/u/1/folders/1QCLWxp2yEifANjFKIhOxlKKCUsH1Tas7)
 
 # Sign up sheet
-Two people will be using the same dataset.  Please sign up for the dataset of choice by XX/XX/XXXX  
+Two people will be using the same dataset.  Please sign up for the dataset of choice by 9/16/2019  
 [Resource announcement signup sheet](https://docs.google.com/spreadsheets/d/1vwm1s-4wR0ha4o4fAiGu8lUBnOlwmQZxzdddz7g6g1s/edit?usp=sharing)
 
 # Approximate timeline  
