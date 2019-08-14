@@ -1,0 +1,16 @@
+# Get the data
+1. Download the assembly for *Carboxydothermus hydrogenoformans* Z2901 from NCBI using the NCBI E-utilities
+1. Download the raw sequencing reads for *Carboxydothermus hydrogenoformans* DSMZ and *Carboxydothermus ferrireducens*
+
+# Map reads to the reference.
+1. Use bowtie2 or hisat2 to map the raw sequencing reads to the reference (Z2901).
+
+# Extracting information from the mapped reads
+1. Use `samtools` to answer the following questions
+  - What percentage of the reads mapped to the reference genome?
+  - What percentage of reads did not map to the reference genome  
+2. Use `samtools` to create a consensus `.fasta` file for the assembled genome
+  -  How many contigs are there in the reference-based assembly
+3. Identify variants
+  - Determine the number of SNPs between *C. hydrogenoformans* Z2901 and *C. hydrogenoformans* DSMZ
+  - Determine the number of SNPs between *C. hydrogenoformans* Z2901 and *C. ferrireducens*
