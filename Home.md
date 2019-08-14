@@ -37,7 +37,7 @@ This is the jumping off point for BL4300-5300
 [Assigning Function 2 - KEGG and GO]  
 
 # Genome Scale Metabolic Modeling  
-[Genome Scale Metabolic Modeling 1]
+[Genome Scale Metabolic Modeling 1]  
 [Genome Scale Metabolic Modeling 2]
 # Gene Expression  
 [Overview]  
