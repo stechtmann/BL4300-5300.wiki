@@ -1,1 +1,0 @@
-Download and manipulate a genome and genbank file
