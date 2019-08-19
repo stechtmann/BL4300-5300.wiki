@@ -1,5 +1,5 @@
 **Part 1**  
-In groups of two or three choose one of the following commands and prepare an example activity to show the class.Y ou will need to explain the tool, why you would use it, and when you would want to use it.  As part of this demonstrate this tool to the class using `filters.fasta`.  You should not use powerpoint for this, just the command line or whiteboard 
+In groups of two or three choose one of the following commands and prepare an example activity to show the class. You will need to explain the tool, why you would use it, and when you would want to use it.  As part of this presentation demonstrate this tool to the class using `filters.fasta`.  You should **not** use powerpoint for this, just the command line or whiteboard.  Each group will have four minutes to present to the class.
 1. `find`  
 1. `cat`  
 1. `head, tail, less`  
