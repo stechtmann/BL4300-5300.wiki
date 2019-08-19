@@ -4,6 +4,7 @@ For the secure shell section only watch the video to ~6:20.
 
 # Class notes
 * Remotely logging onto a server.
+  - [MTU remote login instructions](https://michigantechit.teamdynamix.com/TDClient/KB/ArticleDet?ID=53584)
 * Paths.
 * Creating files and directories.
 * Text editors.  
