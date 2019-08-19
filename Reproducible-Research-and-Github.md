@@ -6,6 +6,11 @@
 **Optional reading**  
 [Ten simple rules for biologists learning to program ](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005871)  
 
+# Pre-class assignment
+Set up an account on github
+  - Navigate to [github](https://github.com/)
+  - sign up for an account
+
 # Class notes
 * Discussion of what is reproducible research and why is it important.  
 * What is the command line and why do we use it?  
