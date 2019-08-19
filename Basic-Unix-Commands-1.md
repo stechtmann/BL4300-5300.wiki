@@ -1,9 +1,12 @@
 # Pre-class reading
+[Software Carpentries Unix Shell - Sections on Pipes and Filters and the secure shell](https://v4.software-carpentry.org/shell/index.html)  
+For the secure shell section only watch the video to ~6:20.  
 
 # Class notes
 * Remotely logging onto a server.
 * Paths.
 * Creating files and directories.
+* Text editors.  
 * Navigating through directory structure.
 
 # In class assignment
