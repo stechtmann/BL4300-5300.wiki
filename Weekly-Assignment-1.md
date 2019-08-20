@@ -12,6 +12,6 @@ In groups of two or three choose one of the following commands and prepare an ex
 1. piping
 
 **Part 2**  
-- Create a set of four piped commands that use at least two of the unix filters per command to manipulate [`WA1.fasta`](https://github.com/stechtmann/BL4300-5300/blob/master/data/Weekly_Assignment_data/WA1.fasta).  
+- Create a set of four piped commands that use at least two of the unix filters per command to manipulate `WA1.fasta`in the [Weekly Assignments data folder](https://github.com/stechtmann/BL4300-5300/tree/master/data/Weekly_Assignment_data).    
 - Create a `.md` file on your github page that documents the commands and the purpose as well as the input and expected output.  
 - Make a tab delimited README file in `~/BL4300_5300/week1/README` on Colossus that contains each of the names of the files in the week2 directory, a tab over, and a brief description of the contents.
