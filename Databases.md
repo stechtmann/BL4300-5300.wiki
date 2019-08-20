@@ -12,10 +12,26 @@
 
 # In class assignment
 *Part 1*  
-- Download the genbank file *H influenzae* genome from NCBI using E-utilites package
+- Download the genbank file *H influenzae* (Accession Number: LNKQ01000001) genome from NCBI using E-utilites package
+  - **Important command efetch - this will find and download data**  
 
 *Part 2*
-- Extract the taxonomy for the list of accession numbers found at XXX.  
+-  Use E-utilities to determine how many papers Dr. Techtmann has published.
+  - **Important command esearch - this will search for a query and return important summary stats**
+
 
 *Part 3*
--  Use E-utilities to determine how many papers Dr. Techtmann has published.
+- Use a series of piped commands to extract the taxonomy (Lineage) for the following list of protein accession numbers.  
+  - WP_144390887.1  
+  - YP_001087193.1  
+  - WP_002599547.1  
+  - WP_130005424.1  
+  - WP_052886798.1  
+  - WP_088857273.1  
+  - WP_048196754.1  
+
+**Important commands**
+  - **esearch - to find the entries**  
+  - **elink - to connect protein database to taxonomy database**  
+  - **efetch - to collect the taxonomic information (this is more than you need)**  
+  - **xtract - to just collect the Lineage information**  
