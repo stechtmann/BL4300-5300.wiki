@@ -1,4 +1,4 @@
-**Part 1**  (7 points)
+**Part 1**  (7 points)  
 In groups of two or three choose one of the following commands and prepare an example activity to show the class. You will need to explain the tool, why you would use it, and when you would want to use it.  You should **not** use powerpoint for this, just the command line or whiteboard.  Each group will have four minutes to present to the class.
 1. `find`  
 1. `cat`  
