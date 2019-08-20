@@ -1,10 +1,9 @@
 # Pre class reading
 
 # Class notes  
-- Importance of BASH scripts  
-- Key parts of a BASH script  
+- Anatomy of key data types from NCBI  
 - Running custom scripts.
-- For loops and if statements  
+- For loops and if statements (If there is time)  
 
 # In class assignments  
 
