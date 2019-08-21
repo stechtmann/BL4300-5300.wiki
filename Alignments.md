@@ -14,15 +14,23 @@
 # In-class Assignment
 
 *Part 1 - Needleman-Wunsch*
-- Download the 
-- Upload them into the [Needle](https://www.ebi.ac.uk/Tools/psa/emboss_needle/) web application on EBI.
-- Perform a pairwise alignment
+- using the [hemoglobin.fasta](https://github.com/stechtmann/BL4300-5300/blob/master/data/In_class/hemoglobin.fasta) file determine the relatedness of the human hemoglobin to the other hemoglobin homologus
+- use the [Needle](https://www.ebi.ac.uk/Tools/psa/emboss_needle/) web application on EBI.
+- Perform a pairwise alignment for homo sapiens versus all of the others.  
+- Record the following for each of the pairwise alignments
+  - score   
+  - percent  
+  - identity
 
 *Part 2 - Smith-Waterman*
 - Use the same two sequences in the [Water](https://www.ebi.ac.uk/Tools/psa/emboss_water/) web application to perform a local alignment
-- What are the differences?
+- Perform a pairwise alignment for homo sapiens versus all of the others.  
+- Record the following for each of the pairwise alignments
+  - score   
+  - percent  
+  - identity
 
 *Part 3 - Multiple sequence alignment*
-- Download the multi-fasta file XXX
+- Using the multi-fasta file [CPN.fasta](https://github.com/stechtmann/BL4300-5300/blob/master/data/In_class/CPN.fasta)
 - Upload this file into the [MUSCLE](https://www.ebi.ac.uk/Tools/msa/muscle/) web application and perform a multiple sequence alignment.
 - Identify blocks of conservation.
