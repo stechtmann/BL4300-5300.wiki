@@ -9,13 +9,61 @@
 - For loops and if statements (If there is time)  
 
 # In class assignments
+Start by moving into the `in_class_assignment` directory and creating a directory for handing_sequence_data
+
 ## Part 1 - Download a genbank file for the genome for the chromosome 4 of *Arabidopsis thaliana* (CP002687.1) using efetch.  
 
+1. To start off we are going to use the commands we learned last class to download the genbank file for chromosome 4 of *Arabidopsis thaliana* (CP002687.1)  
+1. To do this we will use efetch.  
+
+`efetch -db=nucleotide -id=CP002687.1 –format=gb>A.thaliana_ch4.gbk`
+
 ## Part 2 - Use the custom script `genbank_to_fasta.py` to convert the `genbank` file to a `fasta`.  
+1. Next we will download a custom script to convert the genbank file into a fasta file of protein sequences.  To do this we will use the wget command which can be used to download files from a url.
+
+`wget https://rocaplab.ocean.washington.edu/files/genbank_to_fasta_v1.2.zip`
+
+1. This is a zipped file, so we must first unzip the file.  
+
+`unzip genbank_to_fasta_v1.2.zip`
+
+1. This creates a directory with two files in the director
+   1. The python script.
+   1. A readme with information about the script.
+
+1. Change directory into the `genbank_to_fasta_v1.2` directory.
+
+`cd genbank_to_fasta_v1.2`
+
+1. Move the `genbank_to_fasta.py` script to the handeling_sequence_data directory.
+
+`mv genbank_to_fasta.py ..`
+
+1. Now we will run the script to convert the `A.thaliana_ch4.gbk` file to a fasta called `A.thaliana_ch4.fasta`
+
+`python genbank_to_fasta.py -i A.thaliana_ch4.gbk -o A.thaliana_ch4.fasta`
 
 ## Part 3 for loops and bash scripting 
-1. Download a tarred object from git site
+
+We will now use for loops to process a large number of `.fasta`. files.  The goal of this will be to change the names of a large number of files.
+
+1. Download a tarred object from git site.
+Download a tarred object of a directory with ~1000 `.fasta` files.  Again we will use the `wget` command
+
+`wget https://raw.githubusercontent.com/stechtmann/BL4300-5300/master/data/In_class/lots_o_fastas.tar.gz`
+
 1. Untar the object
+This is a zipped and tarred object, so you must unzip and untar the object.
+
+`tar xvzf lots_o_fastas.tar.gz`
+
 1. write a for loop to rename all of the files with the `.fa` extension to `.fasta` and move all of the newly named `.fasta` files into a new directory named `fastas`
 
+I would like to rename all of the files with the `.fasta` files to be more descriptive and have the file extension of `.amino.acid`.  The following for loop can perform this function
 
+```BASH
+for files in *.fasta  
+do  
+     mv -- "$files" "${files/%.fasta/.amino.acid}"  
+done
+```  
