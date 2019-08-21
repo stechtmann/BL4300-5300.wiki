@@ -14,11 +14,16 @@
 *Part 1*  
 - Download the genbank file *H influenzae* (Accession Number: LNKQ01000001) genome from NCBI using E-utilites package
   - **Important command efetch - this will find and download data**  
+```BASH
+efetch -db=sequences -id=LNKQ01000001 -format=gb>H_influ.gbk
+```
 
 *Part 2*
 -  Use E-utilities to determine how many papers Dr. Techtmann has published.
   - **Important command esearch - this will search for a query and return important summary stats**
-
+```BASH
+esearch -db=pubmed -query"Techtmann"
+```
 
 *Part 3*
 - Use a series of piped commands to extract the taxonomy (Lineage) for the following list of protein accession numbers.  
@@ -35,3 +40,7 @@
   - **elink - to connect protein database to taxonomy database**  
   - **efetch - to collect the taxonomic information (this is more than you need)**  
   - **xtract - to just collect the Lineage information**  
+
+```BASH
+esearch -db=protein -query="carbon monoxide"| elink -target taxonomy |efetch -format xml|xtract -pattern TaxaSet -sep "\n" -element Lineage>hemoglobin_taxonomy.txt
+```
