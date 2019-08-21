@@ -78,11 +78,11 @@ do
      mv -- "$files" "${files/%$1/$2}"  
 done
 ```  
-1. The following things are import to know about this for loop.
-  1. The first line is known as the shebang `#!/bin/bash` and defines the path to the interpreter which will then describe the language in which the program is made.
-  1. The `$1` is a position argument.  This allows us to change what we search for and use in our for loop easily and define what we want to put there by the first text following the command.
-  1. The $2 represent the second text following the command now 
-1. Now run the script such that it takes the files with the extension `.amino.acid` and renames them to `.fasta`
+1. The following things are import to know about this for loop.  
+    1. The first line is known as the shebang `#!/bin/bash` and defines the path to the interpreter which will then describe the language in which the program is made.  
+    1. The `$1` is a position argument.  This allows us to change what we search for and use in our for loop easily and define what we want to put there by the first text following the command.  
+    1. The $2 represent the second text following the command now.   
+1. Now run the script such that it takes the files with the extension `.amino.acid` and renames them to `.fasta`.  
 
 `./rename.sh .amino.acid .fasta`
 
