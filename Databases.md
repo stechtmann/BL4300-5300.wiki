@@ -42,5 +42,5 @@ esearch -db=pubmed -query"Techtmann"
   - **xtract - to just collect the Lineage information**  
 
 ```BASH
-esearch -db=protein -query="carbon monoxide"| elink -target taxonomy |efetch -format xml|xtract -pattern TaxaSet -sep "\n" -element Lineage>hemoglobin_taxonomy.txt
+esearch -db=protein -query=WP_144390887.1,YP_001087193.1,WP_002599547.1,WP_130005424.1,WP_052886798.1,WP_088857273.1,WP_048196754.1  | elink -target taxonomy |efetch -format xml|xtract -pattern TaxaSet -sep "\n" -element Lineage>hemoglobin_taxonomy.txt
 ```
