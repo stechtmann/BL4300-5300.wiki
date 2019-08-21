@@ -15,7 +15,7 @@ This is the jumping off point for BL4300-5300
 
 # Accessing Data
 [Databases](https://github.com/stechtmann/BL4300-5300/wiki/Databases)  
-[Downloading and Manipulating Sequence Data](https://github.com/stechtmann/BL4300-5300/wiki/Downloading-and-Manipulating-sequence-data)  
+[Handling Sequence Data](https://github.com/stechtmann/BL4300-5300/wiki/Handling-Sequencing-Data)  
 [Alignments](https://github.com/stechtmann/BL4300-5300/wiki/Alignments)  
 [BLAST](https://github.com/stechtmann/BL4300-5300/wiki/BLAST)
 
