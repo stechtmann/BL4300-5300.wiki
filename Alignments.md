@@ -14,7 +14,7 @@
 # In-class Assignment
 
 *Part 1 - Needleman-Wunsch*
-- Download two sequences
+- Download the 
 - Upload them into the [Needle](https://www.ebi.ac.uk/Tools/psa/emboss_needle/) web application on EBI.
 - Perform a pairwise alignment
 
