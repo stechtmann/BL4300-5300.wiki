@@ -67,3 +67,23 @@ do
      mv -- "$files" "${files/%.fasta/.amino.acid}"  
 done
 ```  
+We can modify this code and turn it into a bash script by adding the following
+1. Make sure that you are in the `lots_o_fasta` directory
+1. Use nano to create a file called `rename.sh`
+1. put the following in the `rename.sh` file and save it
+```BASH
+#!/bin/bash
+for files in *$1 
+do  
+     mv -- "$files" "${files/%$1/$2}"  
+done
+```  
+1. The following things are import to know about this for loop.
+  1. The first line is known as the shebang `#!/bin/bash` and defines the path to the interpreter which will then describe the language in which the program is made.
+  1. The `$1` is a position argument.  This allows us to change what we search for and use in our for loop easily and define what we want to put there by the first text following the command.
+  1. The $2 represent the second text following the command now 
+1. Now run the script such that it takes the files with the extension `.amino.acid` and renames them to `.fasta`
+
+`./rename.sh .amino.acid .fasta`
+
+The `./` is a way to tell the program to run
