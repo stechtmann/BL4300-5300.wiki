@@ -1,5 +1,5 @@
 # Pre class reading
-[BLAST Quick Start}(https://www.ncbi.nlm.nih.gov/books/NBK1734/)  
+[BLAST Quick Start](https://www.ncbi.nlm.nih.gov/books/NBK1734/)  
 **Optional**  
 [BLAST command line](https://www.ncbi.nlm.nih.gov/books/NBK279680/)  
 
