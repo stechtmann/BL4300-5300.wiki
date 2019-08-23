@@ -1,6 +1,6 @@
 # Pre class reading
-[A field guide to genome sequencing](https://onlinelibrary.wiley.com/doi/epdf/10.1111/eva.12178)
-**Optional**
+[A field guide to genome sequencing](https://onlinelibrary.wiley.com/doi/epdf/10.1111/eva.12178)  
+**Optional**  
 [Trimmomatic paper](https://academic.oup.com/bioinformatics/article/30/15/2114/2390096)
 # Class notes  
 - Anatomy of a `.fastq` file  
