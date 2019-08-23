@@ -1,5 +1,7 @@
 # Pre class reading
-
+[A field guide to genome sequencing](https://onlinelibrary.wiley.com/doi/epdf/10.1111/eva.12178)
+**Optional**
+[Trimmomatic paper](https://academic.oup.com/bioinformatics/article/30/15/2114/2390096)
 # Class notes  
 - Anatomy of a `.fastq` file  
 - Phred Scores  
@@ -10,12 +12,29 @@
 
 # In-class assignment
 *Part 1 - Quality Assessment with FastQC*
-- Download XX from the github site  
+- Download the gdown.pl script to remotely download files from google drive
+```BASH
+wget https://raw.githubusercontent.com/circulosmeos/gdown.pl/master/gdown.pl
+```
+- Download `T1_S5_R1_L001.fastq.gz` from the google drive site  
+```BASH
+perl gdown.pl https://drive.google.com/file/d/1CbOF6-EY94qxbj7WFtseCGLwF2M9Suqz/edit T1_R1.fastq.gz
+```
+- Download `T1_S5_R2_L001.fastq.gz` from the google drive site  
+```BASH
+perl gdown.pl https://drive.google.com/file/d/1DP9-X5VbrEHbd4UWwDlhx79G72YVvDip/edit T1_R2.fastq.gz
+```
 - Use fastqc to assess the quality of these reads  
+```BASH
+fastqc T1_R2.fastq.gz
+```
 - Determine if this is a good quality sequencing run  
 
 *Part 2 - Quality Trimming*  
-- Perform quality trimming with XXX  
+- Perform quality trimming with Trimmomatic
+```BASH
+trimmomatic-0.36.jar PE -phred33 T1_R1.fastq.gz T1_R2.fastq.gz T1_R1_paired.fq.gz T1_R1_unpaired.fq.gz T1_R2_paired.fq.gz T1_R2_unpaired.fq.gz ILLUMINACLIP:/softwares/Trimmomatic-0.36/adapters/TruSeq3-PE.fa:2:30:10 LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
+```
 
 *Part 3 - Assess quality of the trimmed reads*  
 - Assess the quality of your trimmed reads with fastQC  
