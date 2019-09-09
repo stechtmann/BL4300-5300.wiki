@@ -19,12 +19,14 @@ Set up an account on github
 * What is version control
 * Why use github?  
 
-# In Class exercise 
+# In Class exercise  
 Good practices for bioinformatics and genomic analysis involves reproducible research.  This starts with having well documented code.  In the lab you have a lab notebook in which you record every step in your protocol and workflow so that others can repeat your experiment.  How do you do this when your workflow is all on a computer? 
 
 Markdown is a very useful to comment your code and create formatted text files that can be shared and used to make reproducible code that can be shared with others.
 
-1. Navigate to [github](https://github.com/)  
+*Helpful link* - [GitHub Markdown Cheat Sheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
+
+1. Navigate to [GitHub](https://github.com/)  
 1. log in.
 1. Create a new repository
   - Name it either BL5300 or BL4300 depending on the course for which you're registered.  
