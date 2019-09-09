@@ -43,8 +43,7 @@ Markdown is a very useful to comment your code and create formatted text files t
   - Scroll to the bottom of the page.
   - Under the "Commit changes" section  write a brief description of what you did.  
   - In the text box below write a more detailed description of what you've done.  
-  - Click  the "Create a new branch for this commit and start a pull request"  
-  - Provide a name for the branch that you are updating
+  - Click  the "Commit directly to `master` branch"  
   - Press the green commit changes button.  
 
 *Exercise Part 2*  
