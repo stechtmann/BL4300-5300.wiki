@@ -1,5 +1,5 @@
 **Part 1**  (7 points)  
-In groups of two or three choose one of the following commands and prepare an example activity to show the class. You will need to explain the tool, why you would use it, and when you would want to use it.  You should **not** use powerpoint for this, just the command line or whiteboard.  Each group will have four minutes to present to the class.
+In groups of two (one group of three) choose one of the following commands and prepare an example activity to show the class. Sign-up on the [sign-up sheet](https://docs.google.com/spreadsheets/d/1AmuqD5GSHBz5RUTkr5kOuof6VWAa8rRFlodZQqX6z9I/edit#gid=0) You will need to explain the tool, why you would use it, and when you would want to use it.  You should **not** use powerpoint for this, just the command line or whiteboard.  Each group will have four minutes to present to the class.
 1. `find`  
 1. `cat`  
 1. `head, tail, less`  
