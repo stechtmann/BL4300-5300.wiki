@@ -48,7 +48,7 @@ cd Desktop
 *Change directory back up to your home directory (`~`)*
 ```{BASH}
 cd ..
-``
+```
 
 *Create a directory*
 - make a directory called week 1
