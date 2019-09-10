@@ -12,7 +12,7 @@ For the secure shell section only watch the video to ~6:20.
 
 # In class assignment
 
-**Important: [unix cheat sheet](https://files.fosswire.com/2007/08/fwunixref.pdf)
+**Important: [unix cheat sheet](https://files.fosswire.com/2007/08/fwunixref.pdf)**
 
 *Create a directory*
 - make a directory called week 1
