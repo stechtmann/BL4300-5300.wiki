@@ -102,4 +102,4 @@ mv TATAbox.fasta TF.binding.site.fasta
     - The absolute path to your week1 directory
     - The relative path to another students directory relative to your home directory
     - The absolute path to another students directory  
-3. Create another file called `~/week1/report.txt` with all of the commands that you've used to make the `paths.txt` file.  **Hint: the `history` command is helpful here.**  Please make note of steps where you were confused.  
+3. Create another file called `~/week1/report.txt` with all of the commands that you've used to make the `paths.txt` file.  **Hint: the `history` command is helpful here.**  
