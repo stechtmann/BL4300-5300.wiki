@@ -15,15 +15,17 @@ This is the jumping off point for BL4300-5300
 
 # Accessing Data
 [Databases](https://github.com/stechtmann/BL4300-5300/wiki/Databases)  
+[Databases 2]()
 [Handling Sequence Data](https://github.com/stechtmann/BL4300-5300/wiki/Handling-Sequencing-Data)  
-[Alignments](https://github.com/stechtmann/BL4300-5300/wiki/Alignments)  
-[BLAST](https://github.com/stechtmann/BL4300-5300/wiki/BLAST)
+[Handling Sequence Data 2]()
+
 
 # Genome Sequence Analysis 
 **Sequencing and QA/QC**  
 [Genome Sequencing](https://github.com/stechtmann/BL4300-5300/wiki/Genome-Sequencing)  
 [Fastq quality filtering](https://github.com/stechtmann/BL4300-5300/wiki/FastQ-files-and-Quality-Filtering)  
 **Reference Based Genome Assemblies**  
+[Alignments](https://github.com/stechtmann/BL4300-5300/wiki/Alignments)  
 [Mapping reads to a reference](https://github.com/stechtmann/BL4300-5300/wiki/Mapping-Reads-to-Reference)  
 [Variant Identification](https://github.com/stechtmann/BL4300-5300/wiki/Variant-Calling)  
 ***De novo* Genome Assemblies**  
@@ -33,6 +35,7 @@ This is the jumping off point for BL4300-5300
 **Genome Annotation**  
 [Genome Annotation 1 - Prokaryotes](https://github.com/stechtmann/BL4300-5300/wiki/Genome-Annotation---Prokaryotes)  
 [Genome Annotation 2 - Eukaryotes](https://github.com/stechtmann/BL4300-5300/wiki/Gene-Prediction---Eukaryotes)  
+[BLAST](https://github.com/stechtmann/BL4300-5300/wiki/BLAST)
 [Assigning Function 1 - BLAST and HMMs]  
 [Assigning Function 2 - KEGG and GO]  
 
