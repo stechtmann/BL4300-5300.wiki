@@ -6,7 +6,7 @@
 # Class notes  
 - FAIR data
 - Overview of databases and accession numbers  
-- Types of sequencing data available from NCBI
+- Types of data available from NCBI and different databases within NCBI
 - Accessing databases from the web
 
 # In class assignment
