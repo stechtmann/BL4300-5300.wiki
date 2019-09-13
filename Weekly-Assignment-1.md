@@ -15,5 +15,5 @@ In groups of two (one group of three) choose one of the following commands and p
 - Create a set of three piped commands that use at least two of the unix filters per command to manipulate `WA1.fasta`in the [Weekly Assignments data folder](https://github.com/stechtmann/BL4300-5300/tree/master/data/Weekly_Assignment_data).    
 - Create a repository on your github page for Weekly Assignments.  
 - In that repository, create a file called `WA1.md` that documents the commands and the purpose as well as the input and expected output.  
-- Make a tab delimited README file in `~/BL4300_5300/week1/README` on Colossus that contains each of the names of the files in the week2 directory, a tab over, and a brief description of the contents.  
-- Upload the link to your `.md` file and the README file to the canvas assignment
+- **Updated on 9/13: You do not need to make a README.  I have not shown you how to put data onto colossus or take data off of colossus, which would make this difficult**. ~~Make a tab delimited README file in `~/BL4300_5300/week1/README` on Colossus that contains each of the names of the files in the week2 directory, a tab over, and a brief description of the contents.~~  
+- Upload the link to your `.md` file ~~and the README file~~ to the canvas assignment.  **Updated on 9/13: you do not need to upload the README**
