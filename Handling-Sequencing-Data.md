@@ -6,7 +6,6 @@
 # Class notes  
 - Anatomy of key data types from NCBI  
 - Running custom scripts.
-- For loops and if statements (If there is time)  
 
 # In class assignments
 Start by moving into the `in_class_assignment` directory and creating a directory for handing_sequence_data
