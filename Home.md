@@ -17,7 +17,7 @@ This is the jumping off point for BL4300-5300
 [Databases](https://github.com/stechtmann/BL4300-5300/wiki/Databases)  
 [Databases 2](https://github.com/stechtmann/BL4300-5300/wiki/Databases-2)  
 [Handling Sequence Data](https://github.com/stechtmann/BL4300-5300/wiki/Handling-Sequencing-Data)  
-[Handling Sequence Data 2]()  
+[Handling Sequence Data 2](https://github.com/stechtmann/BL4300-5300/wiki/Handling-Sequencing-Data-2)  
 
 # Genome Sequence Analysis 
 **Sequencing and QA/QC**  
