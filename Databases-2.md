@@ -28,7 +28,7 @@ This downloads several scripts into an "edirect" folder in the user's home direc
 -  Use E-utilities to determine how many papers Dr. Techtmann has published.
   - **Important command esearch - this will search for a query and return important summary stats**
 ```BASH
-esearch -db=pubmed -query"Techtmann"
+esearch -db=pubmed -query="Techtmann"
 ```
 
 **Part 3** 
