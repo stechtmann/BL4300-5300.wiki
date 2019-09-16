@@ -54,10 +54,13 @@ efetch -db=sequences -id=LNKQ01000001 -format=gb>H_influ.gbk
 
 **Part 6**
 - Use a series of piped commands to extract the taxonomy (Lineage) for the following list of protein accession numbers.  
-  - WP_144390887.1  
-  - YP_001087193.1  
-  - WP_002599547.1  
-
+    - WP_144390887.1
+    - YP_001087193.1
+    - WP_002599547.1
+    - WP_130005424.1
+    - WP_052886798.1
+    - WP_088857273.1
+    - WP_048196754.1
 
 **Important commands**
   - **esearch - to find the entries**  
@@ -66,5 +69,5 @@ efetch -db=sequences -id=LNKQ01000001 -format=gb>H_influ.gbk
   - **xtract - to just collect the Lineage information**  
 
 ```BASH
-esearch -db=protein -query=WP_144390887.1,YP_001087193.1,WP_002599547.1  | elink -target taxonomy |efetch -format xml|xtract -pattern TaxaSet -sep "\n" -element Lineage>hemoglobin_taxonomy.txt
+esearch -db=protein -query=WP_144390887.1,YP_001087193.1,WP_002599547.1,WP_130005424.1,WP_052886798.1,WP_088857273.1,WP_048196754.1  | elink -target taxonomy |efetch -format xml|xtract -pattern TaxaSet -sep "\n" -element Lineage>hemoglobin_taxonomy.txt
 ```
