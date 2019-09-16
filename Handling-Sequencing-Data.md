@@ -8,7 +8,7 @@
 - Running custom scripts.
 
 # In class assignments
-Start by moving into the `in_class_assignment` directory and creating a directory for handing_sequence_data
+Start by moving into the `in_class_assignment` directory and creating a directory for handling_sequence_data
 
 ## Part 1 - Download a genbank file for the genome for the chromosome 4 of *Arabidopsis thaliana* (CP002687.1) using efetch.  
 
