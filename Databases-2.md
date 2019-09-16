@@ -24,21 +24,35 @@ This downloads several scripts into an "edirect" folder in the user's home direc
   echo "export PATH=\$PATH:\$HOME/edirect" >> $HOME/.bash_profile
 ```
 
-**Part 2**
+**Part 2** 
+-  Download fasta sequence for the mRNA for the human beta globin gene.  
+-  Using the accession number for the mRNA for human beta globin gene (NM_000518.5)  
+```{BASH}
+efetch -db=sequences -id=NM_000518.5 -format=fasta>HBB.fasta
+```
+
+**Part 3** 
+-  Download the fasta sequence for the protein sequence for the human beta globin gene encoded by accession number  (NM_000518.5)  
+
+```{BASH}
+efetch -db=sequences -id=NM_000518.5 -format=fasta_cds_aa>HBB_aa.fasta
+``` 
+**Part 4** 
+- Download the genbank file for the whole genome of *H. influenzae*.  
 - Download the genbank file *H influenzae* (Accession Number: LNKQ01000001) genome from NCBI using E-utilites package
   - **Important command efetch - this will find and download data**  
 ```BASH
 efetch -db=sequences -id=LNKQ01000001 -format=gb>H_influ.gbk
 ```
 
-**Part 3**
+**Part 5**
 -  Use E-utilities to determine how many papers Dr. Techtmann has published.
   - **Important command esearch - this will search for a query and return important summary stats**
 ```BASH
 esearch -db=pubmed -query"Techtmann"
 ```
 
-**Part 4**
+**Part 6**
 - Use a series of piped commands to extract the taxonomy (Lineage) for the following list of protein accession numbers.  
   - WP_144390887.1  
   - YP_001087193.1  
