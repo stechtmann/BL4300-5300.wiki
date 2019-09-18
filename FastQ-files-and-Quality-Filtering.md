@@ -35,6 +35,7 @@ You should now have the ability to run fastqc from anywhere.
 - Download the gdown.pl script to remotely download files from google drive
 ```BASH
 wget https://raw.githubusercontent.com/circulosmeos/gdown.pl/master/gdown.pl
+chmod +x gdown.pl
 ```
 ### Examine real data
 - Navigate to your home directory  
