@@ -43,11 +43,11 @@ chmod +x gdown.pl
 - change into the `trimming` directory
 - Download `T1_S5_R1_L001.fastq.gz` from the google drive site  
 ```BASH
-perl gdown.pl https://drive.google.com/file/d/1CbOF6-EY94qxbj7WFtseCGLwF2M9Suqz/edit T1_R1.fastq.gz
+gdown.pl https://drive.google.com/file/d/1CbOF6-EY94qxbj7WFtseCGLwF2M9Suqz/edit T1_R1.fastq.gz
 ```
 - Download `T1_S5_R2_L001.fastq.gz` from the google drive site  
 ```BASH
-perl gdown.pl https://drive.google.com/file/d/1DP9-X5VbrEHbd4UWwDlhx79G72YVvDip/edit T1_R2.fastq.gz
+gdown.pl https://drive.google.com/file/d/1DP9-X5VbrEHbd4UWwDlhx79G72YVvDip/edit T1_R2.fastq.gz
 ```
 ### FastQC for quality assessment
 - Use fastqc to assess the quality of these reads  
@@ -59,8 +59,15 @@ fastqc T1_R2.fastq.gz
 ## Part 2 - Quality Trimming
 - Perform quality trimming with cutadapt
 ```BASH
-trimmomatic-0.36.jar PE -phred33 T1_R1.fastq.gz T1_R2.fastq.gz T1_R1_paired.fq.gz T1_R1_unpaired.fq.gz T1_R2_paired.fq.gz T1_R2_unpaired.fq.gz ILLUMINACLIP:/softwares/Trimmomatic-0.36/adapters/TruSeq3-PE.fa:2:30:10 LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
+cutadapt -q 20,20 -a CTGTCTCTTATACACATCTCCGAGCCCACGAGAC -A CTGTCTCTTATACACATCTGACGCTGCCGACGA -m 50 --max-n 0 -o T1_R1.cutadapt.fastq -p T1_R2.cutadapt.fastq T1_R1.fastq.gz T1_R2.fastq.gz
 ```
+-q = specifies the minimum quality score (here we have use 20)  
+-a = adaptor sequences for forward read  
+-A = adaptor sequence for reverse read  
+-m = minimum length  
+--max-n = maximum number of N calls allowed  
+-o = forward output (because we gave paired inputs we will specify two outputs)  
+-p = reverse output  
 
 ## Part 3 - Assess quality of the trimmed reads
 - Assess the quality of your trimmed reads with fastQC  
