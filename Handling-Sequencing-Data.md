@@ -15,7 +15,7 @@ Start by moving into the `in_class_assignment` directory and creating a director
 1. To start off we are going to use the commands we learned last class to download the genbank file for chromosome 4 of *Arabidopsis thaliana* (CP002687.1)  
 1. To do this we will use efetch.  
 ```BASH
-efetch -db=nucleotide -id=CP002687.1 –format=gb>A.thaliana_ch4.gbk
+efetch -db=nucleotide -id=CP002687.1 -format=gb>A.thaliana_ch4.gbk
 ```
 ## Part 2 - Use the custom script `genbank_to_fasta.py` to convert the `genbank` file to a `fasta`.  
 1. Next we will download a custom script to convert the genbank file into a fasta file of protein sequences.  To do this we will use the wget command which can be used to download files from a url.
