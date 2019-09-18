@@ -1,7 +1,6 @@
 # Pre class reading
 [A field guide to genome sequencing](https://onlinelibrary.wiley.com/doi/epdf/10.1111/eva.12178)  
-**Optional**  
-[Trimmomatic paper](https://academic.oup.com/bioinformatics/article/30/15/2114/2390096)
+
 # Class notes  
 - Anatomy of a `.fastq` file  
 - Phred Scores  
@@ -12,6 +11,17 @@
 
 # In-class assignment
 *Part 1 - Quality Assessment with FastQC*
+- Install FastQC
+```{BASH}
+cd ~
+mkdir software
+cd software
+wget https://www.bioinformatics.babraham.ac.uk/projects/fastqc/fastqc_v0.11.8.zip
+unzip fastqc_v0.11.8.zip
+cd FastQC/
+chmod +x fastqc
+```
+Now add this 
 - Download the gdown.pl script to remotely download files from google drive
 ```BASH
 wget https://raw.githubusercontent.com/circulosmeos/gdown.pl/master/gdown.pl
