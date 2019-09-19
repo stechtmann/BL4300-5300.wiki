@@ -1,16 +1,7 @@
 # Pre class reading
 [A field guide to genome sequencing](https://onlinelibrary.wiley.com/doi/epdf/10.1111/eva.12178)  
 
-# Class notes  
-- Anatomy of a `.fastq` file  
-- Phred Scores  
-- Sequencing artifacts  
-- Types of quality trimming  
-  - Hard cut  
-  - Sliding window  
-
-# In-class assignment
-## Part 1 - Quality Assessment with FastQC
+# Pre-class assignment: Install important programs
 ### Install FastQC
 ```{BASH}
 cd ~
@@ -37,6 +28,18 @@ You should now have the ability to run fastqc from anywhere.
 wget https://raw.githubusercontent.com/circulosmeos/gdown.pl/master/gdown.pl
 chmod +x gdown.pl
 ```
+
+# Class notes  
+- Anatomy of a `.fastq` file  
+- Phred Scores  
+- Sequencing artifacts  
+- Types of quality trimming  
+  - Hard cut  
+  - Sliding window  
+
+# In-class assignment
+## Part 1 - Quality Assessment with FastQC
+
 ### Examine real data
 - Navigate to your home directory  
 - Make a new directory in the `in_class_assignments` directory called `trimming`
