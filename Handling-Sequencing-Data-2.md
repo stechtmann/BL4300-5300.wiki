@@ -1,4 +1,5 @@
 # Pre-class reading
+No pre-reading
 
 # Class Notes
 -  Review of handling sequencing data and data types
