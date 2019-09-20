@@ -22,6 +22,12 @@ efetch -db=nucleotide -id=CP002687.1 -format=gb>A.thaliana_ch4.gbk
 ```BASH
 wget https://raw.githubusercontent.com/stechtmann/BL4300-5300/master/scripts/genbank_to_fasta.py
 ```
+1. Install biopython packages for use with the script.  Biopython is a set of freely available tools for processing biological data in python.
+
+```{BASH}
+pip install --user biopython
+```
+
 1. Now we will run the script to convert the `A.thaliana_ch4.gbk` file to a fasta called `A.thaliana_ch4.fasta`
 ```BASH
 python genbank_to_fasta.py A.thaliana_ch4.gbk A.thaliana_ch4.fasta
