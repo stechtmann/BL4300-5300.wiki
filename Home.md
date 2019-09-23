@@ -6,7 +6,7 @@ This is the jumping off point for BL4300-5300
 [Syllabus and Canvas Page](https://mtu.instructure.com/courses/1285904/pages/front-page)  
 [Weekly Assignments](https://github.com/stechtmann/BL4300-5300/wiki/Weekly-Assignments)  
 [First Day Questions](https://docs.google.com/forms/d/e/1FAIpQLSdK9DmJ7TzTvV-gqHBFKQvgN0cVBMszK6SQMRPX2wn77gXviQ/viewform?usp=sf_link)  
-[Early Term Survey](https://docs.google.com/forms/d/1W4N9e6cZ7YwGo1In8KrNEBv6JqOnrEsBdghvYX0UQRc/edit)  
+[Early Term Survey](https://docs.google.com/forms/d/e/1FAIpQLSfV0YDQxdLv-W2YMPvXUMDhtQXF51lDMAIWjOmyu4gzP76uwQ/viewform?usp=sf_link)  
 
 # Introduction to the Command Line and Linux
 [Introduction](https://github.com/stechtmann/BL4300-5300/wiki/Introduction)  
