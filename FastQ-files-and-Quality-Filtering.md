@@ -1,8 +1,6 @@
 # Pre class reading
 [A field guide to genome sequencing](https://onlinelibrary.wiley.com/doi/epdf/10.1111/eva.12178)  
 
-
-
 # Class notes  
 - Anatomy of a `.fastq` file  
 - Phred Scores  
@@ -13,7 +11,7 @@
 
 # In-class assignment
 
-# Install important programs
+## Install important programs
 ### Install FastQC
 ```{BASH}
 cd ~
