@@ -27,11 +27,12 @@ This is the jumping off point for BL4300-5300
 # Genome Sequence Analysis 
 **Sequencing and QA/QC**  
 [Genome Sequencing](https://github.com/stechtmann/BL4300-5300/wiki/Genome-Sequencing)  
-[Fastq quality filtering](https://github.com/stechtmann/BL4300-5300/wiki/FastQ-files-and-Quality-Filtering)  
+[Fastq quality filtering 1](https://github.com/stechtmann/BL4300-5300/wiki/FastQ-files-and-Quality-Filtering)  
+[Fastq filtering 2](https://github.com/stechtmann/BL4300-5300/wiki/Quality-Assessment-and-Quality-Control-of-Sequencing-Data)  
 **Reference Based Genome Assemblies**  
 [Alignments](https://github.com/stechtmann/BL4300-5300/wiki/Alignments)  
 [Mapping reads to a reference](https://github.com/stechtmann/BL4300-5300/wiki/Mapping-Reads-to-Reference)  
-[Variant Identification](https://github.com/stechtmann/BL4300-5300/wiki/Variant-Calling)  
+[Mapping reads to a reference - Variant Identification](https://github.com/stechtmann/BL4300-5300/wiki/Variant-Calling)  
 ***De novo* Genome Assemblies**  
 [*De novo* Assemblies 1 - De Bruijn Graphs](https://github.com/stechtmann/BL4300-5300/wiki/De-Novo-Assembly-Algorithms)  
 [*De novo* Assemblies 2 - *De novo* assembly quality assessment](https://github.com/stechtmann/BL4300-5300/wiki/De-novo-Assembly---Quality-Assessment)  
