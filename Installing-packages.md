@@ -19,5 +19,5 @@ conda install bowtie2
 ```
 # Install hisat2 for mapping reads to reference
 ```{BASH}
-conda install -c bioconda hisat2
+conda install hisat2
 ```
