@@ -36,6 +36,8 @@ Add to the bottom of the file
 ```{BASH}
 export PATH="~/software/:$PATH"
 ```
+- Save the file
+
 - Then run the following command
 ```{BASH}
 source ~/.bashrc
