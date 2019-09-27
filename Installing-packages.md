@@ -1,5 +1,5 @@
 # Install minconda to easily install packages and dependencies
-## Obtain and install Minconda
+## Obtain and install Miniconda
 ```{BASH}
 cd ~
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
