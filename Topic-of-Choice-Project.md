@@ -27,8 +27,8 @@ An essential portion of this project is finding a dataset that will help you in 
 **Note:** The goal of this project is not to just reproduce another groups work.  The purpose if for you to test a specific hypothesis.  Therefore, if you are using previously published data consider if there are analyses that were not done the first time that you could add to the other results that might be value added and help to address your hypothesis.
 
 # Approximate Timeline
-- Identify topic and dataset - **9/23/19**
-- Develop hypothesis - **10/7/19**
+- Identify topic and dataset - **10/4/19**
+- Develop hypothesis - **10/11/19**
 - Submit Workplan with the following - **10/28/19**
   - brief background (~ 1 paragraph)
   - List of at least 10 citations from primary literature to support your hypothesis and background
