@@ -1,3 +1,15 @@
+# Pre-reading
+[Genome Pipeline Overview](https://www.melbournebioinformatics.org.au/tutorials/tutorials/assembly/assembly-protocol/)
+-  While some of these tools are different, this is a nice overview of the process.
+
+# Class notes
+- Review of quality scores
+- Databases of raw data
+- Quality assessment of raw data with FastQC
+- Trimming Approaches
+- Quality Trimming with cutadapt
+
+# In class exercise
 ## Part 1 - Quality Assessment with FastQC
 ### Examine real data
 - Navigate to your home directory  
