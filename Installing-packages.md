@@ -12,10 +12,7 @@ conda config --add channels defaults
 conda config --add channels bioconda
 conda config --add channels conda-forge
 ```
-## Create an environment for packages that need python 2
-```{BASH}
-conda create -name py2 python=2.7
-```
+
 # Install fastqc for quality assessment of raw sequencing data
 ```{BASH}
 conda install fastqc
@@ -53,7 +50,13 @@ conda install cutadapt
 conda install bowtie2
 ```
 # Install hisat2 for mapping reads to reference
-Hisat2 was created for python 2, so we need to activate the python 2 environment (py2)
+Hisat2 was created for python 2, so we need to activate the python 2 so we must create and environment for python 2
+
+## Create an environment for packages that need python 2
+```{BASH}
+conda create -name py2 python=2.7
+```
+## Install Hisat2
 ```{BASH}
 source activate py2
 conda install hisat2
