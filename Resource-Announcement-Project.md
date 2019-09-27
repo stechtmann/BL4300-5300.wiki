@@ -18,26 +18,17 @@ You will find the raw data for your project.  There should be three files that s
 [Resource announcement datasets](https://drive.google.com/drive/u/1/folders/1QCLWxp2yEifANjFKIhOxlKKCUsH1Tas7)
 
 # Sign up sheet
-Two people will be using the same dataset.  Please sign up for the dataset of choice by 9/16/2019  
+Two people will be using the same dataset.  Please sign up for the dataset of choice by 9/30/2019  
 [Resource announcement signup sheet](https://docs.google.com/spreadsheets/d/1vwm1s-4wR0ha4o4fAiGu8lUBnOlwmQZxzdddz7g6g1s/edit?usp=sharing)
 
 # Approximate timeline  
-Sign up - **9/16/19**  
-Set up project repository - **9/23/19**  
-QA/QC of data -  **9/30/19**  
-Assembly of data - **10/7/19**  
-Annotation of data - **10/14/19**  
-Analysis of data - **10/21/19**  
-Deposit data - **10/21/19**  
+Sign up - **9/30/19**  
+Set up project repository - **10/7/19**  
+QA/QC of data -  **10/7/19**  
+Assembly of data - **10/14/19**  
+Annotation of data - **10/21/19**  
+Analysis of data - **10/28/19**   
 Finish report - **11/4/19**  
-
-# SRA Resources
-[SRA Home](https://www.ncbi.nlm.nih.gov/sra)  
-[NCBI Genome Database](https://www.ncbi.nlm.nih.gov/genome)  
-[NCBI Submission Portal](https://submit.ncbi.nlm.nih.gov/)  
-[Genome Submission Information](https://www.ncbi.nlm.nih.gov/genbank/genomesubmit/)  
-
-Most of the important metadata should be found in the README file that is associated with your chosen genome.
 
 # Links for commonly used programs
 [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)  
