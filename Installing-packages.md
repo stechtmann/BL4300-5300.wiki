@@ -16,6 +16,14 @@ conda config --add channels conda-forge
 ```{BASH}
 conda create -name py2 python=2.7
 ```
+# Install fastqc for quality assessment of raw sequencing data
+```{BASH}
+conda install fastqc
+```
+# Install cutadapt for quality trimming and filtering
+```{BASH}
+conda install cutadapt
+```
 
 # Install bowtie2 for mapping reads to reference
 ```{BASH}
