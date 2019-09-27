@@ -5,6 +5,8 @@ cd ~
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 bash Miniconda3-latest-Linux-x86_64.sh
 ```
+- During the install, you will be asked to read the End User Agreement and accept the license
+- You will also be asked if you want to initialize miniconda - say yes
 
 ## Allow minconda to access to bioconda repository
 ```{BASH}
@@ -17,7 +19,7 @@ conda config --add channels conda-forge
 ```{BASH}
 conda install fastqc
 ```
-
+- During installation you will be asked if you want to proceed - you can say `y`  
 # Install script for downloading data from google drive
 ```{BASH}
 cd ~
@@ -44,23 +46,29 @@ source ~/.bashrc
 ```{BASH}
 conda install cutadapt
 ```
-
+-  During installation, you will be asked if you want to install new packages. You can reply with `y`.
 # Install bowtie2 for mapping reads to reference
 ```{BASH}
 conda install bowtie2
 ```
+-  During installation, you will be asked if you want to install new packages. You can reply with `y`.
+
 # Install hisat2 for mapping reads to reference
 Hisat2 was created for python 2, so we need to activate the python 2 so we must create and environment for python 2
 
 ## Create an environment for packages that need python 2
 ```{BASH}
-conda create -name py2 python=2.7
+conda create --name py2 python=2.7
 ```
+-  During creation of the enviornment, you will be asked if you want to install new packages. You can reply with `y`.
+
 ## Install Hisat2
 ```{BASH}
-source activate py2
+conda activate py2
 conda install hisat2
 ```
+-  During installation, you will be asked if you want to install new packages. You can reply with `y`.
+
 You can then run hisat2 commands.  
 
 When you're finished deactivate the py2 environment
