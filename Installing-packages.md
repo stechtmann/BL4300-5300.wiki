@@ -24,6 +24,28 @@ conda install fastqc
 ```{BASH}
 conda install cutadapt
 ```
+# Install script for downloading data from google drive
+```{BASH}
+cd ~
+mkdir software
+cd software
+wget https://raw.githubusercontent.com/circulosmeos/gdown.pl/master/gdown.pl
+chmod +x gdown.pl
+```
+Now you must add this directory to your path so that you can access this script from anywhere. Use nano to edit the .bashrc file
+```{BASH}
+nano ~/.bashrc
+```
+-  Navigate to the line that starts with `export PATH=`  
+-  Move to the end of that line  
+-  add the following `:~/software`
+-  save `~/.bashrc`
+-  To begin to use this now run
+```{BASH}
+source ~/.bashrc
+```
+-  Next time you log in you will automatically have access to this script
+-  You should now have the ability to run gdown.pl from anywhere.
 
 # Install bowtie2 for mapping reads to reference
 ```{BASH}
