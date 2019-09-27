@@ -8,6 +8,11 @@ bash Miniconda3-latest-Linux-x86_64.sh
 - During the install, you will be asked to read the End User Agreement and accept the license
 - You will also be asked if you want to initialize miniconda - say yes
 
+- After installation is successful run the following command
+```{BASH}
+source ~/.bashrc
+```
+
 ## Allow minconda to access to bioconda repository
 ```{BASH}
 conda config --add channels defaults
