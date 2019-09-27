@@ -12,32 +12,7 @@
 # In-class assignment
 
 ## Install important programs
-### Install FastQC
-```{BASH}
-cd ~
-mkdir software
-cd software
-wget https://www.bioinformatics.babraham.ac.uk/projects/fastqc/fastqc_v0.11.8.zip
-unzip fastqc_v0.11.8.zip
-cd FastQC/
-chmod +x fastqc
-```
-Now add this location to your path. Use nano to edit the .bashrc file
-```{BASH}
-nano ~/.bashrc
-```
--  Navigate to the line that starts with `export PATH=`  
--  Move to the end of that line  
--  add the following `:~/software:~/software/FastQC`
-You should now have the ability to run fastqc from anywhere.
-
-### Download the script to pull data from google drive
-- Navigate into the softwares directory
-- Download the gdown.pl script to remotely download files from google drive
-```BASH
-wget https://raw.githubusercontent.com/circulosmeos/gdown.pl/master/gdown.pl
-chmod +x gdown.pl
-```
+See the [installing packages page](https://github.com/stechtmann/BL4300-5300/wiki/Installing-packages)
 
 ## Part 1 - Quality Assessment with FastQC
 ### Examine real data
