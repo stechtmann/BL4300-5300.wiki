@@ -12,6 +12,10 @@ conda config --add channels defaults
 conda config --add channels bioconda
 conda config --add channels conda-forge
 ```
+## Create an environment for packages that need python 2
+```{BASH}
+conda create -name py2 python=2.7
+```
 
 # Install bowtie2 for mapping reads to reference
 ```{BASH}
@@ -19,5 +23,12 @@ conda install bowtie2
 ```
 # Install hisat2 for mapping reads to reference
 ```{BASH}
+source activate py2
 conda install hisat2
+```
+You can then run hisat2 commands.  
+
+When you're finished deactivate the py2 environment
+```{BASH}
+conda deactivate
 ```
