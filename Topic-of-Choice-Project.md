@@ -10,11 +10,9 @@ This project is designed to give students applicable experience in developing a 
 
 # Topic Clasifications
 Please pick a general field for your project  
-1. Variant Identification/GWAS  
-1. *De novo* genome analysis  
+1. Genome analysis (**de novo** or reference-based)  
 1. Differential Gene Expression  
-1. Microbiomics  
-1. Metagenomics  
+1. Metagenomics or 16S rRNA sequencing
 
 # Resources for finding datasets
 An essential portion of this project is finding a dataset that will help you in answering your questions/testing your hypothesis.  Tips for finding your dataset
