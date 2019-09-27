@@ -22,6 +22,7 @@ conda create -name py2 python=2.7
 conda install bowtie2
 ```
 # Install hisat2 for mapping reads to reference
+Hisat2 was created for python 2, so we need to activate the python 2 environment (py2)
 ```{BASH}
 source activate py2
 conda install hisat2
