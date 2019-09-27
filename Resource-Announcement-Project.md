@@ -31,7 +31,7 @@ Analysis of data - **10/28/19**
 Finish report - **11/4/19**  
 
 # Links for commonly used programs
-[Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)  
+[Cutadapt](https://cutadapt.readthedocs.io/en/stable/)  
 [SPAdes](http://spades.bioinf.spbau.ru/release3.11.1/manual.html)  
 [ABySS](http://www.bcgsc.ca/platform/bioinfo/software/abyss)  
 [Prokka](https://github.com/tseemann/prokka)  
