@@ -7,6 +7,7 @@ This is the jumping off point for BL4300-5300
 [Weekly Assignments](https://github.com/stechtmann/BL4300-5300/wiki/Weekly-Assignments)  
 [First Day Questions](https://docs.google.com/forms/d/e/1FAIpQLSdK9DmJ7TzTvV-gqHBFKQvgN0cVBMszK6SQMRPX2wn77gXviQ/viewform?usp=sf_link)  
 [Early Term Survey](https://docs.google.com/forms/d/e/1FAIpQLSfV0YDQxdLv-W2YMPvXUMDhtQXF51lDMAIWjOmyu4gzP76uwQ/viewform?usp=sf_link)  
+# Projects
 [Resource Announcement](https://github.com/stechtmann/BL4300-5300/wiki/Resource-Announcement-Project)  
 [Topic of Choice](https://github.com/stechtmann/BL4300-5300/wiki/Topic-of-Choice-Project)  
 [Install Packages](https://github.com/stechtmann/BL4300-5300/wiki/Installing-packages)
