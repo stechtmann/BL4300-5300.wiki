@@ -20,10 +20,7 @@ conda create -name py2 python=2.7
 ```{BASH}
 conda install fastqc
 ```
-# Install cutadapt for quality trimming and filtering
-```{BASH}
-conda install cutadapt
-```
+
 # Install script for downloading data from google drive
 ```{BASH}
 cd ~
@@ -46,6 +43,10 @@ source ~/.bashrc
 ```
 -  Next time you log in you will automatically have access to this script
 -  You should now have the ability to run gdown.pl from anywhere.
+# Install cutadapt for quality trimming and filtering
+```{BASH}
+conda install cutadapt
+```
 
 # Install bowtie2 for mapping reads to reference
 ```{BASH}
