@@ -32,11 +32,11 @@ Now you must add this directory to your path so that you can access this script 
 ```{BASH}
 nano ~/.bashrc
 ```
--  Navigate to the line that starts with `export PATH=`  
--  Move to the end of that line  
--  add the following `:~/software`
--  save `~/.bashrc`
--  To begin to use this now run
+Add to the bottom of the file
+```{BASH}
+export PATH="~/software/:$PATH"
+```
+- Then run the following command
 ```{BASH}
 source ~/.bashrc
 ```
