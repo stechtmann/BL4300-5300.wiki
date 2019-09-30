@@ -36,7 +36,7 @@ fastqc T1_R2.fastq.gz
 cutadapt -q 20,20 -a CTGTCTCTTATACACATCTCCGAGCCCACGAGAC -A CTGTCTCTTATACACATCTGACGCTGCCGACGA -m 50 --max-n 0 -o T1_R1.cutadapt.fastq -p T1_R2.cutadapt.fastq T1_R1.fastq.gz T1_R2.fastq.gz
 ```
 -q = specifies the minimum quality score (here we have use 20)  
--a = adaptor sequences for forward read  
+-a = adaptor sequences for forward read ([Here](https://support.illumina.com/bulletins/2016/04/adapter-trimming-why-are-adapter-sequences-trimmed-from-only-the--ends-of-reads.html) is where you can find more information about Illumina adaptors. 
 -A = adaptor sequence for reverse read  
 -m = minimum length  
 --max-n = maximum number of N calls allowed  
