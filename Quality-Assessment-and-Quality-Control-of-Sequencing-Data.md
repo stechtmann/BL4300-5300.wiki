@@ -29,6 +29,7 @@ gdown.pl https://drive.google.com/file/d/1DP9-X5VbrEHbd4UWwDlhx79G72YVvDip/edit 
 fastqc T1_R2.fastq.gz
 ```
 - Determine if this is a good quality sequencing run  
+- [FastQC manual](https://dnacore.missouri.edu/PDF/FastQC_Manual.pdf)
 
 ## Part 2 - Quality Trimming
 - Perform quality trimming with cutadapt
