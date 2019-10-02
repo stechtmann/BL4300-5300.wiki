@@ -18,3 +18,6 @@ Link for R1 - https://drive.google.com/file/d/1mZFvpSIctuBihkOlQX9vhrkxng3cRmvK/
   - What percentage of the reads mapped to the reference genome?
   - What percentage of reads did not map to the reference genome  
 2. Include the commands that you've run as part of a github Repo
+## Upload a document to the canvas page that contains the following
+1. The answer to the above questions.
+1. The link to the github repo.
