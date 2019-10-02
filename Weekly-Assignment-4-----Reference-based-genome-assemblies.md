@@ -14,6 +14,7 @@ Link for R1 - https://drive.google.com/file/d/1mZFvpSIctuBihkOlQX9vhrkxng3cRmvK/
 2. Use cutadapt to remove adaptors
   - How many reads contained adaptors for each file?
 # Extracting information from the mapped reads
+1. Use bowtie2 to map the C. ferrireducens read to the reference.
   - What percentage of the reads mapped to the reference genome?
   - What percentage of reads did not map to the reference genome  
-2. Make a 
+2. Include the commands that you've run as part of a github Repo
