@@ -1,5 +1,5 @@
 # Pre class reading
-[bowtie2 paper](https://www.nature.com/articles/nmeth.19230)
+[bowtie2 paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3322381/)
 
 # Install needed packages
 - Install samtools and bcftools
@@ -17,6 +17,11 @@ conda install bcftools
 - Examples with bowtie
 
 # In-Class Assignment
+### Make new directory for today's work
+- Navigate to `in_class_assignments` directory in `/scratch_30_day_tmp/username`
+```{BASH}
+mkdir mapping
+```
 *Download data*
 - Download a reference sequences for the Carboxydothermus hydrogenoformans Z2901 (CP000141.1)
 ```{BASH}
