@@ -9,14 +9,14 @@ Link for R1 - https://drive.google.com/file/d/1mZFvpSIctuBihkOlQX9vhrkxng3cRmvK/
 1. Use bowtie2 to map the raw sequencing reads to the reference (Z2901).
 # Quality Assessment/Control
 1. Use Fastq to assess the quality of each of these files.
-  - Were these reads of high quality?
-  - Was trimming required?
+    - Were these reads of high quality?
+    - Was trimming required?
 2. Use cutadapt to remove adaptors
-  - How many reads contained adaptors for each file?
+    - How many reads contained adaptors for each file?
 # Extracting information from the mapped reads
 1. Use bowtie2 to map the C. ferrireducens read to the reference.
-  - What percentage of the reads mapped to the reference genome?
-  - What percentage of reads did not map to the reference genome  
+    - What percentage of the reads mapped to the reference genome?
+    - What percentage of reads did not map to the reference genome?  
 2. Include the commands that you've run as part of a github Repo
 ## Upload a document to the canvas page that contains the following
 1. The answer to the above questions.
