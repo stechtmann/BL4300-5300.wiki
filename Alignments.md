@@ -30,10 +30,6 @@ cutadapt -q 20,20 -a CTGTCTCTTATACACATCTCCGAGCCCACGAGAC -A CTGTCTCTTATACACATCTGA
 -o = forward output (because we gave paired inputs we will specify two outputs)  
 -p = reverse output  
 
-## Part 3 - Assess quality of the trimmed reads
-- Assess the quality of your trimmed reads with fastQC  
-
-
 # Optional practice with alignments 
 
 *Part 1 - Needleman-Wunsch*
