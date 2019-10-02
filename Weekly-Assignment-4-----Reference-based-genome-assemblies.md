@@ -18,3 +18,4 @@ Link for R1 - https://drive.google.com/file/d/1mZFvpSIctuBihkOlQX9vhrkxng3cRmvK/
   - Determine the number of SNPs between *C. hydrogenoformans* Z2901 and *C. ferrireducens*
 3. Use `samtools` to create a consensus `.fasta` file for the assembled genome
   -  How many contigs are there in the reference-based assembly
+4. Include the commands that you've run as part of a github Repo
