@@ -11,9 +11,6 @@ conda install bcftools
 # Class Notes
 - Review of Alignments
 - Reference based genome assembly
-- Alignment on a large scale
-  - Burrows-Wheeler Transformation  
-  - FM transformation
 - Examples with bowtie
 
 # In-Class Assignment
