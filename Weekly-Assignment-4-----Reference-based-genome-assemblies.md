@@ -1,5 +1,5 @@
 # Get the data
-1. Download the assembly for *Carboxydothermus hydrogenoformans* Z2901 from NCBI using the NCBI E-utilities
+1. Download the assembly for *Carboxydothermus hydrogenoformans* Z2901 from NCBI using the NCBI e-utilities accession number 'CP000141.1'
 1. Download the raw sequencing reads for *Carboxydothermus ferrireducens* from the google drive
 ```{BASH}
 Link for R1 - https://drive.google.com/file/d/1PWWO5wVRRThLBXXEZjyWZHIb9udVcnCS/edit
