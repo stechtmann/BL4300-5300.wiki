@@ -1,5 +1,10 @@
+
 # Get the data
 1. Download the assembly for *Carboxydothermus hydrogenoformans* Z2901 from NCBI using the NCBI e-utilities accession number CP000141.1
+     - The installation of miniconda may have affected the installation of e-utilities.  If you run into problems with efetch, you can run the following command to install e-utilities with conda
+```{BASH}
+conda install entrez-direct
+```
 1. Download the raw sequencing reads for *Carboxydothermus ferrireducens* from the google drive
 ```{BASH}
 Link for R1 - https://drive.google.com/file/d/1PWWO5wVRRThLBXXEZjyWZHIb9udVcnCS/edit
