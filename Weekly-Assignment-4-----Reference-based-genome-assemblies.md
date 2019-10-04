@@ -8,7 +8,7 @@ conda install entrez-direct
 1. Download the raw sequencing reads for *Carboxydothermus ferrireducens* from the google drive
 ```{BASH}
 Link for R1 - https://drive.google.com/file/d/1PWWO5wVRRThLBXXEZjyWZHIb9udVcnCS/edit
-Link for R1 - https://drive.google.com/file/d/1mZFvpSIctuBihkOlQX9vhrkxng3cRmvK/edit
+Link for R2 - https://drive.google.com/file/d/1mZFvpSIctuBihkOlQX9vhrkxng3cRmvK/edit
 ```
 # Map reads to the reference.
 1. Use bowtie2 to map the raw sequencing reads to the reference (Z2901).
