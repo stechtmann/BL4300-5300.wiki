@@ -12,5 +12,6 @@
 
 ### Perform SPAdes denovo assembly on T1 data
 ```{BASH}
+conda activate de_novo
 spades.py -k 21,51,71,91,111,127 --careful --pe1-1 T1_R1.cutadapt.fastq --pe1-2 T1_R2.cutadapt.fastq -o T1_spades_output
 ```
