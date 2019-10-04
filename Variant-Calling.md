@@ -1,5 +1,5 @@
 # Pre class reading
-
+[A beginners guide to SNP calling from high-throughput DNA-sequencing data](http://folk.uio.no/jonkl/StuffForMBV-INFx410/Articles/AAltmann.pdf)
 # Class notes
 - Types of variation (SNP, INDEL, structural variants) 
 - How to identify SNPs?
