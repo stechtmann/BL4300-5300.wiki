@@ -31,11 +31,11 @@ This is the jumping off point for BL4300-5300
 [Fastq filtering 2](https://github.com/stechtmann/BL4300-5300/wiki/Quality-Assessment-and-Quality-Control-of-Sequencing-Data)  
 **Reference Based Genome Assemblies**  
 [Alignments](https://github.com/stechtmann/BL4300-5300/wiki/Alignments)  
-**10/4**[Mapping reads to a reference](https://github.com/stechtmann/BL4300-5300/wiki/Mapping-Reads-to-Reference)  
-**10/7**[Mapping reads to a reference - Variant Identification](https://github.com/stechtmann/BL4300-5300/wiki/Variant-Calling)  
+**10/4 - **[Mapping reads to a reference](https://github.com/stechtmann/BL4300-5300/wiki/Mapping-Reads-to-Reference)  
+**10/7 - **[Mapping reads to a reference - Variant Identification](https://github.com/stechtmann/BL4300-5300/wiki/Variant-Calling)  
 ***De novo* Genome Assemblies**  
-**10/9**[*De novo* Assemblies 1 - De Bruijn Graphs](https://github.com/stechtmann/BL4300-5300/wiki/De-Novo-Assembly-Algorithms)  
-**10/11**[*De novo* Assemblies 2 - *De novo* assembly quality assessment](https://github.com/stechtmann/BL4300-5300/wiki/De-novo-Assembly---Quality-Assessment)  
+**10/9 - **[*De novo* Assemblies 1 - De Bruijn Graphs](https://github.com/stechtmann/BL4300-5300/wiki/De-Novo-Assembly-Algorithms)  
+**10/11 - **[*De novo* Assemblies 2 - *De novo* assembly quality assessment](https://github.com/stechtmann/BL4300-5300/wiki/De-novo-Assembly---Quality-Assessment)  
 [*De novo* Assemblies 3 - Dealing with heterozygosity](https://github.com/stechtmann/BL4300-5300/wiki/De-novo-Assembly---Heterozygosity)  
 **Genome Annotation**  
 [Genome Annotation 1 - Prokaryotes](https://github.com/stechtmann/BL4300-5300/wiki/Genome-Annotation---Prokaryotes)  
