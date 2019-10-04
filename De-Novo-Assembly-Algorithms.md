@@ -3,15 +3,25 @@
 
 **You only have to the read the general bioinformatics background**
 
+
+# Pre-class program install
+### Install SPAdes
+```{BASH}
+conda install spades
+```
+
 # Class notes  
-- *De novo* assembly  
-  - Unresolvable repeats  
-- Greedy Assemblers  
+- The challenge of *De novo* assembly  
 - Overlap Layout Consensus  
 - De bruijn graphs  
 
 # In-class Assignment
-- Download raw data from XX
-- Use OLC assembler
-- Use De Bruijn Graph assembler
-- Compare outputs
+### Make a directory for de novo assembly of T1 in the in_class_assignments directory
+```{BASH}
+mkdir de_novo_assembly
+```
+### Copy T1_filtered reads into this directory
+```{BASH}
+cp trimming/T1_R1_cutadapt.fastq de_novo_assembly/
+cp trimming/T1_R2_cutadapt.fastq de_novo_assembly/
+```
