@@ -1,5 +1,5 @@
 # Pre class reading
-
+[A Comprehensive Study of De Novo Genome Assemblers: Current Challenges and Future Prospective](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5826002/pdf/10.1177_1176934318758650.pdf)
 # Class Notes
 - Terminology
 - How to assess quality of *de novo* assembly
