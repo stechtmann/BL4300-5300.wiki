@@ -5,7 +5,7 @@
 - Quality filter the data using `cutadapt`
 
 # *De novo* assembly
-- Assemble the genomes using spades
+- Assemble the genome using spades
 
 # Assembly quality assessment
 - Use `quast` to determine the quality of your assembly
