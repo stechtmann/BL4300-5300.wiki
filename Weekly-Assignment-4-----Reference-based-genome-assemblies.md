@@ -10,8 +10,6 @@ conda install entrez-direct
 Link for R1 - https://drive.google.com/file/d/1PWWO5wVRRThLBXXEZjyWZHIb9udVcnCS/edit
 Link for R2 - https://drive.google.com/file/d/1mZFvpSIctuBihkOlQX9vhrkxng3cRmvK/edit
 ```
-# Map reads to the reference.
-1. Use bowtie2 to map the raw sequencing reads to the reference (Z2901).
 # Quality Assessment/Control
 1. Use Fastq to assess the quality of each of these files.
     - Were these reads of high quality?
