@@ -39,7 +39,7 @@ This is the jumping off point for BL4300-5300
 ## Genome Annotation
 **Monday 10/14** - [Genome Annotation 1 - Introduction to Annotation](https://github.com/stechtmann/BL4300-5300/wiki/Genome-Annotation---Prokaryotes)  
 **Wednesday 10/16** - [Genome Annotation 2 - Differences in Annotating Eukaryotes](https://github.com/stechtmann/BL4300-5300/wiki/Gene-Prediction---Eukaryotes)  
-**Friday 10/18** - [BLAST] - (https://github.com/stechtmann/BL4300-5300/wiki/BLAST)  
+**Friday 10/18** - [BLAST](https://github.com/stechtmann/BL4300-5300/wiki/BLAST)  
 [Assigning Function 1 - BLAST and HMMs]  
 [Assigning Function 2 - KEGG and GO]  
 
