@@ -15,3 +15,9 @@
 conda activate de_novo
 spades.py -k 21,51,71,91,111,127 --careful --pe1-1 T1_R1.cutadapt.fastq --pe1-2 T1_R2.cutadapt.fastq -o T1_spades_output
 ```
+### Check Quality of the Assembly Using QUAST
+```{BASH}
+cd T1_spades_output
+quast contigs.fasta -o Quast_contigs
+```
+Use WinSCP to open the .html file to examine the quality.
