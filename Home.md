@@ -40,8 +40,9 @@ This is the jumping off point for BL4300-5300
 **Monday 10/14** - [Gene Calling - Differences Between Prokaryotes and Eukaryotes](https://github.com/stechtmann/BL4300-5300/wiki/Gene-calling---Prokaryotes-versus-Eukaryotes)  
 **Wednesday 10/16** - [Assigning Function - BLAST and Hidden Markov Models](https://github.com/stechtmann/BL4300-5300/wiki/Assigning-Function-BLAST)  
 **Friday 10/18** - [Finish up Assigning Function and Practical Annotation](https://github.com/stechtmann/BL4300-5300/wiki/Assigning-Function----HMM-and-Practical-Annotation-of-Prokaryotes)  
-[Assigning Function 1 - BLAST and HMMs]  
-[Assigning Function 2 - KEGG and GO]  
+**Monday 10/21** - Annotating Eukaryotic Genomes
+**Wednesday 10/23** - Comparative Genomics
+**Friday 10/25** - No class - work on projects (Resource Announcement and Topic of Choice Workplan)
 
 # Gene Expression  
 [Overview]  
