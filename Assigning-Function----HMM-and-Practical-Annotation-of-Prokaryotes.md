@@ -48,7 +48,7 @@ Now that we understand the basis for gene calling and functional assignments let
 ```{BASH}
 cd /scratch_30_day_tmp/username/in_class_assignments
 mkdir prokka_annotation
-cp de_novo_T1_spades_output/contigs.fasta prokka_annotation
+cp de_novo/T1_spades_output/contigs.fasta prokka_annotation
 cd prokka_annotation
 ```
 #### Format the SPAdes assembly to be compatible with prokka
