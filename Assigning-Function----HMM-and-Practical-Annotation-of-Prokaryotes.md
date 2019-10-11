@@ -46,6 +46,7 @@ Now that we understand the basis for gene calling and functional assignments let
 
 #### Copy the T1 SPAdes assembly
 ```{BASH}
+conda activate annotation
 cd /scratch_30_day_tmp/username/in_class_assignments
 mkdir prokka_annotation
 cp de_novo/T1_spades_output/contigs.fasta prokka_annotation
