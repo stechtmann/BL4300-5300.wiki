@@ -9,7 +9,15 @@
   - L50
 
 # In class assignment
-
+### Make a directory for de novo assembly of T1 in the in_class_assignments directory
+```{BASH}
+mkdir de_novo_assembly
+```
+### Copy T1_filtered reads into this directory
+```{BASH}
+cp trimming/T1_R1_cutadapt.fastq de_novo_assembly/
+cp trimming/T1_R2_cutadapt.fastq de_novo_assembly/
+```
 ### Perform SPAdes denovo assembly on T1 data
 ```{BASH}
 conda activate de_novo
