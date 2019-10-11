@@ -1,5 +1,11 @@
 # Pre-class reading
 
+# Pre-class installation
+-  create an environment for annotation.
+```{BASH}
+conda create -n annotation prokka augustus
+```
+
 # Class Notes
 - Bayesian Statistics
 - Hidden Markov Models in genomics
@@ -61,4 +67,3 @@ This command is performing the following function.
 ```{BASH}
 prokka --outdir T1 --prefix T1 contigs_names.fasta
 ```
-
