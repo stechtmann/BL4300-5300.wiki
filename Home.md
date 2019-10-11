@@ -37,9 +37,9 @@ This is the jumping off point for BL4300-5300
 **Wednesday 10/9** - [*De novo* Assemblies 1](https://github.com/stechtmann/BL4300-5300/wiki/De-Novo-Assembly-Algorithms)  
 **Friday 10/11** - [*De novo* Assemblies 2](https://github.com/stechtmann/BL4300-5300/wiki/De-novo-Assembly-2)   
 ## Genome Annotation
-**Monday 10/14** - [Genome Annotation 1 - Introduction to Annotation](https://github.com/stechtmann/BL4300-5300/wiki/Gene-calling---Prokaryotes-versus-Eukaryotes)  
-**Wednesday 10/16** - [Genome Annotation 2 - Differences in Annotating Eukaryotes](https://github.com/stechtmann/BL4300-5300/wiki/Gene-Prediction---Eukaryotes)  
-**Friday 10/18** - [BLAST](https://github.com/stechtmann/BL4300-5300/wiki/BLAST)  
+**Monday 10/14** - [Gene Calling - Differences Between Prokaryotes and Eukaryotes](https://github.com/stechtmann/BL4300-5300/wiki/Gene-calling---Prokaryotes-versus-Eukaryotes)  
+**Wednesday 10/16** - [Assigning Function - BLAST and Hidden Markov Models](https://github.com/stechtmann/BL4300-5300/wiki/Assigning-Function-BLAST)  
+**Friday 10/18** - [Finish up Assigning Function and Practical Annotation](https://github.com/stechtmann/BL4300-5300/wiki/Assigning-Function----HMM-and-Practical-Annotation-of-Prokaryotes)  
 [Assigning Function 1 - BLAST and HMMs]  
 [Assigning Function 2 - KEGG and GO]  
 
