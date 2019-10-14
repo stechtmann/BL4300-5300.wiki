@@ -1,5 +1,5 @@
 # Pre-class reading
-
+[Pfam Overview - All sections up to summary](https://www.ebi.ac.uk/training/online/course/pfam-database-creating-protein-families/pfam-entry-types)
 # Pre-class installation
 -  create an environment for annotation.
 ```{BASH}
