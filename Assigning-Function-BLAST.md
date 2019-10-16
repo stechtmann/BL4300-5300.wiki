@@ -27,7 +27,7 @@ wget https://raw.githubusercontent.com/stechtmann/BL4300-5300/master/data/In_cla
 
 - Make a blastable database of protein sequences from the unknown Lokiarchaeote protein sequences
 ```BASH
-makeblastdb -in PROKKA_06032019.faa -dbtype prot -title Loki_protein
+makeblastdb -in Loki_protein.faa -dbtype prot -title Loki_protein
 ```
 
 - Use wget to download the `CPN_BL.fasta` from the github page
