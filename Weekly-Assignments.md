@@ -3,3 +3,4 @@
 [Weekly Assignment 3 - Genome Sequencing Technology](https://github.com/stechtmann/BL4300-5300/wiki/Weekly-Assignment-3---Genome-Sequencing-Technology)  
 [Weekly Assignment 4 - Reference based genome assemblies](https://github.com/stechtmann/BL4300-5300/wiki/Weekly-Assignment-4-----Reference-based-genome-assemblies)  
 [Weekly Assignment 5 - *De novo* Assembly](https://github.com/stechtmann/BL4300-5300/wiki/Weekly-Assignment-5----De-novo-Assembly)
+[Weekly Assignment 6 - Assigning Function BLAST](https://github.com/stechtmann/BL4300-5300/wiki/Weekly-Assignment-6)
