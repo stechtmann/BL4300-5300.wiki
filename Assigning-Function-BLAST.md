@@ -37,7 +37,7 @@ wget https://raw.githubusercontent.com/stechtmann/BL4300-5300/master/data/In_cla
 
 - Perform a blastp against the Lokiarchaeote protein db with the `CPN_BL.fasta` as your query  
 ```BASH
-blastp -db PROKKA_06032019.faa -query CPN_BL.fasta -out CPN_BLAST.txt -outfmt 7
+blastp -db Loki_protein.faa -query CPN_BL.fasta -out CPN_BLAST.txt -outfmt 7
 ```
 
 - Which of the query proteins is the best hit?  
