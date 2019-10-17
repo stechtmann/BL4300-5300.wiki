@@ -30,7 +30,7 @@ wget https://raw.githubusercontent.com/stechtmann/BL4300-5300/master/data/In_cla
 
 - Make a blastable database of protein sequences from the unknown Lokiarchaeote protein sequences
 ```BASH
-makeblastdb -in PROKKA_06032019.faa -dbtype prot -title Loki_protein
+makeblastdb -in Loki_protein.faa -dbtype prot -title Loki_protein
 ```
 
 - Use wget to download the `CPN_BL.fasta` from the github page
@@ -40,7 +40,7 @@ wget https://raw.githubusercontent.com/stechtmann/BL4300-5300/master/data/In_cla
 
 - Perform a blastp against the Lokiarchaeote protein db with the `CPN_BL.fasta` as your query  
 ```BASH
-blastp -db PROKKA_06032019.faa -query CPN_BL.fasta -out CPN_BLAST.txt -outfmt 7
+blastp -db Loki_protein.faa -query CPN_BL.fasta -out CPN_BLAST.txt -outfmt 7
 ```
 
 - Which of the query proteins is the best hit?  
