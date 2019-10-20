@@ -45,16 +45,16 @@ This is the jumping off point for BL4300-5300
 **Friday 10/25** - No class - work on projects (Resource Announcement and Topic of Choice Workplan)
 
 # Gene Expression  
-[Overview]  
-[Mapping reads to a reference]  
-[Determination of transcript counts]  
-[Differential Expression]  
-# Microbiomics  
-[Amplicon Sequencing Background]  
-[OTU binning]  
-[Diversity analysis in Phyloseq]  
-# Metagenomics  
-[Background]  
-[Assembly and Binning]  
-[Assembling Bins]  
-[Assessing Quality and Annotating Bins]  
+**Monday 10/28** - [Overview of gene Expression and Experimental Design]  
+**Wednesday 10/30** - [Mapping reads to a reference]  
+**Friday 11/1** - [Determination of transcript counts]  
+**Monday 11/4** - [Data analysis in R: Importing data into R and Differential Gene Expression]  
+**Wednesday 11/6** - [Data analysis in R: Plotting with ggplot2]  
+**Friday 11/8** - [Data analysis in R: Plotting with ggplot2]
+# Microbiomics/Metagenomics  
+**Monday 11/13** - [Data analysis in R: Plotting with ggplot2]
+**Wednesday 11/15** - [Amplicon Sequencing Background]  
+**Friday 11/17** - [OTU binning]  
+**Monday 11/18** - [Diversity analysis in Phyloseq]    
+**Wednesday 11/20** - [Shotgun Metagenomics**
+**Friday 11/22 NO CLASS - WORK ON TOPIC OF CHOICE PROJECT**
