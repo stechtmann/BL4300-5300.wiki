@@ -40,9 +40,9 @@ This is the jumping off point for BL4300-5300
 **Monday 10/14** - [Gene Calling - Differences Between Prokaryotes and Eukaryotes](https://github.com/stechtmann/BL4300-5300/wiki/Gene-calling---Prokaryotes-versus-Eukaryotes)  
 **Wednesday 10/16** - [Assigning Function - BLAST and Hidden Markov Models](https://github.com/stechtmann/BL4300-5300/wiki/Assigning-Function-BLAST)  
 **Friday 10/18** - [Finish up Assigning Function and Practical Annotation](https://github.com/stechtmann/BL4300-5300/wiki/Assigning-Function----HMM-and-Practical-Annotation-of-Prokaryotes)  
-**Monday 10/21** - Annotating Eukaryotic Genomes  
+**Monday 10/21** - [Annotating Eukaryotic Genomes](https://github.com/stechtmann/BL4300-5300/wiki/Annotating-Eukaryotic-Genomes)  
 **Wednesday 10/23** - Comparative Genomics  
-**Friday 10/25** - No class - work on projects (Resource Announcement and Topic of Choice Workplan)
+**Friday 10/25 - No class - work on projects (Resource Announcement and Topic of Choice Workplan)**
 
 # Gene Expression  
 **Monday 10/28** - [Overview of gene Expression and Experimental Design]  
@@ -51,6 +51,7 @@ This is the jumping off point for BL4300-5300
 **Monday 11/4** - [Data analysis in R: Importing data into R and Differential Gene Expression]  
 **Wednesday 11/6** - [Data analysis in R: Plotting with ggplot2]  
 **Friday 11/8** - [Data analysis in R: Plotting with ggplot2]
+
 # Microbiomics/Metagenomics  
 **Monday 11/13** - [Data analysis in R: Plotting with ggplot2]
 **Wednesday 11/15** - [Amplicon Sequencing Background]  
