@@ -16,13 +16,20 @@ None
 
 # In class activity
 
+## Helpful way of getting to scratch
+You an create "shortcuts" to particular directories using a symbolic link
+
+```{BASH}
+ln -s /scratch_30_day_tmp/smtechtm/ scratch
+```
+
 ## Prokaryotic annotation
 
 ### Set up
 
 ```{BASH}
 conda activate annotation
-cd /scratch_30_day_tmp/username/in_class_assignments
+cd ~/scratch/in_class_assignments
 mkdir prokka_annotation
 ```
 
