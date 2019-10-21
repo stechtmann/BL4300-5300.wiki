@@ -58,4 +58,4 @@ This is the jumping off point for BL4300-5300
 **Friday 11/17** - [OTU binning]  
 **Monday 11/18** - [Diversity analysis in Phyloseq]    
 **Wednesday 11/20** - [Shotgun Metagenomics**
-**Friday 11/22 NO CLASS - WORK ON TOPIC OF CHOICE PROJECT**
+**Friday 11/22 WORK ON TOPIC OF CHOICE PROJECT**
