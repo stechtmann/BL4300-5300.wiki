@@ -53,7 +53,7 @@ This is the jumping off point for BL4300-5300
 **Friday 11/8** - [Data analysis in R: Plotting with ggplot2]
 
 # Microbiomics/Metagenomics  
-**Monday 11/13** - [Data analysis in R: Plotting with ggplot2]
+**Monday 11/13** - [Data analysis in R: Plotting with ggplot2]  
 **Wednesday 11/15** - [Amplicon Sequencing Background]  
 **Friday 11/17** - [OTU binning]  
 **Monday 11/18** - [Diversity analysis in Phyloseq]    
