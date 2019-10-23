@@ -13,9 +13,9 @@ None
 1. Count the number of genes assigned to a COG
 1. Count the number of genes with E.C. numbers
 
-For fun - Can you extract the lines that have COG or EC numbers assigned to them
-Even more fun - Which COG/E.C. is found most often in this genome
-Hint: Try using unix filters such as grep and cut.
+For fun - Can you extract the lines that have COG or EC numbers assigned to them  
+Even more fun - Which COG/E.C. is found most often in this genome  
+Hint: Try using unix filters such as grep and cut.  
 
 ## Eukaryotic annotation
 
