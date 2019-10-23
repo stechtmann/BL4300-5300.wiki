@@ -41,7 +41,7 @@ This is the jumping off point for BL4300-5300
 **Wednesday 10/16** - [Assigning Function - BLAST and Hidden Markov Models](https://github.com/stechtmann/BL4300-5300/wiki/Assigning-Function-BLAST)  
 **Friday 10/18** - [Finish up Assigning Function and Practical Annotation](https://github.com/stechtmann/BL4300-5300/wiki/Assigning-Function----HMM-and-Practical-Annotation-of-Prokaryotes)  
 **Monday 10/21** - [Annotating Eukaryotic Genomes](https://github.com/stechtmann/BL4300-5300/wiki/Annotating-Eukaryotic-Genomes)  
-**Wednesday 10/23** - Comparative Genomics  
+**Wednesday 10/23** - Functional Annotation
 **Friday 10/25 - No class - work on projects (Resource Announcement and Topic of Choice Workplan)**
 
 # Gene Expression  
