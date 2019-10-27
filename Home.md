@@ -45,7 +45,7 @@ This is the jumping off point for BL4300-5300
 **Friday 10/25 - No class - work on projects (Resource Announcement and Topic of Choice Workplan)**
 
 # Gene Expression  
-**Monday 10/28** - [Overview of gene Expression and Experimental Design]  
+**Monday 10/28** - [Overview of gene Expression and Experimental Design](https://github.com/stechtmann/BL4300-5300/wiki/Overview-of-Gene-Expression-Analysis)  
 **Wednesday 10/30** - [Mapping reads to a reference]  
 **Friday 11/1** - [Determination of transcript counts]  
 **Monday 11/4** - [Data analysis in R: Importing data into R and Differential Gene Expression]  
