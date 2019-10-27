@@ -33,7 +33,7 @@ An essential portion of this project is finding a dataset that will help you in 
   - Hypothesis to be tested
   - Outline of pipeline for the analysis  
   - Description of propose figures to be generated
-- Fifteen minute meetings with Dr. Techtmann to discuss your hypothesis and workplan - **11/4/19**
+- Ten minute meetings with Dr. Techtmann to discuss your hypothesis and workplan [Meeting Sign up](https://docs.google.com/spreadsheets/d/1Ynyh6JDLV76z8LM-MYEJuNA-g5vjW3ifoei96F9dmoU/edit#gid=0)- **11/4/19**
 - Execute your pipeline/prepare figures/make presentation/**For those in BL5300 - Write paper - Before 12/4/19**
 - **BL5300 Students - Papers are due on 12/4/19**
 - **BL4300 and BL5300 Students - Presentations from 12/4/19 - 12/13/19**
