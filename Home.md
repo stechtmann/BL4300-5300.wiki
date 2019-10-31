@@ -47,7 +47,7 @@ This is the jumping off point for BL4300-5300
 # Gene Expression  
 **Monday 10/28** - [Overview of gene Expression and Experimental Design](https://github.com/stechtmann/BL4300-5300/wiki/Overview-of-Gene-Expression-Analysis)  
 **Wednesday 10/30** - [Mapping reads to a reference](https://github.com/stechtmann/BL4300-5300/wiki/Counting-Transcripts)  
-**Friday 11/1** - [Determination of transcript counts]  
+**Friday 11/1** - [Determination of transcript counts](https://github.com/stechtmann/BL4300-5300/wiki/RNA-Seq-Pipeline-Tutorial)  
 **Monday 11/4** - [Data analysis in R: Importing data into R and Differential Gene Expression]  
 **Wednesday 11/6** - [Data analysis in R: Plotting with ggplot2]  
 **Friday 11/8** - [Data analysis in R: Plotting with ggplot2]
