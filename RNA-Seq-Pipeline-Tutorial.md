@@ -29,18 +29,20 @@ wget
 
 ## Mapping with STAR
 ```{BASH}
-STAR --genomeDir GENOME_data/star --readFilesCommand zcat \
---readFilesIn RNASEQ_data/GM12878.rep1.R1.fastq.gz RNASEQ_data/GM12878.rep1.R2.fastq.gz \
---outSAMtype BAM SortedByCoordinate --outSAMunmapped Within \
---twopassMode Basic --outFilterMultimapNmax 1 --quantMode TranscriptomeSAM \
---outFileNamePrefix "RNASEQ_data/star_GM12878_rep1/"
+STAR --genomeDir star --readFilesCommand zcat --readFilesIn GM12878.1.R1.fastq.gz GM12878.1.R2.fastq.gz --outSAMtype BAM SortedByCoordinate --outSAMunmapped Within --twopassMode Basic --outFilterMultimapNmax 1 --quantMode TranscriptomeSAM --outFileNamePrefix "GM12872.1"
 ```
+Notes
+-  `genomeDir` - Directory where you reference genome is
+-  `readFilesCommand` - Notes on how to process the read files (in this case use zcat to unzip them)
+-  `readFilesIn` - The forward and reverse reads
+-  `outSAMtype` - Type of output file
+-  `outSAMunmapped` - output unmapped reads within the main SAM file
+-  'twopassMode' - Use two pass mapping for better mapping of intron junctions.
+-  `outFilterMultimapNmax` - max number of multiple alignments allowed for a read
+-  `quantMode` - output SAM/BAM alignments to transcriptome into a separate file
+-  `outFileNamePrefix` - name for output file
 
 ## Counting transcripts with RSEM
 ```{BASH}
-/home/ycl6/tools/RSEM/rsem-calculate-expression --bam --no-bam-output \
---paired-end --forward-prob 0 \
-RNASEQ_data/star_GM12878_rep1/Aligned.toTranscriptome.out.bam \
-GENOME_data/rsem/GRCh38 RNASEQ_data/rsem_GM12878_rep1/rsem >& \
-RNASEQ_data/rsem_GM12878_rep1/rsem.log
+rsem-calculate-expression --bam --no-bam-output --paired-end --forward-prob 0 GM12872.1Aligned.toTranscriptome.out.bam rsem/GRCh38 out >& rsem.log
 ```
