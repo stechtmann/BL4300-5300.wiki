@@ -38,7 +38,7 @@ gunzip Homo_sapiens.GRCh38.dna.primary_assembly.fa.gz
 conda activate RNASeq
 mkdir star
 STAR --runMode genomeGenerate --genomeDir star --genomeFastaFiles Homo_sapiens.GRCh38.dna.primary_assembly.fa --sjdbGTFfile Homo_sapiens.GRCh38.86.gt
-
+```
 ## Mapping with STAR
 ```{BASH}
 STAR --genomeDir star --readFilesCommand zcat --readFilesIn GM12878.1.R1.fastq.gz GM12878.1.R2.fastq.gz --outSAMtype BAM SortedByCoordinate --outSAMunmapped Within --twopassMode Basic --outFilterMultimapNmax 1 --quantMode TranscriptomeSAM --outFileNamePrefix "GM12872.1"
