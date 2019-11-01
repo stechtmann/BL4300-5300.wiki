@@ -1,4 +1,3 @@
-# Before class
 ## Tutorial model.
 A lot of this tutorial is borrowed from a larger tutorial - https://ycl6.gitbooks.io/rna-seq-data-analysis/rna-seq_analysis_workflow.html  
 ## Create and RNASeq environment
