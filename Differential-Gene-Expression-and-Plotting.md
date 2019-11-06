@@ -86,3 +86,28 @@ How many significantly different genes?
 res.anno <- res2 %>%
   inner_join(anno, by=c("row"="ensgene"))
 ```
+
+# Plotting
+
+# Basic plotting
+
+DESeq has a basic plotting function `plotCounts` which allows you to plot the expression of a particular gene
+```{R}
+plotCounts(dds, gene="INSERTrowID", intgroup="dex")
+```
+
+You can return the raw data for this gene by adding `returnData=TRUE`
+```{R}
+plotCounts(dds, gene="INSERTrowID", intgroup="dex", returnData=TRUE)
+```
+
+This is not the prettiest plot.  Using ggplot2 you have much greater control over what is plotted and make many different types of plots
+
+Example plot
+```{R}
+plotCounts(dds, gene="INSERTrowID", intgroup="dex", returnData=TRUE) %>%
+  ggplot(aes(dex,count))+
+  geom_boxplot(aes(fill=dex))+
+  scale_y_log10() + 
+  ggtitle("INSERT GENE NAME") 
+```
