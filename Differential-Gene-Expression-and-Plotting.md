@@ -79,6 +79,6 @@ How many significantly different genes?
 
 ### Join the annotations with results file
 ```{R}
-res.anno <- res %>%
-  inner_join(anno, by=c("row","ensgene"))
+res.anno <- res2 %>%
+  inner_join(anno, by=c("row"="ensgene"))
 ```
