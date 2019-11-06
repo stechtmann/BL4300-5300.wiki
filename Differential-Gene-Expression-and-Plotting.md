@@ -1,3 +1,7 @@
+# Useful resources
+[R for Data Science](https://r4ds.had.co.nz/)
+[R Graphics Cookbook](http://www.cookbook-r.com/Graphs/)
+
 # Class Notes
 - Differential Gene
 - Stats for differential gene expression
