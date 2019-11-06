@@ -20,6 +20,7 @@ BiocManager::install("DESeq2")
 ```{R}
 library(readr)
 library(tidyverse)
+library(DESeq2)
 ```
 
 ### importing data into R.
