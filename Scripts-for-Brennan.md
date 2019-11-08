@@ -9,7 +9,7 @@ mkdir annotation
 ```
 # Quality control
 ```{BASH}
-fastq 1054_116-G3_S770-S540__GTCCTAAG-AGCTACCA__S15_R2_001.fastq.gz --outdir=fastqc/
+fastqc 1054_116-G3_S770-S540__GTCCTAAG-AGCTACCA__S15_R2_001.fastq.gz --outdir=fastqc/
 ```
 Repeat for all files
 # Quality Trimming
