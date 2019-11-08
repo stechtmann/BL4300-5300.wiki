@@ -65,7 +65,7 @@ dds.data <- DESeqDataSetFromMatrix(countData=mycounts,
                               colData=metadata, 
                               design=~dex, 
                               tidy=TRUE)
-dds
+dds.data
 ```
 
 ### Run DESeq
