@@ -75,7 +75,7 @@ dds <- DESeq(dds.data)
 
 ### Gather the results
 ```{R}
-res <- results(dds, tidy=TRUE)
+res <- results(dds, contrast=c("dex","control","treated"), tidy=TRUE)
 res <- tbl_df(res)
 res
 ```
@@ -84,6 +84,11 @@ res
 res2 <- arrange(res, padj)
 ```
 How many significantly different genes?
+
+```{R}
+res3 <- filter(res2, padj<=0.05 & log2FoldChange>=2)
+res4 <- filter(res2, padj<=0.05 & log2FoldChange<=-2)
+```
 
 ### Join the annotations with results file
 ```{R}
