@@ -115,3 +115,34 @@ plotCounts(dds, gene="INSERTrowID", intgroup="dex", returnData=TRUE) %>%
   scale_y_log10() + 
   ggtitle("INSERT GENE NAME") 
 ```
+### More fun with plotting PCA
+
+Before plotting a PCA you must transform your count data:  Log transformation is often a common transformation to prepare data for PCA.
+
+```{R}
+rld=rlog(dds)
+```
+This is a basic PCA command
+```{R}
+plotPCA(rld, intgroup = "dex")
+```
+To have more control of of the plot you can extract the needed information  
+
+This command extracts the PCA coordinates
+```{R}
+pcaData <- plotPCA(rld, intgroup=c("dex"), returnData=TRUE)
+```
+This command extracts the percent variance explained by each axis
+```{R}
+percentVar <- round(100 * attr(pcaData, "percentVar"))
+```
+
+This takes that data and uses ggplot to make a prettier plot
+```{R}
+ggplot(pcaData, aes(PC1, PC2, color=dex, shape=dex)) +
+  geom_point(size=3) +
+  xlab(paste0("PC1: ",percentVar[1],"% variance")) +
+  ylab(paste0("PC2: ",percentVar[2],"% variance")) + 
+  coord_fixed()+
+  theme_bw()
+```
