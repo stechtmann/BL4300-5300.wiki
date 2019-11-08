@@ -39,4 +39,14 @@ Repeat for all assemblies.
 ```{BASH}
 prokka --outdir annotation/1054_116-G3_prokka --prefix 1054_116-G3 assembly/1054_116_G3_Spades_output/contigs_names.fa --locustag 1054_116_G3
 ```
+# Searching for CooS genes
+- Create a new directory called `CooS_hmm`
+```{BASH}
+mkdir Coos_hmm
+```
+- Download your HMM in a `.hmm` format and upload to `CooS_hmm` directory
 
+### Search the .faa files from your annotations with you HMM
+```{BASH}
+hmmsearch CooS_hmm/CooS.hmm annotation/1054_116-G3_prokka/1054_116-G3.faa > CooS_hmm/1054_116-G3.out
+```
