@@ -57,5 +57,5 @@ This is the jumping off point for BL4300-5300
 **Wednesday 11/15** - [Amplicon Sequencing Background]  
 **Friday 11/17** - [OTU binning]  
 **Monday 11/18** - [Diversity analysis in Phyloseq]    
-**Wednesday 11/20** - [Shotgun Metagenomics**
+**Wednesday 11/20** - [Shotgun Metagenomics]  
 **Friday 11/22 WORK ON TOPIC OF CHOICE PROJECT**
