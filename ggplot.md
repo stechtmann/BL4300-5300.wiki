@@ -9,7 +9,7 @@ res=mutate(res,significance=ifelse(padj<0.05,"Significant","Non-significant"))
 ### Make a basic XY scatter plot with Log2FoldChange as the x-axis and adjusted p-value as the y-axis using ggplot
 ```{R}
 ggplot(res)+
-  geom_point(aes(x=log2FoldChange, y=padj)
+  geom_point(aes(x=log2FoldChange, y=padj))
 ```
 - add color for significance
 - change to a line plot
