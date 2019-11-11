@@ -19,7 +19,7 @@ ggplot(res)+
 
 ```{R}
 ggplot(res) +
-  geom_point(aes(x=log2FoldChange, y=-log10(padj), colour=threshold)) +
+  geom_point(aes(x=log2FoldChange, y=-log10(padj), colour=significance)) +
   ggtitle("Mov10 overexpression") +
   xlab("log2 fold change") + 
   ylab("-log10 adjusted p-value") +
