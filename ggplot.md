@@ -15,6 +15,23 @@ ggplot(res)+
 - change to a line plot
 - flip the axis
 
+### Volcano plot
+
+```{R}
+ggplot(res) +
+  geom_point(aes(x=log2FoldChange, y=-log10(padj), colour=threshold)) +
+  ggtitle("Mov10 overexpression") +
+  xlab("log2 fold change") + 
+  ylab("-log10 adjusted p-value") +
+  #scale_y_continuous(limits = c(0,50)) +
+  theme(legend.position = "none",
+        plot.title = element_text(size = rel(1.5), hjust = 0.5),
+        axis.title = element_text(size = rel(1.25)))  +
+  theme_bw()
+```
+
+### Plot expression of a particular gene
+
 DESeq has a basic plotting function `plotCounts` which allows you to plot the expression of a particular gene
 ```{R}
 plotCounts(dds, gene="INSERTrowID", intgroup="dex")
@@ -40,20 +57,7 @@ plotCounts(dds, gene="INSERTrowID", intgroup="dex", returnData=TRUE) %>%
   scale_y_log10() + 
   ggtitle("INSERT GENE NAME") 
 ```
-### Volcano plot
 
-```{R}
-ggplot(res) +
-  geom_point(aes(x=log2FoldChange, y=-log10(padj), colour=threshold)) +
-  ggtitle("Mov10 overexpression") +
-  xlab("log2 fold change") + 
-  ylab("-log10 adjusted p-value") +
-  #scale_y_continuous(limits = c(0,50)) +
-  theme(legend.position = "none",
-        plot.title = element_text(size = rel(1.5), hjust = 0.5),
-        axis.title = element_text(size = rel(1.25)))  +
-  theme_bw()
-```
 
 ### More fun with plotting PCA
 
