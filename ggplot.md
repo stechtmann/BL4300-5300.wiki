@@ -74,4 +74,4 @@ ggplot(res) +
         plot.title = element_text(size = rel(1.5), hjust = 0.5),
         axis.title = element_text(size = rel(1.25)))  +
   theme_bw()
-```{R}
+```
