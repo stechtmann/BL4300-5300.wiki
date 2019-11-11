@@ -58,7 +58,7 @@ ggplot(pcaData, aes(PC1, PC2, color=dex, shape=dex)) +
 
 ### Even more fun volcano plot
 
-``{R}
+```{R}
 threshold_OE <- res$padj <0.05
 length(which(threshold_OE))
 res$threshold<-threshold_OE
