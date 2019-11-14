@@ -1,9 +1,16 @@
 # Pre-class Exercise
 
 ### Download data
-Download and unzip this [data directory](http://www.mothur.org/w/images/d/d6/MiSeqSOPData.zip) (You need to clear off some of the old space for this.  Best way to do this would to be to remove some of the old miniconda environments from your home directory to free up space).
+Create a directory for `16S_Seq`
 
-Download the taxonomic dataset [SILVA](https://benjjneb.github.io/dada2/training.html)
+Download and unzip this [data directory](http://www.mothur.org/w/images/d/d6/MiSeqSOPData.zip) into the `16S_Seq` directory (You need to clear off some of the old space for this.  Best way to do this would to be to remove some of the old miniconda environments from your home directory to free up space).
+
+Download the taxonomic dataset from SILVA into the `16S_Seq` directory.  
+[Taxa training set](https://zenodo.org/record/1172783/files/silva_nr_v132_train_set.fa.gz?download=1)  
+[Taxa Assignment](https://zenodo.org/record/1172783/files/silva_species_assignment_v132.fa.gz?download=1)  
+[SILVA License](https://zenodo.org/record/1172783/files/SILVA_LICENSE?download=1)  
+
+
 
 ### Install packages
 ```{R}
