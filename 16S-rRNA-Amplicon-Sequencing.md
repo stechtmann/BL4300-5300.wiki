@@ -9,7 +9,7 @@ Download the taxonomic dataset [SILVA](https://benjjneb.github.io/dada2/training
 ```{R}
 if (!requireNamespace("BiocManager", quietly = TRUE))
     install.packages("BiocManager")
-BiocManager::install("dada2", version = "3.10")
+BiocManager::install("dada2")
 BiocManager::install("phyloseq")
 ```
 
