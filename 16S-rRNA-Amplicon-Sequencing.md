@@ -67,14 +67,14 @@ out <- filterAndTrim(fnFs, filtFs, fnRs, filtRs, truncLen=c(240,160),
 ### Learning Error Rates and Correcting Error Rates
 
 ```{R}
-errF <- learnErrors(filtFs, multithread=TRUE)
-errR <- learnErrors(filtRs, multithread=TRUE)
+errF <- learnErrors(filtFs)
+errR <- learnErrors(filtRs)
 plotErrors(errF, nominalQ=TRUE)
 ```
 ### Calling ASVs
 ```{R}
-dadaFs <- dada(filtFs, err=errF, multithread=TRUE)
-dadaRs <- dada(filtRs, err=errR, multithread=TRUE)
+dadaFs <- dada(filtFs, err=errF)
+dadaRs <- dada(filtRs, err=errR)
 ```
 Check to see if it worked
 ```{R}
@@ -93,7 +93,7 @@ dim(seqtab)
 ```
 ### Removing Chimeras
 ```{R}
-seqtab.nochim <- removeBimeraDenovo(seqtab, method="consensus", multithread=TRUE, verbose=TRUE)
+seqtab.nochim <- removeBimeraDenovo(seqtab, method="consensus", verbose=TRUE)
 dim(seqtab.nochim)
 ```
 Calculate the percentage of chimeras
@@ -102,5 +102,9 @@ sum(seqtab.nochim)/sum(seqtab)
 ```
 ### Assigning Taxonomy
 ```{R}
-taxa <- assignTaxonomy(seqtab.nochim, "~/tax/silva_nr_v132_train_set.fa.gz")
+taxa <- assignTaxonomy(seqtab.nochim, "silva_nr_v132_train_set.fa.gz")
+taxa <- addSpecies(taxa, "silva_species_assignment_v132.fa.gz")
+taxa.print <- taxa # Removing sequence rownames for display only
+rownames(taxa.print) <- NULL
+head(taxa.print)
 ```
