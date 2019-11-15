@@ -32,6 +32,7 @@ BiocManager::install("phyloseq")
 ### Read data into R
 Tell R where your data directory is
 ```{R}
+library(dada2)
 path <- "~/MiSeq_SOP" # CHANGE ME to the directory containing the fastq files after unzipping.
 list.files(path)
 ```
