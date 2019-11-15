@@ -40,7 +40,7 @@ An essential portion of this project is finding a dataset that will help you in 
 
 # Presentation Signup Sheet and Rubric
 [Sign up sheet](https://docs.google.com/spreadsheets/d/1t8IL-ANVvMzGH5Mhd4IiNQucZs3n4NH7gJTxXlbVAW0/edit?usp=sharing)  
-[Presentation Rubric](https://drive.google.com/open?id=1DzPvv6e2EVhQgiQRyWmrZDGMDM5LPsUA)
+[Presentation Rubric](https://drive.google.com/open?id=1DzPvv6e2EVhQgiQRyWmrZDGMDM5LPsUA)  
 [Paper Rubric](https://drive.google.com/open?id=1YWA_ukxejQotWW4c8Ep4oQqG7NKF-w9-)
 # Tips for Success on this project
 1. **Start early:**  The sooner you identify the question or dataset that you're interested in the better.
