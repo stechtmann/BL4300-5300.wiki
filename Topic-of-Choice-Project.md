@@ -40,8 +40,8 @@ An essential portion of this project is finding a dataset that will help you in 
 
 # Presentation Signup Sheet and Rubric
 [Sign up sheet](https://docs.google.com/spreadsheets/d/1t8IL-ANVvMzGH5Mhd4IiNQucZs3n4NH7gJTxXlbVAW0/edit?usp=sharing)  
-[Rubric](https://drive.google.com/a/mtu.edu/file/d/12r9CUHQp23csQrQrtd2S4og6mkmdXmqD/view?usp=sharing)
-
+[Presentation Rubric](https://drive.google.com/open?id=1DzPvv6e2EVhQgiQRyWmrZDGMDM5LPsUA)
+[Paper Rubric](https://drive.google.com/open?id=1YWA_ukxejQotWW4c8Ep4oQqG7NKF-w9-)
 # Tips for Success on this project
 1. **Start early:**  The sooner you identify the question or dataset that you're interested in the better.
 1. **Choose something that relates your research:**  If you're doing research in a lab pick something that has relevance to you.  This will provide the added motivation to complete the assignment.  So try to pick a dataset similar to what you're planning on working on as part your thesis/dissertation or related to what you're interested in.  If you're not currently working in a lab pick something that you are really interested in.
