@@ -58,7 +58,7 @@ ord.pcoa.bray <- ordinate(ps.prop, method="PCoA", distance="bray")
 ```
 #### Plot
 ```{R}
-plot_ordination(ps.prop, ord.nmds.bray, color="When", title="Bray PCoA")
+plot_ordination(ps.prop, ord.pcoa.bray, color="When", title="Bray PCoA")
 ```
 
 ## Taxonomic Diversity
