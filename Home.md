@@ -56,6 +56,6 @@ This is the jumping off point for BL4300-5300
 **Monday 11/13** - [Data analysis in R: Plotting with ggplot2](https://github.com/stechtmann/BL4300-5300/wiki/ggplot)  
 **Wednesday 11/15** - [Amplicon Sequencing Background](https://github.com/stechtmann/BL4300-5300/wiki/16S-rRNA-Amplicon-Sequencing)  
 **Friday 11/17** - [OTU binning](https://github.com/stechtmann/BL4300-5300/wiki/16S-rRNA-Amplicon-Sequencing)  
-**Monday 11/18** - [Diversity analysis in Phyloseq]    
+**Monday 11/18** - [Diversity analysis in Phyloseq](https://github.com/stechtmann/BL4300-5300/wiki/16S-rRNA-diversity)    
 **Wednesday 11/20** - [Shotgun Metagenomics]  
 **Friday 11/22 WORK ON TOPIC OF CHOICE PROJECT**
