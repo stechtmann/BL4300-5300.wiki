@@ -1,8 +1,8 @@
 # Notes
 ### Downloading from SRA with fastq-dum
-Download sratoolkit into your software directory
+Download sratoolkit into your scratch directory
 ```{BASH}
-cd ~/software
+cd scratch/
 wget https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-centos_linux64.tar.gz
 ```
 Unpack the sratoolkit
@@ -13,7 +13,7 @@ This will create a directory with many directories.
 
 Download SRA archive of interest
 ```
-cd ~/software/sratoolkit.current-centos_linux64/bin
+cd ~/scratch/sratoolkit.current-centos_linux64/bin
 fasterq-dump SRR8475083 -O ~/scratch/topic_of_choice
 ```
 You have to make a topic of choice directory on scratch to move the file there.
