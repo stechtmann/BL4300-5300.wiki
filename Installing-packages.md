@@ -20,9 +20,11 @@ conda config --add channels bioconda
 conda config --add channels conda-forge
 ```
 
-# Install fastqc for quality assessment of raw sequencing data
+# Install packages for genomics
 ```{BASH}
-conda install fastqc
+conda create -n de_novo -c bioconda -c conda-forge fastqc=0.11.5\
+trimmomatic=0.36 spades=3.11.1 quast=5.0.2\
+bowtie2=2.2.5 java-jdk=8.0.112 samtools --yes
 ```
 - During installation you will be asked if you want to proceed - you can say `y`  
 # Install script for downloading data from google drive
@@ -49,36 +51,3 @@ source ~/.bashrc
 ```
 -  Next time you log in you will automatically have access to this script
 -  You should now have the ability to run gdown.pl from anywhere.
-# Install cutadapt for quality trimming and filtering
-```{BASH}
-conda install cutadapt
-```
--  During installation, you will be asked if you want to install new packages. You can reply with `y`.
-# Install bowtie2 for mapping reads to reference
-```{BASH}
-conda install bowtie2
-```
--  During installation, you will be asked if you want to install new packages. You can reply with `y`.
-
-# Install hisat2 for mapping reads to reference
-Hisat2 was created for python 2, so we need to activate the python 2 so we must create and environment for python 2
-
-## Create an environment for packages that need python 2
-```{BASH}
-conda create --name py2 python=2.7
-```
--  During creation of the enviornment, you will be asked if you want to install new packages. You can reply with `y`.
-
-## Install Hisat2
-```{BASH}
-conda activate py2
-conda install hisat2
-```
--  During installation, you will be asked if you want to install new packages. You can reply with `y`.
-
-You can then run hisat2 commands.  
-
-When you're finished deactivate the py2 environment
-```{BASH}
-conda deactivate
-```
