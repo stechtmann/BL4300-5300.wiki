@@ -22,9 +22,9 @@ conda config --add channels conda-forge
 
 # Install packages for genomics
 ```{BASH}
-conda create -n de_novo -c bioconda -c conda-forge fastqc=0.11.5 \
-             trimmomatic=0.36 spades=3.11.1 quast=5.0.2 \
-             bowtie2=2.2.5 java-jdk=8.0.112 samtools --yes
+conda create -n Applied_Genomics -c bioconda -c conda-forge fastqc \
+             trimmomatic spades quast \
+             bowtie2 java-jdk samtools --yes
 ```
 - During installation you will be asked if you want to proceed - you can say `y`  
 # Install script for downloading data from google drive
