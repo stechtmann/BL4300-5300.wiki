@@ -1,4 +1,4 @@
-# Overview
+1. # Overview
 This project is designed to give students applicable experience in developing a bioinformatic pipeline to analyze data in pursuit of testing a hypothesis in a semester-long research project.  Students will perform the following
 1. Choose a topic and dataset to perform a semester-long research project. **For BL4300 choose from the list of topics** 
 1. Identify a dataset and develop a testable hypothesis for that dataset.  **For BL4300 choose from the list of topics**
@@ -26,19 +26,19 @@ An essential portion of this project is finding a dataset that will help you in 
 
 **Topics for BL4300 Students**
 1) Impacts of biocides on E. coli gene expression 
-> a. Type of data – RNASeq
-> b.GEO ID - GSE124673 https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE124673 
-> c. Brief description: E. coli MG1655 was exposed to one out of ten biocides (antiseptics and disinfectants) for long (7-12h) term, in triplicate. Controls for this group (no exposure) are also in triplicate. In addition, E.coli was exposed to one out of three biocides for short term (30min). Controls for this group are also in triplicate.
+a. Type of data – RNASeq  
+b.GEO ID - GSE124673 https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE124673  
+c. Brief description: E. coli MG1655 was exposed to one out of ten biocides (antiseptics and disinfectants) for long (7-12h) term, in triplicate. Controls for this group (no exposure) are also in triplicate. In addition, E.coli was exposed to one out of three biocides for short term (30min). Controls for this group are also in triplicate.  
 2) Directed evolution of E. coli adapted to biocides and antimicrobial nanoparticles
-> a. Type of data – Genomic (DNA)
-> b. E. coli was adapted to DBNPA (biocide) and Silver nanoparticles (Ag-NP).  After 10 transfers the E. coli was much more resistant to the antimicrobials compared to the control. 
+a. Type of data – Genomic (DNA)  
+b. E. coli was adapted to DBNPA (biocide) and Silver nanoparticles (Ag-NP).  After 10 transfers the E. coli was much more resistant to the antimicrobials compared to the control.  
 3) Under ice metagenomes
-> a. Type of data – Genomic (DNA).
-> b. Metagenomes were generated from three time points from the Keweenaw Waterway at the beginning middle and end of ice cover.
+a. Type of data – Genomic (DNA)  
+b. Metagenomes were generated from three time points from the Keweenaw Waterway at the beginning middle and end of ice cover.  
 4) Transcriptional profiling of Arabidopsis thaliana seeds exposed to red and far-red light.
-> a. RNA Seq
-> b. GEO ID - GSE134019 https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE134019 
-> c. The goal of this study was to compare the transcriptional profile (RNA-seq) of imbibed Arabidopsis thaliana Columbia-0 ecotype seeds that were treated with a 20 min red or far red pulse. The red-light pulse induces germination.
+a. RNASeq  
+b. GEO ID - GSE134019 https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE134019   
+c. The goal of this study was to compare the transcriptional profile (RNA-seq) of imbibed Arabidopsis thaliana Columbia-0 ecotype seeds that were treated with a 20 min red or far red pulse. The red-light pulse induces germination.  
 
 
 # Approximate Timeline
