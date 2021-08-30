@@ -47,20 +47,11 @@ Markdown is a very useful to comment your code and create formatted text files t
   - Press the green commit changes button.  
 
 *Exercise Part 2*  
-- Share the instructions for your paper airplane with a partner by sending the respository to them
+- Share the instructions for your paper airplane with a partner by sending the repository to them
 - Have them follow the instructions
 - Use the edit command to edit the instructions for your partner 
 - Title your proposed changes and provide a detailed description of your changes. 
 - Click propose file change.
 - Click create a pull request and detail your changes and click create pull request.
-
-*Exercise Part 3*
-- Once your partner has created a pull request, navigate to your airplane repository and click pull requests.
-- Click on the new pull request
-- Click on the revised file to see the changes that your partner made.
-- Review the changes and submit feed back.
-- If you approve the changes, you can merge the changed files into your code.
-- Commit your changes.
-- Check to see that the changes have been made in your code.
 
 *Report back to the class*
