@@ -18,20 +18,20 @@ You will find the raw data for your project.  There should be three files that s
 [Resource announcement datasets](https://drive.google.com/drive/u/1/folders/1QCLWxp2yEifANjFKIhOxlKKCUsH1Tas7)
 
 # Sign up sheet
-Two people will be using the same dataset.  Please sign up for the dataset of choice by 9/30/2019  
+Two people will be using the same dataset.  Please sign up for the dataset of choice by 9/17/2021  
 [Resource announcement signup sheet](https://docs.google.com/spreadsheets/d/1vwm1s-4wR0ha4o4fAiGu8lUBnOlwmQZxzdddz7g6g1s/edit?usp=sharing)
 
 # Approximate timeline  
-Sign up - **9/30/19**  
-Set up project repository - **10/7/19**  
-QA/QC of data -  **10/7/19**  
-Assembly of data - **10/14/19**  
-Annotation of data - **10/21/19**  
-Analysis of data - **10/28/19**   
-Finish report - **11/4/19**  
+Sign up - **9/24/21**  
+Set up project repository - **9/29/21**  
+QA/QC of data -  **9/29/21**  
+Assembly of data - **10/8/21**  
+Annotation of data - **10/22/21**  
+Analysis of data - **10/28/21**   
+Finish report - **11/5/21**  
 
 # Links for commonly used programs
-[Cutadapt](https://cutadapt.readthedocs.io/en/stable/)  
+[Cutadapt](http://www.usadellab.org/cms/?page=trimmomatic)  
 [SPAdes](http://spades.bioinf.spbau.ru/release3.11.1/manual.html)  
 [ABySS](http://www.bcgsc.ca/platform/bioinfo/software/abyss)  
 [Prokka](https://github.com/tseemann/prokka)  
