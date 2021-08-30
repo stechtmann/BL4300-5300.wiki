@@ -1,14 +1,14 @@
 # Overview
 This project is designed to give students applicable experience in developing a bioinformatic pipeline to analyze data in pursuit of testing a hypothesis in a semester-long research project.  Students will perform the following
-1. Choose a topic and dataset to perform a semester-long research project.  
-1. Identify a dataset and develop a testable hypothesis for that dataset.  
+1. Choose a topic and dataset to perform a semester-long research project. **For BL4300 choose from the list of topics** 
+1. Identify a dataset and develop a testable hypothesis for that dataset.  **For BL4300 choose from the list of topics**
 1. Design a pipeline and execute the pipeline to analyze the dataset.  
 1. Produce three publication quality figures.  
-1. Document all work with reproducible code in a github repository
-1. Prepare a 10-minute presentation at the end of the semester.  
-1. **BL5300 Students Only** - Write a 15 page paper on the project
+1. Document all work with reproducible code in a GitHub repository
+1. Write a 15-page paper 
+1. **BL5300 Students Only** - Prepare a 20-minute presentation on the data
 
-# Topic Clasifications
+# Topic Classifications
 Please pick a general field for your project  
 1. Genome analysis (**de novo** or reference-based)  
 1. Differential Gene Expression  
@@ -24,24 +24,42 @@ An essential portion of this project is finding a dataset that will help you in 
 
 **Note:** The goal of this project is not to just reproduce another groups work.  The purpose if for you to test a specific hypothesis.  Therefore, if you are using previously published data consider if there are analyses that were not done the first time that you could add to the other results that might be value added and help to address your hypothesis.
 
+**Topics for BL4300 Students**
+1)	Impacts of biocides on E. coli gene expression 
+a.	Type of data – RNASeq
+b.	GEO ID - GSE124673 https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE124673 
+c.	Brief description: E. coli MG1655 was exposed to one out of ten biocides (antiseptics and disinfectants) for long (7-12h) term, in triplicate. Controls for this group (no exposure) are also in triplicate. In addition, E.coli was exposed to one out of three biocides for short term (30min). Controls for this group are also in triplicate.
+2)	Directed evolution of E. coli adapted to biocides and antimicrobial nanoparticles
+a.	Type of data – Genomic (DNA)
+b.	E. coli was adapted to DBNPA (biocide) and Silver nanoparticles (Ag-NP).  After 10 transfers the E. coli was much more resistant to the antimicrobials compared to the control. 
+3)	Under ice metagenomes
+a.	Type of data – Genomic (DNA).
+b.	Metagenomes were generated from three time points from the Keweenaw Waterway at the beginning middle and end of ice cover.
+4)	Transcriptional profiling of Arabidopsis thaliana seeds exposed to red and far-red light.
+a.	RNA Seq
+b.	GEO ID - GSE134019 https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE134019 
+c.	The goal of this study was to compare the transcriptional profile (RNA-seq) of imbibed Arabidopsis thaliana Columbia-0 ecotype seeds that were treated with a 20 min red or far red pulse. The red-light pulse induces germination.
+
+
 # Approximate Timeline
-- Identify topic and dataset - **10/4/19**
-- Develop hypothesis - **10/11/19**
-- Submit Workplan with the following - **10/28/19**
+- Identify topic and dataset - **10/1/21**
+- Develop hypothesis - **10/11/21**
+- Submit Workplan with the following - **10/25/21**
   - brief background (~ 1 paragraph)
   - List of at least 10 citations from primary literature to support your hypothesis and background
   - Hypothesis to be tested
   - Outline of pipeline for the analysis  
   - Description of propose figures to be generated
-- Ten minute meetings with Dr. Techtmann to discuss your hypothesis and workplan [Meeting Sign up](https://docs.google.com/spreadsheets/d/1Ynyh6JDLV76z8LM-MYEJuNA-g5vjW3ifoei96F9dmoU/edit#gid=0)- **11/4/19**
-- Execute your pipeline/prepare figures/make presentation/**For those in BL5300 - Write paper - Before 12/4/19**
-- **BL5300 Students - Papers are due on 12/4/19**
-- **BL4300 and BL5300 Students - Presentations from 12/4/19 - 12/13/19**
+- Ten minute meetings with Dr. Techtmann to discuss your hypothesis and workplan [Meeting Sign up](https://docs.google.com/spreadsheets/d/1Ynyh6JDLV76z8LM-MYEJuNA-g5vjW3ifoei96F9dmoU/edit#gid=0)- **11/1/21**
+- Execute your pipeline/prepare figures/make presentation/**For those in BL5300 - Presentations start 11/29/21**
+- **BL5300 Students - Presentations begin on on 11/29/21**
+- **BL4300 and BL5300 Students - Papers are due 12/10/21**
 
 # Presentation Signup Sheet and Rubric
 [Sign up sheet](https://docs.google.com/spreadsheets/d/1t8IL-ANVvMzGH5Mhd4IiNQucZs3n4NH7gJTxXlbVAW0/edit?usp=sharing)  
-[Presentation Rubric](https://drive.google.com/open?id=1DzPvv6e2EVhQgiQRyWmrZDGMDM5LPsUA)  
 [Paper Rubric](https://drive.google.com/open?id=1YWA_ukxejQotWW4c8Ep4oQqG7NKF-w9-)
+[Presentation Rubric](https://drive.google.com/open?id=1DzPvv6e2EVhQgiQRyWmrZDGMDM5LPsUA)  
+
 # Tips for Success on this project
 1. **Start early:**  The sooner you identify the question or dataset that you're interested in the better.
 1. **Choose something that relates your research:**  If you're doing research in a lab pick something that has relevance to you.  This will provide the added motivation to complete the assignment.  So try to pick a dataset similar to what you're planning on working on as part your thesis/dissertation or related to what you're interested in.  If you're not currently working in a lab pick something that you are really interested in.
