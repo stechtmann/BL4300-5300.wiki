@@ -26,9 +26,9 @@ An essential portion of this project is finding a dataset that will help you in 
 
 **Topics for BL4300 Students**
 1) Impacts of biocides on E. coli gene expression 
-a. Type of data – RNASeq\
-b.GEO ID - GSE124673 https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE124673\
-c. Brief description: E. coli MG1655 was exposed to one out of ten biocides (antiseptics and disinfectants) for long (7-12h) term, in triplicate. Controls for this group (no exposure) are also in triplicate. In addition, E.coli was exposed to one out of three biocides for short term (30min). Controls for this group are also in triplicate.\
+a. Type of data – RNASeq  
+b.GEO ID - GSE124673 https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE124673  
+c. Brief description: E. coli MG1655 was exposed to one out of ten biocides (antiseptics and disinfectants) for long (7-12h) term, in triplicate. Controls for this group (no exposure) are also in triplicate. In addition, E.coli was exposed to one out of three biocides for short term (30min). Controls for this group are also in triplicate.  
 2) Directed evolution of E. coli adapted to biocides and antimicrobial nanoparticles
 a. Type of data – Genomic (DNA)  
 b. E. coli was adapted to DBNPA (biocide) and Silver nanoparticles (Ag-NP).  After 10 transfers the E. coli was much more resistant to the antimicrobials compared to the control.  
