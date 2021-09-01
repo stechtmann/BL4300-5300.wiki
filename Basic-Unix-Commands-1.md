@@ -1,8 +1,8 @@
 # Pre-class reading
-**Required Reading**
+**Required Reading**  
 Chapter 1 in the Computing Skills for Biologists up to 1.6
 
-**Helpful**
+**Helpful**  
 [Software carpentry Unix shell introduction ](https://v4.software-carpentry.org/shell/index.html)  (Introduction, Files and Directories, Creating and deleting)   
 [Software Carpentries Unix Shell - Sections on Pipes and Filters and the secure shell](https://v4.software-carpentry.org/shell/index.html)  
 For the secure shell section only watch the video to ~6:20.  
