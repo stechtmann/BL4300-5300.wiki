@@ -1,6 +1,5 @@
 # Pre-class reading  
 **Required Reading**  
-[Software carpentry Unix shell introduction ](https://v4.software-carpentry.org/shell/index.html)  (Introduction, Files and Directories, Creating and deleting)   
 [Identifying and Overcoming Threats to Reproducibility, Replicability, Robustness, and Generalizability in Microbiome Research ](https://mbio.asm.org/content/9/3/e00525-18)
 
 **Optional reading**  
