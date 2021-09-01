@@ -1,4 +1,5 @@
 # Pre-class reading
+[Software carpentry Unix shell introduction ](https://v4.software-carpentry.org/shell/index.html)  (Introduction, Files and Directories, Creating and deleting)   
 [Software Carpentries Unix Shell - Sections on Pipes and Filters and the secure shell](https://v4.software-carpentry.org/shell/index.html)  
 For the secure shell section only watch the video to ~6:20.  
 
