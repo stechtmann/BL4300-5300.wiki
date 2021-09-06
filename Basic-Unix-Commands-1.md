@@ -62,13 +62,22 @@ cd ..
 mkdir week2
 ```
 
-### Create a file
+## Making files
+
+When handling sequencing data there are a few key data types that are contained within plain text files.
+1. Fasta files (`.fasta`) - contains a name set off by `>` followed by the sequence on the next line.
+2. Genbank files(`.gb`) - contain sequence and metadata about the sequence.
+3. Fastq files (`.fastq`) - contains a name set off an `@` followed by the sequence on the next line followed by the quality scores on third line 
+
+### Create a fasta file
+
+#### Create the file
 - Create a file 
 ```{BASH}
 nano ~/week2/TATAbox.fasta
 ```
 
-### Add text to your new file
+#### Add text to your new file
 ```{BASH}
 >TATA_box
 TATAAA
@@ -79,11 +88,20 @@ ctrl-X and following prompts will save the file.
 ```{BASH}
 ls
 ```
+## Looking at your file
 
-### look at your file using head
+To see the contents of your file on the command line you can look at the top lines using the `head` command, the last lines using the `tail` command or scroll through the file using the less command.
+
+### look at the top few lines of the file with the `head` command
 ```{BASH}
 head TATAbox.fasta
 ```
+
+### look at your whole file with the `less` command.
+```{BASH}
+less TATAbox.fasta
+```
+to exit the less command hit the `q` key.
 
 ### Edit your `TATAbox.fasta` file
 ```{BASH}
@@ -94,10 +112,6 @@ Add the following to your file
 ```{BASH}
 >Sigma_70
 NTCNCCCTTGAA
-```
-### Change the name of your file to `TF.binding.site.fasta`
-```{BASH}
-mv TATAbox.fasta TF.binding.site.fasta
 ```
 ## Exercise to for understanding paths
 1. In the week1 directory make a file call `paths.txt`.
