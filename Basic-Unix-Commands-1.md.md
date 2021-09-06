@@ -31,60 +31,61 @@ ssh username@colossus.it.mtu.edu
 Then enter your mtu password.  
 Note:  the cursor may not move when typing in your password.
 
-*Confirm the username under which you are logged in.*  
+## Basic Unix Commands
+### Confirm the username under which you are logged in.
 ```{BASH}
 whoami
 ```
 
-*Determine your current working directory*  
+### Determine your current working directory
 ```{BASH}
 pwd
 ```
 
-*Determine the files that are in your working directory*  
+### Determine the files that are in your working directory
 ```{BASH}
 ls
 ```
-*Change directory to your Desktop*  
+### Change directory to your Desktop 
 ```{BASH}
 cd Desktop
 ```
 
-*Change directory back up to your home directory (`~`)*
+### Change directory back up to your home directory (`~`)
 ```{BASH}
 cd ..
 ```
 
-*Create a directory*
+### Create a directory
 - make a directory called week 1
 ```{BASH}
-mkdir week1
+mkdir week2
 ```
 
-*Create a file*
+### Create a file
 - Create a file 
 ```{BASH}
-nano ~/week1/TATAbox.fasta
+nano ~/week2/TATAbox.fasta
 ```
 
-*Add text to your new file*
+### Add text to your new file
 ```{BASH}
 >TATA_box
 TATAAA
 ```
 ctrl-X and following prompts will save the file.
 
-*Check to see that your file is now in your directory*
+### Check to see that your file is now in your directory
 ```{BASH}
 ls
 ```
 
-*look at your file using head*
+### look at your file using head
 ```{BASH}
 head TATAbox.fasta
 ```
 
-*Edit your `TATAbox.fasta` file*
+### Edit your `TATAbox.fasta` file
 ```{BASH}
 nano TATAbox.fasta
 ```
@@ -94,11 +95,11 @@ Add the following to your file
 >Sigma_70
 NTCNCCCTTGAA
 ```
-*Change the name of your file to `TF.binding.site.fasta`*
+### Change the name of your file to `TF.binding.site.fasta`
 ```{BASH}
 mv TATAbox.fasta TF.binding.site.fasta
 ```
-**Exercise to for understanding paths**  
+## Exercise to for understanding paths
 1. In the week1 directory make a file call `paths.txt`.
 1. Add to the `~/week1/paths.txt` file on Colossus and include the following in this file (one per line):
     - A relative path to your home directory on Colossus relative to your home directory
