@@ -62,27 +62,31 @@ cd ..
 mkdir week2
 ```
 
-## Making files
+### Change directories into the new directory
+```{BASH}
+cd week2
+```
+
+## Downloading files
 
 When handling sequencing data there are a few key data types that are contained within plain text files.
 1. Fasta files (`.fasta`) - contains a name set off by `>` followed by the sequence on the next line.
 2. Genbank files(`.gb`) - contain sequence and metadata about the sequence.
 3. Fastq files (`.fastq`) - contains a name set off an `@` followed by the sequence on the next line followed by the quality scores on third line 
 
-### Create a fasta file
+### Downloading files with `curl`
 
-#### Create the file
-- Create a file 
-```{BASH}
-nano ~/week2/TATAbox.fasta
-```
+To download files off of the internet, you can use the command `curl`.  The basic structure of a curl command is 
 
-#### Add text to your new file
 ```{BASH}
->TATA_box
-TATAAA
+curl url > filename
 ```
-ctrl-X and following prompts will save the file.
+Let's download a fasta file to work with for today's activities.
+
+```{BASH}
+curl https://raw.githubusercontent.com/stechtmann/BL4300-5300/master/data/Weekly_Assignment_data/WA1.fasta > WA1.fasta
+
+```
 
 ### Check to see that your file is now in your directory
 ```{BASH}
@@ -94,25 +98,70 @@ To see the contents of your file on the command line you can look at the top lin
 
 ### look at the top few lines of the file with the `head` command
 ```{BASH}
-head TATAbox.fasta
+head WA1.fasta
 ```
 
 ### look at your whole file with the `less` command.
 ```{BASH}
-less TATAbox.fasta
+less WA1.fasta
 ```
 to exit the less command hit the `q` key.
 
-### Edit your `TATAbox.fasta` file
+## Editing text files 
+
+### Edit your file with the text editor `nano`
 ```{BASH}
-nano TATAbox.fasta
+nano WA1.fasta
 ```
-Add the following to your file
+ctrl-x will close and save the file.
+
+## Unix Filters
+
+Filters are commands that are helpful for processing text files.  The input for these are text files and they will print an output as a text file.
+
+The output from a filter can be saved to a file using the `>`.  You can add the output from a filter to an existing file using the `>>`.
+
+Filters can be strung together into pipelines using the pipe (`|`)
+
+### cat
+
+The `cat` filter displays the lines of a file line by line.  This is the equivalent of printing the contents of a file on to the terminal screen.
 
 ```{BASH}
->Sigma_70
-NTCNCCCTTGAA
+cat WA1.fasta
 ```
+
+### tr
+
+The `tr` command is a text replace command that will find a string and replace that string with another string of characters
+
+Let's all of the characters to upper case
+
+```{BASH}
+cat WA1.fasta |tr "[a-z]" "[A-Z]"
+``` 
+
+### grep 
+
+The grep command is a pattern finding command.  This allows you to find  a specific string and print the lines from the file that contain that specific string.  It also allows you count  how many times that specific string is found.
+
+Let's pull just the sequence names  out.
+
+```{BASH}
+grep '>' WA1.fasta
+```
+
+Let's count how many sequence names we have in this file.
+```{BASH}
+grep -c '>' WA1.fasta
+```
+### cut
+
+### sort
+
+### uniq
+
+
 ## Exercise to for understanding paths
 1. In the week1 directory make a file call `paths.txt`.
 1. Add to the `~/week1/paths.txt` file on Colossus and include the following in this file (one per line):
