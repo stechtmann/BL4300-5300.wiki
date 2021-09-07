@@ -155,20 +155,36 @@ Let's count how many sequence names we have in this file.
 ```{BASH}
 grep -c '>' WA1.fasta
 ```
+
 ### cut
+`cut` allows you divide a line into specific segment.
+You can think about this kind of a like a `.csv`.  `.csv` files have commas that separate values in a line.  The cut command will separate the line into different values and the `cut` command allows you to extract a specific part of the lines.
+
+Using the `WA1.fasta` file let's separate the lines of the names based on spaces as the delimiter and extract the first column.
+```{BASH}
+grep '>' WA1.fasta | cut -d ' ' -f 1
+```
+Let's extract the from the third field to the end
+```{BASH}
+grep '>' WA1.fasta | cut -d ' ' -f 3-
+```
 
 ### sort
 
+The `sort` command will order the lines in a file alphabetically or numerically.
+
+Let's sort the output from the previous command to see if there are any sequences that came from similar species.
+
+```{BASH}
+grep '>' WA1.fasta | cut -d ' ' -f 3- | sort
+```
+
 ### uniq
+The `uniq` command will de-replicate the output of a file so that all entries that if a line is the same as the one above it, `uniq` will remove the duplicate entry.  With the option flag `-c` you can count how many instances of the repetitive line were found.
+
+Let's count repetitive entries after sorting.
 
 
-## Exercise to for understanding paths
-1. In the week1 directory make a file call `paths.txt`.
-1. Add to the `~/week1/paths.txt` file on Colossus and include the following in this file (one per line):
-    - A relative path to your home directory on Colossus relative to your home directory
-    - The absolute path to your home directory on Colossus
-    - The relative path to your week1 directory relative to your home directory
-    - The absolute path to your week1 directory
-    - The relative path to another students directory relative to your home directory
-    - The absolute path to another students directory  
-3. Create another file called `~/week1/report.txt` with all of the commands that you've used to make the `paths.txt` file.  **Hint: the `history` command is helpful here.**  
+```{BASH}
+grep '>' WA1.fasta | cut -d ' ' -f 3- | sort| uniq -c
+```
