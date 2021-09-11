@@ -16,7 +16,7 @@ This is the jumping off point for BL4300-5300
 [Introduction](https://github.com/stechtmann/BL4300-5300/wiki/Introduction)  
 [Reproducible Research and Github](https://github.com/stechtmann/BL4300-5300/wiki/Reproducible-Research-and-Github)  
 [Basic Unix Commands](https://github.com/stechtmann/BL4300-5300/wiki/Basic-Unix-Commands-1)  
-[Unix Filters]()
+[Unix Filters](https://github.com/stechtmann/BL4300-5300/wiki/Unix-Filters-and-For-Loops)
 
 # Introduction to Python  
 [Python 1]()
