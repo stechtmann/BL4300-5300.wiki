@@ -66,6 +66,17 @@ grep '>' WA1.fasta | cut -d ' ' -f 3- | sort| uniq -c
 
 Some times you want to run the same command over and over again on a series of files.  You can use for loops to perform the same function in an iterative manner.
 
+We're going to work with a directory that contains several fasta files.
+
+```{BASH}
+wget https://github.com/stechtmann/BL4300-5300/raw/master/data/In_class/lots_o_fastas.tar.gz
+```
+
+This file is zipped `.gz` and tarred `.tar`.  Using `tar` allows you zip multiple files together. To unzip and untar the file we need to run the following command:
+```{BASH}
+tar -xzvf lots_o_fastas.tar.gz
+```
+
 The idea of a `for` loop is to perform the same function for every file or object in a directory.
 
 We're going to start with using a for loop to rename a number of files.
