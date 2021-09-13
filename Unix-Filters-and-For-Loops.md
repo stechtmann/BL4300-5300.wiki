@@ -98,7 +98,7 @@ done
 ```
 We will have to do the same things for `.fa` and `.aa`
 
-*Write a for loop to rename all of the files*
+**Write a for loop to rename all of the files**
 
 Let's now write a for loop to count all of the sequences in each file.
 
