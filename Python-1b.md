@@ -1,0 +1,109 @@
+# Required Reading
+Chapter 3 in Computing Skills for Biologists (Basic Programming)
+
+# Class outline
+- Data structures
+- Common Function
+- Branching in Programming
+- Loops
+- Working with files
+
+# In class activity
+
+For the in class activity we're going to us [Google CoLab](https://research.google.com/colaboratory/) which allows us to use python notebooks.
+
+## Python Basics
+
+### Simple Calculations
+
+Python can be used to do simple calculations.
+
+N.B. The `#` symbol represents a comment from the programmer.  Python will ignore the text after the `#`.
+
+```{Python}
+2 + 2 # addition
+2 * 2 # multiplication
+3 / 2 # division
+3 <= 27 # logical expressions
+3 ** 3 # Exponents
+2 * (3 ** 3) # nested calculations
+"My string" # Strings are 
+```
+
+### Variable Assignment
+Some times you want to save a number as an object that can be recalled.  This called a variable.  A variable is like a box that stores a value.
+
+```{python}
+x = 5
+x
+```
+You can use this variable in calculations
+
+```{pythhon}
+x + x +10
+```
+
+You can also store strings as variables
+```{python}
+y = "the cell grew at a rate of "
+z = "generations per hour"
+y
+z
+```
+You can mix the variables together.
+
+```{python}
+y + x + z
+```
+
+### Built-in Functions
+
+Python has some very useful functions that are built in that allow you perform functions on the variables.
+
+#### `len`
+len calculates the number of length of a string.
+
+```{python}
+len(y)
+```
+
+#### `print`
+`print` prints the variables in the string
+
+```{python}
+print(y)
+```
+### Strings
+
+There are also some very useful functions to help in processing strings.  These can be added to the end of the string name to perform different analyses.
+
+```{python}
+mystring = "ATCGCCTTGACGC"
+mystring.replace("T","U")
+mystring.find("C")
+mystring.count("G")
+```
+
+You can also use some of these split strings similar to the `cut` function in unix.
+```{python}
+newstring = " Homo sapiens "
+newstring.split()
+newstring.split("s")
+newstring.strip()
+```
+
+## Data Structures
+
+### Lists
+
+### Dictionaries
+
+### Sets
+
+## General Functions
+
+## Conditional Branching
+
+## Loops
+
+## Working with Files
