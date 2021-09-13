@@ -95,8 +95,61 @@ newstring.strip()
 ## Data Structures
 
 ### Lists
+Lists are sets of values that are ordered in a collection where the values are separated by commas and are defined by the surrounding values.  Lists are enclosed in brackets `[`.
+
+```{python}
+my_list = ["names", 23, "green", False]
+```
+
+You can access specific values with in the list by calling the number of the value in the list.
+```{python}
+my_list[1]
+my_list[1:2]
+```
+#### Key functions of lists
+
+#### append 
+`append` adds a new value to the list
+```{python}
+my_list.append(25)
+```
+#### copy 
+`copy` makes a copy of the list
+```{python}
+new_list = my_list.copy()
+```
+#### cleear
+`clear` removes the contents of a list
+```{python}
+my_list.clear()
+```
+#### count
+`count` counts the occurrences of a value in the list
+```{python}
+my_list.count("green")
+```
+
+#### index
+`index` returns which number in the list is the value
+```{python}
+my_list.index("green")
+```
+#### sort
+`sort` orders the list
+```{python}
+list2 = [1,5,99,4,333,44,7]
+list2.sort()
+```
+
+#### reverse
+`reverse` orders the list from highest to lowest
+```{python}
+list2.reverse()
+```
 
 ### Dictionaries
+
+Dictionaries 
 
 ### Sets
 
