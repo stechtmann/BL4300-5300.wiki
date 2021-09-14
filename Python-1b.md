@@ -149,10 +149,32 @@ list2.reverse()
 
 ### Dictionaries
 
-Dictionaries 
+Dictionaries are unordered lists in which the elements are indexed by keys.  Similar to a real dictionary with the word (key) that corresponds to a definition (element).
 
-### Sets
+Let's practice creating a dictionary of genome names and genome sizes.
 
+```{Python}
+# Create a dictionary the {} indicate a dictionary
+GenomeSize = {"Homo sapiens":3200.0, "Escherichia coli":4.3, "Arabidopsis thaliana":157.0}
+
+# Calling the dictionary will output the whole dictionary
+GenomeSize
+
+# You can call a particular key
+GenomeSize{"Escherichia coli"}
+
+# You can add values to the dictionary
+GenomeSize["Saccharomyces cerevisia"] = 12.1
+```
+
+You can also create a list of keys and list of values
+
+```{Python}
+GS.keys()
+GS.values()
+```
+
+### Tupes
 ## General Functions
 
 ## Conditional Branching
