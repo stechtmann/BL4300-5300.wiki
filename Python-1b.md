@@ -53,7 +53,7 @@ z
 You can mix the variables together.
 
 ```{python}
-y + x + z
+y + z
 ```
 
 ### Built-in Functions
