@@ -244,16 +244,16 @@ You can increase the branches in the program using the `elif` statement.  As soo
 ```{python}
 x= 17
 
-if x % 2 == 0
+if x % 2 == 0:
     print("Divisible by 2")
-elif x % 3 == 0
+elif x % 3 == 0:
     print("Divisible by 3")
-elif x % 5 == 0
+elif x % 5 == 0:
     print("Divisible by 5")
-elif x % 7 == 0
+elif x % 7 == 0:
     print("Divisible by 7")
-else
-   print("Not Divisible by 2,3,5,7)
+else:
+   print("Not Divisible by 2, 3, 5, 7")
 ```
 
 ## Working with Files
