@@ -174,11 +174,94 @@ GS.keys()
 GS.values()
 ```
 
-### Tupes
+### Tuples
+
+Tuples are similar to lists but they values in the object can't be changed like in lists.
+
+### Sets
+
+Sets are lists that have no duplicate entries.
+
+You can convert lists into sets.
+
+```{python}
+a = [5,6,7,7,8,9,9]
+b = set(a)
+b
+```
+You can also call a set by placing a comma separated list in curly brackets ({})
+```{python}
+c = {3,4,5,6,10}
+```
+One advantage of sets is that you can look for the intersection (`&`), the uniion (`|`) and the difference (`^`).
+
+```{python}
+a & b
+a | b
+a ^ b
+```
+
 ## General Functions
+
+Some common functions allow us to process data in python.
+
+### `max` and `min`
+
+These functions return the largest and smallest number in a string, list, or tuple.
+
+### `sum`
+
+This calculates the sum of items in a set.
+
+### `in`
+
+Tests for membership.  The expression x in s returns a true or false depending on if x is found in the string, list, tuple, or set.
+
+```{python}
+"s" in "string"
+```
 
 ## Conditional Branching
 
-## Loops
+You can write programs where the you can set logical conditions and if the logical conditions are met, then the program does one thing, if they are not met, the program will do another thing.
+
+Here we're going to use the modulo operator (`%`).  This is mathematical operation that calculates the remainder after division.  For example if you divide 4 by 2, there is no remainder. Therefore `4%2` would be zero.  The modulo operator can be used to determine the remainder after division.
+
+To demonstrate a simple `if` program we are going to write a program to determine if a number is divisible by a number.
+
+Let's start by making a program that will determine if a number is divisible by 2.  If the number is divisible by 2, then the if condition will be met and the function will print "Divisible by 2".  If the `if` statement is not met, it will perform the `else` function and print "Not Divisible by 2"
+
+```{python}
+x = 2
+
+if x % 2 == 0
+    print("Divisible by 2")
+else:
+    print("Not Divisible by 2"
+```
+
+You can increase the branches in the program using the `elif` statement.  As soon as one of the elif conditions is met, the statements are executed and next statements are ignored.
+```{python}
+x= 17
+
+if x % 2 == 0
+    print("Divisible by 2")
+elif x % 3 == 0
+    print("Divisible by 3")
+elif x % 5 == 0
+    print("Divisible by 5")
+elif x % 7 == 0
+    print("Divisible by 7")
+else
+   print("Not Divisible by 2,3,5,7)
+```
 
 ## Working with Files
+
+There are some times where you want to open and use the contents of a file in a python program.  For example, if we are working with a .fasta file, we might want to do some thing with it and not have to copy it into our python program.
+
+To work with files in python you must first open the file.
+
+```{python}
+f = open("mytextfile.txt", "w")
+```
