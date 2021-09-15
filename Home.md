@@ -19,8 +19,8 @@ This is the jumping off point for BL4300-5300
 [Unix Filters](https://github.com/stechtmann/BL4300-5300/wiki/Unix-Filters-and-For-Loops)
 
 # Introduction to Python  
-[Python 1](https://github.com/stechtmann/BL4300-5300/wiki/Python-1)
-[Python 2]()
+[Python 1](https://github.com/stechtmann/BL4300-5300/wiki/Python-1b)  
+[Python 2]()  
 [More Unix Commands](https://github.com/stechtmann/BL4300-5300/wiki/More-Unix-Commands)  
 
 # Accessing Data
