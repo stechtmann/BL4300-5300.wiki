@@ -107,12 +107,12 @@ You can also call a set by placing a comma separated list in curly brackets ({})
 ```{python}
 c = {3,4,5,6,10}
 ```
-One advantage of sets is that you can look for the intersection (`&`), the uniion (`|`) and the difference (`^`).
+One advantage of sets is that you can look for the intersection (`&`), the union (`|`) and the difference (`^`).
 
 ```{python}
-a & b
-a | b
-a ^ b
+a & b # intersection - What is shared between the two sets
+a | b # union - The combination of the two sets
+a ^ b # difference - What is found in only one sets.
 ```
 
 ## General Functions
