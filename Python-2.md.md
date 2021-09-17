@@ -5,7 +5,8 @@
 1. Importing Modules
 
 # In Class Activity
-
+## Python Cheat Sheet
+[Cheat Sheet](http://sixthresearcher.com/wp-content/uploads/2016/12/Python3_reference_cheat_sheet.pdf)
 ## Data Structures
 
 ### Lists
