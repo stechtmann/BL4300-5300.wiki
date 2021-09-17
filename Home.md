@@ -21,7 +21,6 @@ This is the jumping off point for BL4300-5300
 # Introduction to Python  
 [Python 1](https://github.com/stechtmann/BL4300-5300/wiki/Python-1b)  
 [Python 2](https://github.com/stechtmann/BL4300-5300/wiki/Python-2.md)  
-[More Unix Commands](https://github.com/stechtmann/BL4300-5300/wiki/More-Unix-Commands)  
 
 # Accessing Data
 [Databases](https://github.com/stechtmann/BL4300-5300/wiki/Databases)  
