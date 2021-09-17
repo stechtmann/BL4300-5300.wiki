@@ -200,6 +200,7 @@ To open your file you'll need to create a string that is filled with the content
 ```{python}
 Ch = open("/content/drive/MyDrive/BL2700/2021/Fall 2021/Ch_genome.fasta","r") #Open the file
 data= Ch.read() #read the file as a string
+Ch.close()
 ```
 Now that you have the file what would you do to make a program to calculate G+C content.
 
