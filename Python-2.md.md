@@ -20,6 +20,11 @@ You can access specific values with in the list by calling the number of the val
 my_list[1]
 my_list[1:2]
 ```
+You can overwrite values in the list.
+```{python}
+my_list[1] = 2.3
+```
+
 #### Key functions of lists
 
 #### append 
