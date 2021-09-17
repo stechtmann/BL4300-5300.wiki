@@ -37,11 +37,7 @@ my_list.append(25)
 ```{python}
 new_list = my_list.copy()
 ```
-#### cleear
-`clear` removes the contents of a list
-```{python}
-my_list.clear()
-```
+
 #### count
 `count` counts the occurrences of a value in the list
 ```{python}
