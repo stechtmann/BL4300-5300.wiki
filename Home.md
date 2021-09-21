@@ -22,14 +22,9 @@ This is the jumping off point for BL4300-5300
 [Python 1](https://github.com/stechtmann/BL4300-5300/wiki/Python-1b)  
 [Python 2](https://github.com/stechtmann/BL4300-5300/wiki/Python-2.md)  
 
-# Accessing Data
-[Databases](https://github.com/stechtmann/BL4300-5300/wiki/Databases)  
-[Databases 2](https://github.com/stechtmann/BL4300-5300/wiki/Databases-2)  
-
 # Genome Sequence Analysis 
 ## Sequencing and QA/QC
 [Genome Sequencing](https://github.com/stechtmann/BL4300-5300/wiki/Genome-Sequencing)  
-[Metagenomics Overview]()
 [Fastq quality filtering 1](https://github.com/stechtmann/BL4300-5300/wiki/FastQ-files-and-Quality-Filtering)  
 [Fastq filtering 2](https://github.com/stechtmann/BL4300-5300/wiki/Quality-Assessment-and-Quality-Control-of-Sequencing-Data)  
 ## Reference Based Genome Assemblies
