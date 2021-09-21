@@ -17,8 +17,8 @@ See the [installing packages page](https://github.com/stechtmann/BL4300-5300/wik
 ## Download the data that you need.
 Using the gdown command we'll download the forward and reverse reads from a metagenome from my lab.
 ```{BASH}
-gdown 
-gdown
+gdown https://drive.google.com/file/d/1oEjh3IzhnacVmvwvJ6vYH_vT2aXlrMZG/edit Metagenome1_R1.fastq.gz
+gdown https://drive.google.com/file/d/11o24LT-x2L1miJ2pEVkRBRdcOJffoQFg/edit Metagenome1_R1.fastq.gz
 ```
 Once we have the files downloaded let's assess the quality of the reads.
 ```{BASH}
