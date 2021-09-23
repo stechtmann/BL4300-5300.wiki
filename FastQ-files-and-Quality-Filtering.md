@@ -24,3 +24,17 @@ Once we have the files downloaded let's assess the quality of the reads.
 ```{BASH}
 fastqc Metagenome1_R1.fastq.gz
 ```
+Perform the Trimming
+```{BASH}
+trimmomatic PE -phred33 Metagenome1_R1.fastq.gz Metagenome1_R2.fastq.gz M1_paired_R1.fq.gz M1_unpaired_R1.fq.gz M1_paired_R2.fq.gz M1_unpaired_R2.fq.gz ILLUMINACLIP:/home/campus14/smtechtm/miniconda3/pkgs/trimmomatic-0.39-hdfd78af_2/share/trimmomatic/adapters/TruSeq3-PE.fa:2:30:10 LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
+```
+Let's break this command down a little bit:
+`timmomatic` - program name
+`PE` - Specifies that type of data paired end.
+`-phred33` - Specifies the coding for the quality scores in our `.fastq` file.
+This is followed the input data `R1` and `R2`
+This is then followed the ouput files
+`ILLUMINACLIP` - this removes the sequencing adapters that might have been read through
+`LEADING` - Removes a set number of bp from front of every sequence.
+`TRAILING` - Removes a set number of bp from end of every sequence.
+`MINLEN` - Removes sequences that are shorter than this length after trimming.
