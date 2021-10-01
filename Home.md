@@ -27,13 +27,12 @@ This is the jumping off point for BL4300-5300
 [Genome Sequencing](https://github.com/stechtmann/BL4300-5300/wiki/Genome-Sequencing)  
 [Fastq quality filtering 1](https://github.com/stechtmann/BL4300-5300/wiki/FastQ-files-and-Quality-Filtering)  
 [Fastq filtering 2](https://github.com/stechtmann/BL4300-5300/wiki/Quality-Assessment-and-Quality-Control-of-Sequencing-Data)  
+## *De novo* Genome Assemblies  
+[*De novo* Assemblies 1](https://github.com/stechtmann/BL4300-5300/wiki/De-Novo-Assembly-Algorithms)  
 ## Reference Based Genome Assemblies
 [Alignments](https://github.com/stechtmann/BL4300-5300/wiki/Alignments)  
 **Friday 10/4** - [Mapping reads to a reference](https://github.com/stechtmann/BL4300-5300/wiki/Mapping-Reads-to-Reference)  
 **Monday 10/7** - [Mapping reads to a reference - Variant Identification](https://github.com/stechtmann/BL4300-5300/wiki/Variant-Calling)  
-## *De novo* Genome Assemblies  
-**Wednesday 10/9** - [*De novo* Assemblies 1](https://github.com/stechtmann/BL4300-5300/wiki/De-Novo-Assembly-Algorithms)  
-**Friday 10/11** - [*De novo* Assemblies 2](https://github.com/stechtmann/BL4300-5300/wiki/De-novo-Assembly-2)   
 ## Genome Annotation
 **Monday 10/14** - [Gene Calling - Differences Between Prokaryotes and Eukaryotes](https://github.com/stechtmann/BL4300-5300/wiki/Gene-calling---Prokaryotes-versus-Eukaryotes)  
 **Wednesday 10/16** - [Assigning Function - BLAST and Hidden Markov Models](https://github.com/stechtmann/BL4300-5300/wiki/Assigning-Function-BLAST)  
