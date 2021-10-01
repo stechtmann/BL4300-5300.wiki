@@ -32,6 +32,7 @@ Activate a screen
 ```{BASH}
 screen
 ```
+```{BASH}
 spades.py -k 21,51,71,91,111,127 --careful --pe1-1 M1_paired_R1.fq.gz --pe1-2 M1_paired_R2.fq.gz -s M1_unpaired_R1.fq.gz -s M1_unpaired_R2.fq.gz -o M1_spades_output
 ```
 
