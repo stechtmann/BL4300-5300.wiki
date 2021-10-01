@@ -51,5 +51,5 @@ screen -r
 ```
 ### Assess quality of the assembly.
 ```{BASH}
-quast M1_spades_output/contigs.fasta -o QUAST_output
+quast M1_megahit/final.contigs.fa -o M1_QUAST_output
 ```
