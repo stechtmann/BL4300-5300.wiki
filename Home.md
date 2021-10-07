@@ -31,15 +31,14 @@ This is the jumping off point for BL4300-5300
 [*De novo* Assemblies 1](https://github.com/stechtmann/BL4300-5300/wiki/De-Novo-Assembly-Algorithms)  
 ## Reference Based Genome Assemblies
 [Alignments](https://github.com/stechtmann/BL4300-5300/wiki/Alignments)  
-**Friday 10/4** - [Mapping reads to a reference](https://github.com/stechtmann/BL4300-5300/wiki/Mapping-Reads-to-Reference)  
-**Monday 10/7** - [Mapping reads to a reference - Variant Identification](https://github.com/stechtmann/BL4300-5300/wiki/Variant-Calling)  
+[Mapping reads to a reference](https://github.com/stechtmann/BL4300-5300/wiki/Mapping-Reads-to-Reference)  
+[Mapping reads to a reference - Variant Identification](https://github.com/stechtmann/BL4300-5300/wiki/Variant-Calling)  
 ## Genome Annotation
-**Monday 10/14** - [Gene Calling - Differences Between Prokaryotes and Eukaryotes](https://github.com/stechtmann/BL4300-5300/wiki/Gene-calling---Prokaryotes-versus-Eukaryotes)  
-**Wednesday 10/16** - [Assigning Function - BLAST and Hidden Markov Models](https://github.com/stechtmann/BL4300-5300/wiki/Assigning-Function-BLAST)  
-**Friday 10/18** - [Finish up Assigning Function and Practical Annotation](https://github.com/stechtmann/BL4300-5300/wiki/Assigning-Function----HMM-and-Practical-Annotation-of-Prokaryotes)  
-**Monday 10/21** - [Annotating Eukaryotic Genomes](https://github.com/stechtmann/BL4300-5300/wiki/Annotating-Eukaryotic-Genomes)  
-**Wednesday 10/23** - [Functional Annotation](https://github.com/stechtmann/BL4300-5300/wiki/Functional-Annotation)  
-**Friday 10/25 - No class - work on projects (Resource Announcement and Topic of Choice Workplan)**
+[Gene Calling - Differences Between Prokaryotes and Eukaryotes](https://github.com/stechtmann/BL4300-5300/wiki/Gene-calling---Prokaryotes-versus-Eukaryotes)  
+Assigning Function - BLAST and Hidden Markov Models](https://github.com/stechtmann/BL4300-5300/wiki/Assigning-Function-BLAST)  
+[Finish up Assigning Function and Practical Annotation](https://github.com/stechtmann/BL4300-5300/wiki/Assigning-Function----HMM-and-Practical-Annotation-of-Prokaryotes)  
+[Annotating Eukaryotic Genomes](https://github.com/stechtmann/BL4300-5300/wiki/Annotating-Eukaryotic-Genomes)  
+[Functional Annotation](https://github.com/stechtmann/BL4300-5300/wiki/Functional-Annotation)  
 
 # Gene Expression  
 **Monday 10/28** - [Overview of gene Expression and Experimental Design](https://github.com/stechtmann/BL4300-5300/wiki/Overview-of-Gene-Expression-Analysis)  
