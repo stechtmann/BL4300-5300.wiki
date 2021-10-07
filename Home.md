@@ -30,7 +30,6 @@ This is the jumping off point for BL4300-5300
 ## *De novo* Genome Assemblies  
 [*De novo* Assemblies 1](https://github.com/stechtmann/BL4300-5300/wiki/De-Novo-Assembly-Algorithms)  
 ## Reference Based Genome Assemblies
-[Alignments](https://github.com/stechtmann/BL4300-5300/wiki/Alignments)  
 [Mapping reads to a reference](https://github.com/stechtmann/BL4300-5300/wiki/Mapping-Reads-to-Reference)  
 [Mapping reads to a reference - Variant Identification](https://github.com/stechtmann/BL4300-5300/wiki/Variant-Calling)  
 ## Genome Annotation
