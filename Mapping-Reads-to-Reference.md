@@ -1,47 +1,49 @@
 # Pre class reading
 [bowtie2 paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3322381/)
 
-# Install needed packages
-- Install samtools and bcftools
-```{BASH}
-conda install samtools
-conda install bcftools
-```
-
 # Class Notes
 - Review of Alignments
 - Reference based genome assembly
 - Examples with bowtie
 
 # In-Class Assignment
+
+## Using `scratch`
+We're going to making `.sam` files today. These are Sequence Alignment and Mapping files.  They are very large files. All of us have a limit on the storage that we have in our home directory. So as to not max out this storage we will be working on a portion of the server that doesn't have the same size limitations.
+
+This portion of collossus is known as the scratch space.  It can be found at
+```{BASH}
+/scratch_30_day_tmp/USERNAME/
+```
+
+For today's class let's copy the `de_novo_assembly` directory over to the scratch space.
+
+```{BASH}
+cp -r Metagenome/de_novo_assembly /scratch_30_day_tmp/smtechtm/Assembly/
+```
+
 ### Make new directory for today's work
-- Navigate to `in_class_assignments` directory in `/scratch_30_day_tmp/username`
+- Navigate to `Metagenome/de_novo_assembly/` directory 
 ```{BASH}
-mkdir mapping
+cd /scratch_30_day_tmp/smtechtm/Assembly/
+mkdir reference
 ```
-### Download data
-- Download a reference sequences for the Carboxydothermus hydrogenoformans Z2901 (CP000141.1)
-```{BASH}
-gdown.pl https://drive.google.com/file/d/1uoXQZeaismPEFe_rJjrkRdntDI0vBUNL/edit C.hydrogenoformans_Z2901.fasta
-```     
-- Download raw sequencing files for Carboxydothermus hydrogenoformans DSM6008 (SRR4095642)  
-```{BASH}
-gdown.pl https://drive.google.com/file/d/1_6i6DYCYAQFpEQOmZ_89TQWr86o5-lFC/edit C.hydro_6008_R1.fastq
-gdown.pl https://drive.google.com/file/d/1JyizRZkyymBsAee3bk1Ju5FAsxoP1LWM/edit C.hydro_6008_R2.fastq
-```
+### Make sure the data is in the directory
+- We're going to use our de novo assembly of our metagenome as the reference.  This should be in the `megahit_out` directory and is called `final.contigs.fa`
+- We're going to use the cleaned reads that you have cleaned using trimmomatic as a reads
 
 ### Index reference database
 - Use bowtie2 to index your reference genome to make it possible for you to search it
 ```{BASH}
-bowtie2-build C.hydrogenoformans_Z2901.fasta C.hydro
+bowtie2-build megahit_out/final.contigs.fa reference/M1_denov
 ```
 
 ### Map reads your indexed reference database
 - Use bowtie 2 to map your reads to your indexed reference genome
 ```{BASH}
-bowtie2 -x C.hydro -1 C.hydro_6008_R1.fastq -2 C.hydro_6008_R2.fastq -S 6008.sam
+bowtie2 -x reference/M1_denov -1 M1_paired_R1.fq.gz -2 M1_paired_R2.fq.gz -S reference/M1_map.sam
 ```
 
-- look at the first few lines your output `.sam` file
+- look at the last few lines your output `.sam` file
 
 
