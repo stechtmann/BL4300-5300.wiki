@@ -21,11 +21,11 @@ For today's class let's copy the `de_novo_assembly` directory over to the scratc
 ```{BASH}
 cp -r Metagenome/de_novo_assembly /scratch_30_day_tmp/smtechtm/Assembly/
 ```
-In this command here are the details
+In this command here are the details  
 `cp` - copy command  
 `-r` - the option to perform copying recursively meaning it will copy all files in that directory  
-`Metagenome/de_novo_assembly`- This is the directory to be copied.  
-`/scratch_30_day_tmp/smtechtm/Assembly/` - This is the destination.  
+`Metagenome/de_novo_assembly`- This is the directory to be copied  
+`/scratch_30_day_tmp/smtechtm/Assembly/` - This is the destination    
 
 ### Make new directory for today's work
 - Navigate to `Metagenome/de_novo_assembly/` directory 
