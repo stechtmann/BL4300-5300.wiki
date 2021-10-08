@@ -42,10 +42,10 @@ mkdir reference
 ```{BASH}
 bowtie2-build megahit_out/final.contigs.fa reference/M1_denov
 ```
-Command details
+Command details  
 `bowtie2-build` - command to build the indexed reference files  
 `megahit_out/final.contigs.fa` - Name of reference in `.fasta` format  
-`reference/M1_denov` - name of the referenced index and where to put it.
+`reference/M1_denov` - name of the referenced index and where to put it.  
 
 ### Map reads your indexed reference database
 - Use bowtie 2 to map your reads to your indexed reference genome
