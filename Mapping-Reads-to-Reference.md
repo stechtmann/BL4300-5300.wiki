@@ -56,13 +56,13 @@ Command details
 
 `bowtie2` - command to map reads to the indexed reference  
 `-x` - option to specify the reference  
-`reference/M1_denov`  - name of reference
-`-1` - option to specify the read 1 (forward reads)
-`M1_paired_R1.fq.gz`  - name of read 1 (forward reads)
-`-2` - option to specify read 2 (reverse reads)
-`M1_paired_R2.fq.gz` - name of read 2 (reverse reads)
-`-S` - option to specify output file as a `.sam` file
-`reference/M1_map.sam` - name of file to be created as the output.
-- look at the last few lines your output `.sam` file
+`reference/M1_denov`  - name of reference  
+`-1` - option to specify the read 1 (forward reads)  
+`M1_paired_R1.fq.gz`  - name of read 1 (forward reads)  
+`-2` - option to specify read 2 (reverse reads)  
+`M1_paired_R2.fq.gz` - name of read 2 (reverse reads)  
+`-S` - option to specify output file as a `.sam` file  
+`reference/M1_map.sam` - name of file to be created as the output.  
+- look at the last few lines your output `.sam` file  
 
 
