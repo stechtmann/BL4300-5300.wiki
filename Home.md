@@ -32,6 +32,10 @@ This is the jumping off point for BL4300-5300
 ## Reference Based Genome Assemblies
 [Mapping reads to a reference](https://github.com/stechtmann/BL4300-5300/wiki/Mapping-Reads-to-Reference)  
 [Mapping reads to a reference - Variant Identification](https://github.com/stechtmann/BL4300-5300/wiki/Variant-Calling)  
+## Metagenome binning
+[Binning Metagenomes 1 - Constructing bins]()
+[Binning Metagenomes 2 - Bin Quality]()
+
 ## Genome Annotation
 [Gene Calling - Differences Between Prokaryotes and Eukaryotes](https://github.com/stechtmann/BL4300-5300/wiki/Gene-calling---Prokaryotes-versus-Eukaryotes)  
 Assigning Function - BLAST and Hidden Markov Models](https://github.com/stechtmann/BL4300-5300/wiki/Assigning-Function-BLAST)  
