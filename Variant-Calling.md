@@ -75,6 +75,7 @@ As part of today's in-class activity we're calling variants for a genome of a cl
 
 1. Download the [reference genome](https://drive.google.com/file/d/17mz5ybdgav58hgtw-UlIv_YtAkZRzGJ1/view?usp=sharing) from google drive 
 2. Download the [`sam` file](https://drive.google.com/file/d/1DPt5aCFK7cALZHx6QjykuiXcbRJenr8T/view?usp=sharing)
+or the uncompressed [.sam file](https://drive.google.com/file/d/1cEMdoLWOcLOBKuOe-Wnk79XVQodnY-mO/view?usp=sharing)
 3. Make a directory for variant calling
 4. Then upload both files to to colossus using WinSCP/FileZilla 
 5. Install bcftools
