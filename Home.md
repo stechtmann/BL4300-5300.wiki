@@ -33,7 +33,7 @@ This is the jumping off point for BL4300-5300
 [Mapping reads to a reference](https://github.com/stechtmann/BL4300-5300/wiki/Mapping-Reads-to-Reference)  
 [Mapping reads to a reference - Variant Identification](https://github.com/stechtmann/BL4300-5300/wiki/Variant-Calling)  
 ## Metagenome binning
-[Binning Metagenomes 1 - Constructing bins]()
+[Binning Metagenomes 1 - Constructing bins](https://github.com/stechtmann/BL4300-5300/wiki/Binning-Metagenomes-1---Constructing-Bins)  
 [Binning Metagenomes 2 - Bin Quality]()
 
 ## Genome Annotation
