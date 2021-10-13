@@ -77,6 +77,12 @@ As part of today's in-class activity we're calling variants for a genome of a cl
 2. Download the [`sam` file](https://drive.google.com/file/d/1DPt5aCFK7cALZHx6QjykuiXcbRJenr8T/view?usp=sharing)
 3. Make a directory for variant calling
 4. Then upload both files to to colossus using WinSCP/FileZilla 
+5. Install bcftools
+```{BASH}
+conda deactivate Applied_Genomics
+conda install --name Applied_Genomics -c bioconda bcftools
+conda activate Applied_Genomics
+```
 
 ### Prepare data for variant calling
 - Unzip `.sam` file
