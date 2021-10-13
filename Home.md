@@ -38,7 +38,7 @@ This is the jumping off point for BL4300-5300
 
 ## Genome Annotation
 [Gene Calling - Differences Between Prokaryotes and Eukaryotes](https://github.com/stechtmann/BL4300-5300/wiki/Gene-calling---Prokaryotes-versus-Eukaryotes)  
-Assigning Function - BLAST and Hidden Markov Models](https://github.com/stechtmann/BL4300-5300/wiki/Assigning-Function-BLAST)  
+[Assigning Function - BLAST and Hidden Markov Models](https://github.com/stechtmann/BL4300-5300/wiki/Assigning-Function-BLAST)  
 [Finish up Assigning Function and Practical Annotation](https://github.com/stechtmann/BL4300-5300/wiki/Assigning-Function----HMM-and-Practical-Annotation-of-Prokaryotes)  
 [Annotating Eukaryotic Genomes](https://github.com/stechtmann/BL4300-5300/wiki/Annotating-Eukaryotic-Genomes)  
 [Functional Annotation](https://github.com/stechtmann/BL4300-5300/wiki/Functional-Annotation)  
