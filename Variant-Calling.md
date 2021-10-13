@@ -79,6 +79,11 @@ As part of today's in-class activity we're calling variants for a genome of a cl
 4. Then upload both files to to colossus using WinSCP/FileZilla 
 
 ### Prepare data for variant calling
+- Unzip `.sam` file
+```{BASH}
+gunzip 6008.sam.gz
+```
+ 
 - convert to a sorted `.bam` file
 ```{BASH}
 samtools view -b 6008.sam | samtools sort - > 6008.bam
