@@ -37,7 +37,7 @@ done
 ```
 ### Perform CheckM
 ```{BASH}
-checkm lineage_wf bin/ checkm_out/ --reduced_tree
+checkm lineage_wf bins/ checkm_out/ --reduced_tree
 ```
 Command details
 `checkm` - Command
