@@ -40,10 +40,10 @@ done
 checkm lineage_wf bins/ checkm_out/ --reduced_tree
 ```
 Command details
-`checkm` - Command
-`lineage_wf` - Workflow to perform assessment of MAG bins
-`bin/` - directory where your bins are.
-`checkm_out/` - output directory to make for output files
-`--reduced_tree` - This is a faster way of performing assignment on a smaller database.
+`checkm` - Command  
+`lineage_wf` - Workflow to perform assessment of MAG bins  
+`bin/` - directory where your bins are.  
+`checkm_out/` - output directory to make for output files.  
+`--reduced_tree` - This is a faster way of performing assignment on a smaller database.  
  
 
