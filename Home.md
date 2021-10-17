@@ -34,7 +34,7 @@ This is the jumping off point for BL4300-5300
 [Mapping reads to a reference - Variant Identification](https://github.com/stechtmann/BL4300-5300/wiki/Variant-Calling)  
 ## Metagenome binning
 [Binning Metagenomes 1 - Constructing bins](https://github.com/stechtmann/BL4300-5300/wiki/Binning-Metagenomes-1---Constructing-Bins)  
-[Binning Metagenomes 2 - Bin Quality]()
+[Binning Metagenomes 2 - Bin Quality](https://github.com/stechtmann/BL4300-5300/wiki/Metagenome-Bin-Quality-Assessment.)
 
 ## Genome Annotation
 [Gene Calling - Differences Between Prokaryotes and Eukaryotes](https://github.com/stechtmann/BL4300-5300/wiki/Gene-calling---Prokaryotes-versus-Eukaryotes)  
