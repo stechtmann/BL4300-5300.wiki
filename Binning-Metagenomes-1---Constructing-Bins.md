@@ -23,7 +23,8 @@ Command Details
 
 ### Construct bins from mapping file and megahit contigs
 ```{BASH}
-metabat -i megahit_out/final.contigs.fa -a reference/depth.txt -o bin_new --sensitive -v --saveTNF saved.tnf --saveDistance saved.gprob
+mkdir bins
+metabat -i megahit_out/final.contigs.fa -a reference/depth.txt -o bins/bin_new --sensitive -v --saveTNF saved.tnf --saveDistance saved.gprob
 ```
 `metabat` - command  
 `-i megahit_out/final.contigs.fa` - input genome assembly
