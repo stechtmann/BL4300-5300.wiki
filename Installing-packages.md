@@ -22,6 +22,6 @@ conda config --add channels conda-forge
 
 # Install packages for genomics
 ```{BASH}
-conda create -n Applied_Genomics -c bioconda -c conda-forge gdown fastqc trimmomatic spades quast bowtie2 java-jdk samtools metabat2 --yes
+conda create -n Applied_Genomics -c bioconda -c conda-forge gdown fastqc trimmomatic spades quast bowtie2 java-jdk samtools metabat2 bcftools checkm-genome --yes
 ```
 - During installation you will be asked if you want to proceed - you can say `y`  
