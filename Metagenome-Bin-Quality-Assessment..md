@@ -25,16 +25,8 @@ checkm data setRoot /home/campus14/smtechtm/miniconda3/envs/Applied_Genomics/che
 
 ## Check the quality of the bins that you generated.
 
-### Convert file extensions
-checkm expects the bin fasta files to have the extension of .fna.  Metabat2 outputs the bins as .fa  We could manually change this or write a for loop.
+Navigate to the directory with your bins. Make sure your bins are labeled with the extension `.fna`
 
-Navigate to the directory with your bins.
-```{BASH}
-for file in bins/*.fa
-do 
-mv $file "${file%.fa}.fna" 
-done
-```
 ### Perform CheckM
 ```{BASH}
 checkm lineage_wf bins/ checkm_out/ --reduced_tree
