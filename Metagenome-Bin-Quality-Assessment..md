@@ -25,7 +25,6 @@ checkm data setRoot /home/campus14/smtechtm/miniconda3/envs/Applied_Genomics/che
 
 ## Check the quality of the bins that you generated.
 
-```{BASH}
 Make a directory for this activity.
 
 ```{BASH}
