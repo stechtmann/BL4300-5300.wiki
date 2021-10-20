@@ -25,11 +25,22 @@ checkm data setRoot /home/campus14/smtechtm/miniconda3/envs/Applied_Genomics/che
 
 ## Check the quality of the bins that you generated.
 
+```{BASH}
+Make a directory for this activity.
+
+```{BASH}
+cd /scratch_30_day_tmp/smtechtm/
+mkdir bin
+cd bin
+wget https://raw.githubusercontent.com/stechtmann/BL4300-5300/master/data/In_class/S5metabat.45.fna
+cd ..
+```
+
 Navigate to the directory with your bins. Make sure your bins are labeled with the extension `.fna`
 
 ### Perform CheckM
 ```{BASH}
-checkm lineage_wf bins/ checkm_out/ --reduced_tree
+checkm lineage_wf bin/ checkm_out/ --reduced_tree
 ```
 Command details
 `checkm` - Command  
