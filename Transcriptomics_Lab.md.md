@@ -28,6 +28,7 @@ The samples were all collected in triplicates
 ## Sequencing Depth
 The average sequencing depth was around 8,000,000 reads per sample.
 
+# In class activity
 
 ## Add the new packages
 
