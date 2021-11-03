@@ -1,6 +1,6 @@
 # Background
 
-Were working through sequences from the following [paper](https://journals.asm.org/doi/10.1128/AEM.00708-20?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub%20%200pubmed)looking at the impact of biocides on the expression of genes in E. coli 
+Were working through sequences from the following [paper](https://journals.asm.org/doi/10.1128/AEM.00708-20?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub%20%200pubmed) looking at the impact of biocides on the expression of genes in E. coli 
 
 # Experimental Design
 
