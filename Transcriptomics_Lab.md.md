@@ -1,3 +1,34 @@
+# Background
+
+Were working through sequences from the following [paper](https://journals.asm.org/doi/10.1128/AEM.00708-20?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub%20%200pubmed)looking at the impact of biocides on the expression of genes in E. coli 
+
+# Experimental Design
+
+## Hypothesis:
+
+Hypothesis 1: Different classes of biocides result in differences in gene expression
+Hypothesis 2: There will be distinct genes expressed early in biocide exposure relative to later time points.
+
+## Treatments
+1. Control
+2. Benzalkonium chloride
+3. Chlorhexidine	
+4. Chlorophene
+5. Glutaraldehyde
+6. Hydrogen peroxide	
+7. Ethanol
+8. Isopropanol
+9. Peracetic acid	
+10. Povidone-iodine	
+11. Sodium hypochlorite	
+
+## Replicates
+The samples were all collected in triplicates
+
+## Sequencing Depth
+The average sequencing depth was around 8,000,000 reads per sample.
+
+
 ## Add the new packages
 
 ```{BASH}
@@ -46,5 +77,5 @@ wget https://raw.githubusercontent.com/stechtmann/BL4300-5300/master/data/In_cla
 ```
 ## Count reads mapped
 ```{BASH}
-featureCounts -s 2 -a GCF_000005845.2_ASM584v2_genomic.gff -t CDS -g gene -o SRR8394614_counts.txt SRR8394614_map.sam 
+htseq-count -t CDS -i gene SRR8394614_map.sam GCF_000005845.2_ASM584v2_genomic.gff > SRR8394614_count.txt
 ```
