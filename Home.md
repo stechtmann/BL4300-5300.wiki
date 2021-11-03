@@ -40,7 +40,7 @@ This is the jumping off point for BL4300-5300
 [Assigning Function and Practical Annotation](https://github.com/stechtmann/BL4300-5300/wiki/Assigning-Function----HMM-and-Practical-Annotation-of-Prokaryotes)  
 
 # Gene Expression  
-[Transcriptomics Lab]()  
+[Transcriptomics Lab](https://github.com/stechtmann/BL4300-5300/wiki/Transcriptomics_Lab.md)  
 **Friday 11/1** - [Determination of transcript counts](https://github.com/stechtmann/BL4300-5300/wiki/RNA-Seq-Pipeline-Tutorial)  
 **Monday 11/4** - [Data analysis in R: Importing data into R and Differential Gene Expression](https://github.com/stechtmann/BL4300-5300/wiki/Introduction-to-R)  
 **Wednesday 11/6** - [Data analysis in R: Plotting with ggplot2](https://github.com/stechtmann/BL4300-5300/wiki/Differential-Gene-Expression-and-Plotting)  
