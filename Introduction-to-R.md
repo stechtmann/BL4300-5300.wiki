@@ -67,6 +67,12 @@ The count table an be downloaded from [here](https://raw.githubusercontent.com/s
 
 The metadata file can be downloaded from [here](https://raw.githubusercontent.com/stechtmann/BL4300-5300/master/data/In_class/RNASeq_metadata.csv).
 
+### Download the annotation file.
+
+The annotation file is not necessary but helps to provide some information about what the gene symbols mean.
+
+You can download the annotation file [here](https://raw.githubusercontent.com/stechtmann/BL4300-5300/master/data/In_class/Drosophila_geneID_name.csv)
+
 **Place the count table and the metadata table in to a folder in your working directory**
 
 ## Read in your count table and metadata file into R
@@ -82,6 +88,7 @@ library(DESeq2)
 ```{R}
 counts<-read_csv("GSE80323_normalized_gene_tpm.csv")
 metadata<-read_csv("RNASeq_metadata.csv")
+annotation<-read_csv("Drosophila_geneID_name.csv")
 ```
 
 
