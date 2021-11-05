@@ -86,9 +86,9 @@ library(DESeq2)
 ### Read in data
 
 ```{R}
-counts<-read_csv("GSE80323_normalized_gene_tpm.csv")
-metadata<-read_csv("RNASeq_metadata.csv")
-annotation<-read_csv("Drosophila_geneID_name.csv")
+counts<-read.csv("GSE80323_normalized_gene_tpm.csv")
+metadata<-read.csv("RNASeq_metadata.csv")
+annotation<-read.csv("Drosophila_geneID_name.csv")
 ```
 
 
