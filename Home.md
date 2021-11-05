@@ -40,16 +40,7 @@ This is the jumping off point for BL4300-5300
 [Assigning Function and Practical Annotation](https://github.com/stechtmann/BL4300-5300/wiki/Assigning-Function----HMM-and-Practical-Annotation-of-Prokaryotes)  
 
 # Gene Expression  
-[Transcriptomics Lab](https://github.com/stechtmann/BL4300-5300/wiki/Transcriptomics_Lab.md)  
-**Friday 11/1** - [Determination of transcript counts](https://github.com/stechtmann/BL4300-5300/wiki/RNA-Seq-Pipeline-Tutorial)  
-**Monday 11/4** - [Data analysis in R: Importing data into R and Differential Gene Expression](https://github.com/stechtmann/BL4300-5300/wiki/Introduction-to-R)  
-**Wednesday 11/6** - [Data analysis in R: Plotting with ggplot2](https://github.com/stechtmann/BL4300-5300/wiki/Differential-Gene-Expression-and-Plotting)  
-**Friday 11/8** - [Data analysis in R: Plotting with ggplot2](https://github.com/stechtmann/BL4300-5300/wiki/Differential-Gene-Expression-and-Plotting-with-ggplot)
-
-# Microbiomics/Metagenomics  
-**Monday 11/13** - [Data analysis in R: Plotting with ggplot2](https://github.com/stechtmann/BL4300-5300/wiki/ggplot)  
-**Wednesday 11/15** - [Amplicon Sequencing Background](https://github.com/stechtmann/BL4300-5300/wiki/16S-rRNA-Amplicon-Sequencing)  
-**Friday 11/17** - [OTU binning](https://github.com/stechtmann/BL4300-5300/wiki/16S-rRNA-Amplicon-Sequencing)  
-**Monday 11/18** - [Diversity analysis in Phyloseq](https://github.com/stechtmann/BL4300-5300/wiki/16S-rRNA-diversity)    
-**Wednesday 11/20** - [Shotgun Metagenomics]  
-**Friday 11/22 WORK ON TOPIC OF CHOICE PROJECT**
+[Transcriptomics Lab](https://github.com/stechtmann/BL4300-5300/wiki/Transcriptomics_Lab.md)    
+[Data analysis in R: Importing data into R and Differential Gene Expression](https://github.com/stechtmann/BL4300-5300/wiki/Introduction-to-R)  
+[Data analysis in R: Plotting with ggplot2](https://github.com/stechtmann/BL4300-5300/wiki/Differential-Gene-Expression-and-Plotting)  
+[Data analysis in R: Plotting with ggplot2](https://github.com/stechtmann/BL4300-5300/wiki/Differential-Gene-Expression-and-Plotting-with-ggplot)
