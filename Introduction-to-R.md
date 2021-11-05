@@ -6,42 +6,45 @@
 
 # In class activities
 
-### Set up a project
-- set up a new R project.
+## Set up a project
 - Open a new R script
 
-### Basic calculations
+## Set your working directory.
+
+## Basic calculations
 - Add 3 + 5
 - Multiply 200 times 4000
 
-### Variables
+## Variables
 - create a variable `y` which is 1000
 - create a variable `x` which is 5000
 - Multiply your two variables together
 
-### Vectors
-##### Create a numerical vector
+## Vectors
+### Create a numerical vector
 ```{R}
 glengths <- c(4.6, 3000, 50000) 
 glengths
 ```
 
-##### Create a character vector
+### Create a character vector
 ```{R}
 species <- c("ecoli", "human", "corn") 
 species
 ```
-### Dataframes
-##### Create a dataframe
+## Dataframes
+### Create a dataframe
 ```{R}
 df <- data.frame(species, glengths)
 ```
-### Lists
+## Lists
 ### Create a list of the species vector, the dataframe, and the variable y
 ```{R}
 list<- list(species, df, y)
 list
 ```
+
+## Install packages
 
 ### Install tidyverse
 ```{R}
@@ -53,6 +56,34 @@ install.packages(“tidyverse")
 if (!requireNamespace("BiocManager", quietly = TRUE)) install.packages("BiocManager")
 BiocManager::install("DESeq2")
 ```
+
+## Download data that we will work with in class.
+
+### Download the count table
+
+The count table an be downloaded from [here](https://raw.githubusercontent.com/stechtmann/BL4300-5300/master/data/In_class/GSE80323_normalized_gene_tpm.csv) 
+
+### Download the metadata file.
+
+The metadata file can be downloaded from [here](https://raw.githubusercontent.com/stechtmann/BL4300-5300/master/data/In_class/RNASeq_metadata.csv).
+
+**Place the count table and the metadata table in to a folder in your working directory**
+
+## Read in your count table and metadata file into R
+
+### Load the needed packages
+
+```{R}
+library(tidyverse)
+library(DESeq2)
+```
+### Read in data
+
+```{R}
+counts<-read_csv("GSE80323_normalized_gene_tpm.csv")
+metadata<-read_csv("RNASeq_metadata.csv")
+```
+
 
 
 
