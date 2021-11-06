@@ -91,6 +91,39 @@ metadata<-read.csv("RNASeq_metadata.csv")
 annotation<-read.csv("Drosophila_geneID_name.csv")
 ```
 
+# Differential Gene Expression
 
 
+## Prepare the data
+Combine the counts and metadata file into a DESeq2 object for differential gene expression analysis
+```{R}
+dds.data <- DESeqDataSetFromMatrix(countData=counts, 
+                                   colData=metadata, 
+                                   design=~dex, 
+                                   tidy=TRUE)
+```
+Here is the logic of this command.
+1. Create an object called `dds.data`
+2. Use the `DESeqDataSetFromMatrix` command
+3. Specify the count data `countData=counts`
+4. Specify the metadata `colData=metadata`
+5. Specify the statistical design `design=~dex` the `~` is the statistical comparison
+6. Specify the format of the data `tidy=TRUE`
 
+## Perform DESeq
+
+```{R}
+dds <- DESeq(dds.data)
+```
+
+## Extract the results
+
+```{R}
+res <- results(dds, contrast=c("dex","Normal","Three_times"))
+```
+
+## Look at the results file
+
+```{R}
+res
+```
