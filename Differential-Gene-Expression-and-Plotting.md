@@ -78,6 +78,12 @@ res <- results(dds, contrast=c("dex","Normal","Three_times"))
 ```{R}
 res
 ```
+The output should say Three-times vs. Normal.  This helps to determine if the gene was up or down regulated in the treatment. Log2FoldChange indicates how differentially expressed the gene is between the two conditions. 
+
+It is calculated by subtracting the expression in the second group (Normal) from the first group (Three-times). and taking the log2 of that difference So the following is true.  
+1.  Genes with a positive log2FoldChange are higher in the Three-times treatment than the Control (Normal) and are thus up-regulated in elevated gravity.
+2. Genes with negative log2FoldChange are higher in the Control than the treatment (Three-times) and are thus down regulated in the higher gravity (or up-regulated in normal gravity).
+
 ## Convert the results list to a dataframe.
 
 ```{R}
