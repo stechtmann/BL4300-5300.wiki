@@ -93,6 +93,12 @@ res.df2<-res.df%>%
   select(baseMean, log2FoldChange, padj)
 ```
 
+## Remove rows that have an `NA` in them
+
+```{R}
+res.df2<-na.omit(res.df2) 
+```
+
 ## Extract only the rows that are significant based on adjusted p-value
 ```{R}
 sigtab<-res.df2%>%
@@ -120,7 +126,7 @@ Since the sign of the log2FoldChange column is important for determining which c
 
 Make a label column in the original dataframe (`res.df`) that indicates if a gene is enriched in the normal gravity, the three-times gravity or is not significantly enriched.
 ```{R}
-res.df.labeled<-res.df%>%
+res.df.labeled<-res.df2%>%
   mutate(significance=ifelse(padj<=0.05 & log2FoldChange>=2, "Three-times", 
                              ifelse(padj<=0.05 & log2FoldChange<=-2, "Normal",
                                     "Non-significant")))
@@ -128,60 +134,17 @@ res.df.labeled<-res.df%>%
 The logic behind this command is as follows:  
 1. create a new dataframe called `res.df.labeled`
 2. fill that dataframe (`<-`)
-3. open `res.df` and pipe (`%>%`) that to the following.
+3. open `res.df2` and pipe (`%>%`) that to the following.
 4. `mutate` add a new column called `significance`
 5. Fill significance with the following
      - if (`ifelse) `padj` is less than or equal to 0.05 *and* log2FoldChange is greater than 2 then call it `"Three-times"`
      - Otherwise - if (`ifelse) `padj` is less than or equal to 0.05 *and* log2FoldChange is less than -2 then call it `"Normal"`
      - Otherise call everything else `"Non-significant"`
 
-## Arrange 
+## Use `group_by` and `summarize` to determine the median adjusted p-values for the different groups.
+
 ```{R}
-res2 <- arrange(res.df, padj)
-
-
-
-
-
-
-```
-How many significantly different genes?
-
-## Subset the `res` dataframe to only include certain columns
-
-##
-
-
-
-
-
-### Join the annotations with results file
-```{R}
-res.anno <- res2 %>%
-  inner_join(anno, by=c("row"="ensgene"))
-```
-
-# Plotting
-
-# Basic plotting
-
-DESeq has a basic plotting function `plotCounts` which allows you to plot the expression of a particular gene
-```{R}
-plotCounts(dds, gene="INSERTrowID", intgroup="dex")
-```
-
-You can return the raw data for this gene by adding `returnData=TRUE`
-```{R}
-plotCounts(dds, gene="INSERTrowID", intgroup="dex", returnData=TRUE)
-```
-
-This is not the prettiest plot.  Using ggplot2 you have much greater control over what is plotted and make many different types of plots
-
-Example plot
-```{R}
-plotCounts(dds, gene="INSERTrowID", intgroup="dex", returnData=TRUE) %>%
-  ggplot(aes(dex,count))+
-  geom_boxplot(aes(fill=dex))+
-  scale_y_log10() + 
-  ggtitle("INSERT GENE NAME") 
-```
+res.df.labeled%>%
+  group_by(significance)%>%
+  summarize(median(padj))
+````
