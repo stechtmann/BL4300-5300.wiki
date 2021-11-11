@@ -4,8 +4,8 @@ This project is designed to give students applicable experience in developing a 
 1. Identify a dataset and develop a testable hypothesis for that dataset.  **For BL4300 choose from the list of topics**
 1. Design a pipeline and execute the pipeline to analyze the dataset.  
 1. Produce three publication quality figures.  
-1. Document all work with reproducible code in a GitHub repository
-1. Write a 15-page paper 
+1. Document all work with reproducible code and include at the end of the paper (does not count to page requirement)
+1. Write a 15-page paper (double spaced)
 1. **BL5300 Students Only** - Prepare a 20-minute presentation on the data
 
 # Topic Classifications
