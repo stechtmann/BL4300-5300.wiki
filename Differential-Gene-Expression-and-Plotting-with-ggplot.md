@@ -17,11 +17,11 @@ res.df.labeled<-rownames_to_column(res.df.labeled)%>%
   inner_join(annotation, by=c("rowname"="GeneID"))
 ```
 `res.df.labeled<-` - overwrite the res.df.labeled object  
-`rownames_to_column(res.df.labeled)` - open up `res.df.labeled` and add another column called `rowname` to the file that is filled with the rownames from the original `res.df.labeled` file.
-`%>%` - pipe that data to the next command.
-`inner_join()` - join two data frames together based on data in the input file.
-`annotation` - join the data in `res.df.labeled` with the data in `annotation`
-`by=c("rowname"="GeneID")` - Join the data in the `rowname` column of `res.df.labled` and the `GeneID` column in `annotation`.
+`rownames_to_column(res.df.labeled)` - open up `res.df.labeled` and add another column called `rowname` to the file that is filled with the   rownames from the original `res.df.labeled` file.  
+`%>%` - pipe that data to the next command.  
+`inner_join()` - join two data frames together based on data in the input file.  
+`annotation` - join the data in `res.df.labeled` with the data in `annotation`  
+`by=c("rowname"="GeneID")` - Join the data in the `rowname` column of `res.df.labled` and the `GeneID` column in `annotation`.  
 
 
 # Plotting
