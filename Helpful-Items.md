@@ -3,6 +3,12 @@
 ## Screen Command
 Since these commands take time to run, we will use a command called `screen` which will let us open mulltiple terminal windows on colossus.  This way we can run one command, detach from that screen, open another screen, and then run another command.
 
+## Install screen
+```{BASH}
+conda install --name Applied_Genomics -c conda-forge screen
+```
+
+
 ### Open a screen
 ```{BASH}
 screen -S de_novo
