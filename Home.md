@@ -45,3 +45,6 @@ This is the jumping off point for BL4300-5300
 [Data analysis in R: Tidyverse](https://github.com/stechtmann/BL4300-5300/wiki/Differential-Gene-Expression-and-Plotting)  
 [Data analysis in R: Plotting with ggplot2 Class 1](https://github.com/stechtmann/BL4300-5300/wiki/Differential-Gene-Expression-and-Plotting-with-ggplot)  
 [Data analysis in R: Plotting with ggplot2 Class 2](https://github.com/stechtmann/BL4300-5300/wiki/Plotting-with-ggplot2---Class-2-Volcano-plots-and-using-size-and-shape)
+
+# Helpful
+[Helpful Items](https://github.com/stechtmann/BL4300-5300/wiki/Helpful-Items)
