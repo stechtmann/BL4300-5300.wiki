@@ -37,6 +37,18 @@ cd ..
 
 Navigate to the directory with your bins. Make sure your bins are labeled with the extension `.fna`
 
+
+### Change names of metabat output to `.fna`
+
+Navigate into the bin directory
+
+```{BASH}
+for file in *.fa
+do 
+mv -- "$file" "${file%.fa}.fna"
+done
+```
+
 ### Perform CheckM
 ```{BASH}
 checkm lineage_wf bin/ checkm_out/ --reduced_tree
