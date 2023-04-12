@@ -152,8 +152,14 @@ diagdds = phyloseq_to_deseq2(ps, ~ Port)
 
 ### Perform differential abundance with DESeq2
 ```{R}
-estimateSizeFactors(diagdds, type = 'iterate')
-diagdds = DESeq(diagdds, test="Wald", fitType="parametric")
+gm_mean = function(x, na.rm=TRUE){
+  exp(sum(log(x[x > 0]), na.rm=na.rm) / length(x))
+}
+
+geoMeans = apply(counts(diagdds), 1, gm_mean)
+
+diagdds <- estimateSizeFactors(diagdds, geoMeans = geoMeans)
+diagdds <- DESeq(diagdds, test="Wald", fitType="parametric")
 ```
 
 ### Extract significant results
