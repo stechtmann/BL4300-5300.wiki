@@ -146,18 +146,18 @@ SEE https://github.com/lgschaer/tutorials/blob/main/README.md
 ## Differential Abundance with DESeq2
 
 ### Convert phyloseq to DESeq 
-``
+```{R}
 diagdds = phyloseq_to_deseq2(ps, ~ Port)
 ```
 
 ### Perform differential abundance with DESeq2
-```
+```{R}
 diagdds = DESeq(diagdds, test="Wald", fitType="parametric")
 ```
 
 ### Extract significant results
 
-```
+```{R}
 res = results(diagdds, cooksCutoff = FALSE)
 alpha = 0.01
 sigtab = res[which(res$padj < alpha), ]
