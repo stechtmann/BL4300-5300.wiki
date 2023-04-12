@@ -142,3 +142,36 @@ plot_ordination(ps.prop, ord.pcoa.bray, color="Station", title="Bray PCoA")
 ## Taxonomic Diversity
 
 SEE https://github.com/lgschaer/tutorials/blob/main/README.md
+
+## Differential Abundance with DESeq2
+
+### Convert phyloseq to DESeq 
+``
+diagdds = phyloseq_to_deseq2(ps, ~ Port)
+```
+
+### Perform differential abundance with DESeq2
+```
+diagdds = DESeq(diagdds, test="Wald", fitType="parametric")
+```
+
+### Extract significant results
+
+```
+res = results(diagdds, cooksCutoff = FALSE)
+alpha = 0.01
+sigtab = res[which(res$padj < alpha), ]
+sigtab = cbind(as(sigtab, "data.frame"), as(tax_table(kostic)[rownames(sigtab), ], "matrix"))
+head(sigtab)
+```
+
+## Differential abundance analysis MicrobiomeMarker
+
+## Install package
+```{R}
+install.packages("remotes")
+remotes::install_github("yiluheihei/microbiomeMarker")
+```
+
+## Running Differential Abundance Analysis
+https://www.bioconductor.org/packages/release/bioc/vignettes/microbiomeMarker/inst/doc/microbiomeMarker-vignette.html
