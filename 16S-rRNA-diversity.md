@@ -145,6 +145,10 @@ SEE https://github.com/lgschaer/tutorials/blob/main/README.md
 
 ## Differential Abundance with DESeq2
 
+### Subset samples
+```{R}
+KGB_ps<-subset_samples(ps, Port == "Keweenaw" | Port == "Green_Bay")
+
 ### Convert phyloseq to DESeq 
 ```{R}
 diagdds = phyloseq_to_deseq2(ps, ~ Port)
