@@ -152,6 +152,7 @@ diagdds = phyloseq_to_deseq2(ps, ~ Port)
 
 ### Perform differential abundance with DESeq2
 ```{R}
+estimateSizeFactors(diagdds, type = 'iterate')
 diagdds = DESeq(diagdds, test="Wald", fitType="parametric")
 ```
 
