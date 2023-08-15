@@ -22,6 +22,6 @@ conda config --add channels conda-forge
 
 # Install packages for genomics
 ```{BASH}
-conda create -n Applied_Genomics -c bioconda -c conda-forge fastqc fastp megahit quast bowtie2 java-jdk samtools metabat2 bcftools checkm-genome gtdbtk muscle hmmer prokka --yes
+conda create -n Applied_Genomics -c bioconda -c conda-forge entrez-direct fastqc fastp megahit quast bowtie2 java-jdk samtools metabat2 bcftools checkm-genome gtdbtk muscle hmmer prokka --yes
 ```
 - During installation you will be asked if you want to proceed - you can say `y`  
