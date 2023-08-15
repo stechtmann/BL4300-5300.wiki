@@ -28,5 +28,5 @@ conda create -n Applied_Genomics -c bioconda -c conda-forge entrez-direct fastqc
 
 # Install Prokka
 ```{BASH}
-conda install -n -n Applied_Genomics -c bioconda -c conda-forge prokka
+conda install -n Applied_Genomics -c bioconda -c conda-forge prokka
 ```
