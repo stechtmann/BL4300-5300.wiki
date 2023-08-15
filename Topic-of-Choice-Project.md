@@ -46,7 +46,7 @@ This project is designed to give students applicable experience in developing a 
 # Presentation Signup Sheet and Rubric
 [Sign up sheet](https://docs.google.com/spreadsheets/d/1iKmY6O4F3ZS2N8jt2kuRdmenTgvEhxnWHM5EJc11TFg/edit#gid=0)  
 [Paper Rubric](https://docs.google.com/document/d/1Ipt_QnOnfS_zTXluqwoI9gE-PaYYkyzw/edit?usp=sharing&ouid=117542872450784288074&rtpof=true&sd=true). 
-[Presentation Rubric](https://docs.google.com/document/d/16LdLqelEn22IytuYVv_Jwb3UHldlTPFk/edit?usp=sharing&ouid=117542872450784288074&rtpof=true&sd=true)  
+[Presentation Rubric](https://docs.google.com/document/d/16LdLqelEn22IytuYVv_Jwb3UHldlTPFk/edit?usp=sharing&ouid=117542872450784288074&rtpof=true&sd=true).   
 
 # Tips for Success on this project
 1. **Start early:**  The sooner you identify the question or dataset that you're interested in the better.
