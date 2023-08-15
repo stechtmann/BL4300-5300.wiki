@@ -12,23 +12,23 @@ This project is designed to give students applicable experience in developing a 
 # Topic Classifications1.	
 
 1.  Plastic Upcycling – Biosurfactants
-  * Data type: Metagenomics. 
-  * Overall goal: Pathway identification and diversity analysis. 
+    * Data type: Metagenomics. 
+    * Overall goal: Pathway identification and diversity analysis. 
 1.  Plastic Upcycling – Toxin identifications. 
-  * Data type: Metagenomics. 
-  * Overall goal: Gene identification. 
+    * Data type: Metagenomics. 
+    * Overall goal: Gene identification. 
 1. Novel Microbes in Marine Sediments. 
-  * Data type: Metagenomics. 
-  * Overall goal: Metagenome Assembled Genome binning, taxonomy assignment and phylogeny.  
+    * Data type: Metagenomics. 
+    * Overall goal: Metagenome Assembled Genome binning, taxonomy assignment and phylogeny.  
 1. Viruses in Marine Sediments. 
-  * Data type: Metagenomics. 
-  * Overall goal: Identify viral diversity in sediment metagenomes.  
+    * Data type: Metagenomics. 
+    * Overall goal: Identify viral diversity in sediment metagenomes.  
 1. Tick-borne Pathogens. 
-  * Data type: Metagenomics. 
-  * Overall goal: Identify Rickettsial species in ticks from the UP. 
+    * Data type: Metagenomics. 
+    * Overall goal: Identify Rickettsial species in ticks from the UP. 
 1. Eukaryotic communities under ice.  
-  * Data type: Amplicon. 
-  * Overall goal: Determine changes in eukaryotic diversity over a winter.  
+    * Data type: Amplicon. 
+    * Overall goal: Determine changes in eukaryotic diversity over a winter.  
 
 # Approximate Timeline
 - Identify topic and dataset - **9/1/23**
@@ -45,7 +45,7 @@ This project is designed to give students applicable experience in developing a 
 
 # Presentation Signup Sheet and Rubric
 [Sign up sheet](https://docs.google.com/spreadsheets/d/1iKmY6O4F3ZS2N8jt2kuRdmenTgvEhxnWHM5EJc11TFg/edit#gid=0)  
-[Paper Rubric](https://docs.google.com/document/d/1Ipt_QnOnfS_zTXluqwoI9gE-PaYYkyzw/edit?usp=sharing&ouid=117542872450784288074&rtpof=true&sd=true)
+[Paper Rubric](https://docs.google.com/document/d/1Ipt_QnOnfS_zTXluqwoI9gE-PaYYkyzw/edit?usp=sharing&ouid=117542872450784288074&rtpof=true&sd=true). 
 [Presentation Rubric](https://docs.google.com/document/d/16LdLqelEn22IytuYVv_Jwb3UHldlTPFk/edit?usp=sharing&ouid=117542872450784288074&rtpof=true&sd=true)  
 
 # Tips for Success on this project
