@@ -12,23 +12,23 @@ This project is designed to give students applicable experience in developing a 
 # Topic Classifications1.	
 
 1.  Plastic Upcycling – Biosurfactants
-  1. Data type: Metagenomics
-  1. Overall goal: Pathway identification and diversity analysis
-1.  Plastic Upcycling – Toxin identifications
-  1. Data type: Metagenomics
-  1. Overall goal: Gene identification
-1. Novel Microbes in Marine Sediments
-  1. Data type: Metagenomics
-  1. Overall goal: Metagenome Assembled Genome binning, taxonomy assignment and phylogeny.
-1. Viruses in Marine Sediments
-  1. Data type: Metagenomics
-  1. Overall goal: Identify viral diversity in sediment metagenomes.
-1. Tick-borne Pathogens
-  1. Data type: Metagenomics
-  1. Overall goal: Identify Rickettsial species in ticks from the UP
-1. Eukaryotic communities under ice.
-  1. Data type: Amplicon
-  1. Overall goal: Determine changes in eukaryotic diversity over a winter.
+  1. Data type: Metagenomics. 
+  1. Overall goal: Pathway identification and diversity analysis. 
+1.  Plastic Upcycling – Toxin identifications. 
+  1. Data type: Metagenomics. 
+  1. Overall goal: Gene identification. 
+1. Novel Microbes in Marine Sediments. 
+  1. Data type: Metagenomics. 
+  1. Overall goal: Metagenome Assembled Genome binning, taxonomy assignment and phylogeny.  
+1. Viruses in Marine Sediments. 
+  1. Data type: Metagenomics. 
+  1. Overall goal: Identify viral diversity in sediment metagenomes.  
+1. Tick-borne Pathogens. 
+  1. Data type: Metagenomics. 
+  1. Overall goal: Identify Rickettsial species in ticks from the UP. 
+1. Eukaryotic communities under ice.  
+  1. Data type: Amplicon. 
+  1. Overall goal: Determine changes in eukaryotic diversity over a winter.  
 
 # Approximate Timeline
 - Identify topic and dataset - **10/1/21**
