@@ -8,34 +8,22 @@
 # In class assignment
 **Part 1**  Install e-utilities  
 -  log in to colossus
--  download and install e-utilities in your home directory
+-  Activate the conda environment.
+
 ```{BASH}
-cd ~
-/bin/bash
-perl -MNet::FTP -e '$ftp = new Net::FTP("ftp.ncbi.nlm.nih.gov", Passive => 1); $ftp->login; $ftp->binary; $ftp->get("/entrez/entrezdirect/edirect.tar.gz");'
-gunzip -c edirect.tar.gz | tar xf -
-rm edirect.tar.gz
-builtin exit
-export PATH=${PATH}:$HOME/edirect >& /dev/null || setenv PATH "${PATH}:$HOME/edirect"
-./edirect/setup.sh
-```
-This downloads several scripts into an "edirect" folder in the user's home directory. The setup.sh script then downloads any missing Perl modules, and may print an additional command for updating the PATH environment variable in the user's configuration file. Copy that command, if present, and paste it into the terminal window to complete the installation process. The editing instructions will look something like:
-```{BASH}
-  echo "export PATH=\$PATH:\$HOME/edirect" >> $HOME/.bash_profile
+conda activate Applied_Genomics
 ```
 
-**Part 2**
 -  Use E-utilities to determine how many papers Dr. Techtmann has published.
   - **Important command esearch - this will search for a query and return important summary stats**
-```BASH
+```{BASH}
 esearch -db=pubmed -query="Techtmann"
 ```
 
 **Part 3** 
--  Download fasta sequence for the mRNA for the human beta globin gene.  
--  Using the accession number for the mRNA for human beta globin gene (NM_000518.5)  
+-  Download fasta sequence for the E. coli genome (GCF_000005845.2).  
 ```{BASH}
-efetch -db=sequences -id=NM_000518.5 -format=fasta>HBB.fasta
+efetch -db=sequences -id=GCF_000005845.2 -format=fasta>HBB.fasta
 ```
 
 **Part 4** 
