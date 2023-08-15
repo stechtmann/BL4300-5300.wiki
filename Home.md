@@ -14,13 +14,8 @@ This is the jumping off point for BL4300-5300
 
 # Introduction to the Command Line and Linux
 [Introduction](https://github.com/stechtmann/BL4300-5300/wiki/Introduction)  
-[Reproducible Research and Github](https://github.com/stechtmann/BL4300-5300/wiki/Reproducible-Research-and-Github)  
 [Basic Unix Commands](https://github.com/stechtmann/BL4300-5300/wiki/Basic-Unix-Commands-1)  
 [Unix Filters](https://github.com/stechtmann/BL4300-5300/wiki/Unix-Filters-and-For-Loops)
-
-# Introduction to Python  
-[Python 1](https://github.com/stechtmann/BL4300-5300/wiki/Python-1b)  
-[Python 2](https://github.com/stechtmann/BL4300-5300/wiki/Python-2.md)  
 
 # Genome Sequence Analysis 
 ## Sequencing and QA/QC
