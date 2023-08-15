@@ -31,29 +31,27 @@ This project is designed to give students applicable experience in developing a 
   * Overall goal: Determine changes in eukaryotic diversity over a winter.  
 
 # Approximate Timeline
-- Identify topic and dataset - **10/1/21**
-- Develop hypothesis - **10/11/21**
-- Submit Workplan with the following - **10/25/21**
+- Identify topic and dataset - **9/1/23**
+- Team meetings with Dr. Techtmann - **9/11/23**
+- Submit Workplan as a team with the following - **10/15/23**
   - brief background (~ 1 paragraph)
-  - List of at least 10 citations from primary literature to support your hypothesis and background
+  - List of at least 20 citations from primary literature to support your hypothesis and background
   - Hypothesis to be tested
   - Outline of pipeline for the analysis  
   - Description of propose figures to be generated
-- Ten minute meetings with Dr. Techtmann to discuss your hypothesis and workplan [Meeting Sign up](https://docs.google.com/spreadsheets/d/1Ynyh6JDLV76z8LM-MYEJuNA-g5vjW3ifoei96F9dmoU/edit#gid=0)- **11/1/21**
-- Execute your pipeline/prepare figures/make presentation/**For those in BL5300 - Presentations start 11/29/21**
-- **BL5300 Students - Presentations begin on on 11/29/21**
-- **BL4300 and BL5300 Students - Papers are due 12/10/21**
+-  Execute your pipeline/prepare figures/make presentation/**Presentations start 11/27/23**
+- **BL5300 Students - Presentations begin on on 11/27/23**
+- **BL4300 and BL5300 Students - Papers are due 12/8/23**
 
 # Presentation Signup Sheet and Rubric
-[Sign up sheet](https://docs.google.com/spreadsheets/d/1t8IL-ANVvMzGH5Mhd4IiNQucZs3n4NH7gJTxXlbVAW0/edit?usp=sharing)  
+[Sign up sheet](https://docs.google.com/spreadsheets/d/1iKmY6O4F3ZS2N8jt2kuRdmenTgvEhxnWHM5EJc11TFg/edit#gid=0)  
 [Paper Rubric](https://docs.google.com/document/d/1Ipt_QnOnfS_zTXluqwoI9gE-PaYYkyzw/edit?usp=sharing&ouid=117542872450784288074&rtpof=true&sd=true)
 [Presentation Rubric](https://docs.google.com/document/d/16LdLqelEn22IytuYVv_Jwb3UHldlTPFk/edit?usp=sharing&ouid=117542872450784288074&rtpof=true&sd=true)  
 
 # Tips for Success on this project
 1. **Start early:**  The sooner you identify the question or dataset that you're interested in the better.
-1. **Choose something that relates your research:**  If you're doing research in a lab pick something that has relevance to you.  This will provide the added motivation to complete the assignment.  So try to pick a dataset similar to what you're planning on working on as part your thesis/dissertation or related to what you're interested in.  If you're not currently working in a lab pick something that you are really interested in.
 1. **Read literature related to the topic and papers that perform similar analyses:**  Often you can develop pipelines by observing what others have done.  There is no need to reinvent something, if it fits what you're trying to do.
 1. **Pay attention in class when getting to the units that address your topic of interest.**
 1. **Read papers related to your topic of interest before we get there:**  For some of these topics they will not be covered until not long before the presentations are due.
-1. **Discuss your ideas with your classmates:** Many of you may choose similar topics or may be interested in similar hypotheses.  Discuss with your colleagues to get ideas.  The more you can collaborate the better.
+1. **Discuss your ideas with your team **The more you collaborate the better**
 1. **Schedule meetings with Dr. Techtmann:** I'm more than happy to meet with you to discuss these topics, ideas for datasets, ideas for hypotheses, ideas for workflows, etc.  Just schedule meetings if needed.
