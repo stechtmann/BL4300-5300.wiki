@@ -1,4 +1,6 @@
 # Pre-class reading
+Watch this [video](https://www.youtube.com/watch?v=s9UbA7VyISQ) on the evolution of DNA sequencing and take notes.  This video provides a great overview of the history of sequencing technologies, both extant and extinct.  This is a really important foundation for doing further analysis of genome data as well as interpreting papers. 
+
 [e-utilities for the command line](https://pdfs.semanticscholar.org/f1f4/bb20a2abcf152521aaae1634b4fa8adf044a.pdf?_ga=2.33597409.1503667333.1568378552-454060695.1568378552) Pages 1 - 6
 
 # Class notes
