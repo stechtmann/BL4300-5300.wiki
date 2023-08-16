@@ -34,8 +34,8 @@ Perform the Trimming
 fastp --detect_adapter_for_pe --correction --html Trimming/Metagenome1.fastp.html --json Trimming/Metagenome1.fastp.json --thread 2 --trim_front1 10 --trim_tail1 10 --trim_front2 10 --trim_tail2 10 --cut_right --cut_right_window_size 4 --cut_right_mean_quality 20 -i Metagenome_R1.fastq.gz -I Metagenome_R2.fastq.gz -o Trimming/Metagenome_R1_trimmed.fastq.gz -O Trimming/Metagenome_R2_trimmed.fastq.gz --unpaired1 Trimming/Metagenome_R1_unpaired_trimmed.fastq.gz
 ```
 Let's break this command down a little bit:  
-`fastp` - program name  
-`--detect_adapter_for_pe` - Detects sequencing adapters from the dataset and then removes them.  
+`fastp` - program name. 
+`--detect_adapter_for_pe` - Detects sequencing adapters from the dataset and then removes them. 
 `--correction` - This will look for sequences where the R1 and R2 overlap and then correct one base in the sequence based on the higher quality base call.  
 `--json Trimming/Metagenome1.fastp.json` - output json file. 
 `--thread` - use parallel processing. 
