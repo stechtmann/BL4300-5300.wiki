@@ -13,7 +13,7 @@ Watch this [video](https://www.youtube.com/watch?v=s9UbA7VyISQ) on the evolution
 
 ### Activate the conda environment.
 ```{BASH}
-conda activate Applied_Genomics
+mamba activate Applied_Genomics
 ```
 ### Change into the directory for today's work
 ```{BASH}
