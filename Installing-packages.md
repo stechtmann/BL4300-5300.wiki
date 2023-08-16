@@ -2,8 +2,8 @@
 ## Obtain and install Miniconda
 ```{BASH}
 cd ~
-wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
-bash Miniconda3-latest-Linux-x86_64.sh
+curl -L -O "https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-$(uname)-$(uname -m).sh"
+bash Mambaforge-$(uname)-$(uname -m).sh
 ```
 - During the install, you will be asked to read the End User Agreement and accept the license
 - You will also be asked if you want to initialize miniconda - say yes
@@ -13,20 +13,27 @@ bash Miniconda3-latest-Linux-x86_64.sh
 source ~/.bashrc
 ```
 
-## Allow minconda to access to bioconda repository
-```{BASH}
-conda config --add channels defaults
-conda config --add channels bioconda
-conda config --add channels conda-forge
-```
-
 # Install packages for genomics
 ```{BASH}
-conda create -n Applied_Genomics -c bioconda -c conda-forge entrez-direct fastqc fastp megahit quast bowtie2 java-jdk samtools metabat2 bcftools checkm-genome gtdbtk muscle hmmer --yes
+mamba create -n Applied_Genomics -c bioconda -c conda-forge entrez-direct fastqc fastp megahit quast bowtie2 java-jdk samtools metabat2 bcftools checkm-genome gtdbtk muscle hmmer prokka
 ```
 - During installation you will be asked if you want to proceed - you can say `y`  
 
-# Install Prokka
+# Configure Installation
+
+## Check to make sure the environment was created
+
 ```{BASH}
-conda install -n Applied_Genomics -c bioconda -c conda-forge prokka
+mamba Applied_Genomics
 ```
+
+## Finish set up for CheckM
+
+At the end of the mamba install there will be a command that looks like the following
+
+```{BASH}
+checkm data setRoot /home/campus14/smtechtm/mambaforge/envs/Applied_Genomics/checkm_data
+```
+
+You will need to copy that and run that command. It will need to be updated from what you see above. This command is for my PATH, but will be different for yours. You will need to adjust the `campus14/` and the `smtechtm/` portion to be correct for you.
+
