@@ -16,6 +16,7 @@ See the [installing packages page](https://github.com/stechtmann/BL4300-5300/wik
 
 ## Make a new directory.
 ```{BASH}
+cd InClass
 mkdir Trimming
 ```
 
