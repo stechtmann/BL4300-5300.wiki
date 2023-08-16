@@ -64,12 +64,22 @@ cd ..
 ### Create a directory
 - make a directory called `week1`
 ```{BASH}
-mkdir week1
+mkdir InClass
 ```
 
 ### Change directories into the new directory
 ```{BASH}
-cd week1
+cd InClass
+```
+
+### Make a directory for today's work
+```{BASH}
+mkdir Sequences
+```
+
+### Change into the `Sequences` directory
+```{BASH}
+cd Sequences
 ```
 
 ## Downloading files
