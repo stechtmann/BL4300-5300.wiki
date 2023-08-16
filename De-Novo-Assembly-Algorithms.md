@@ -14,7 +14,7 @@
 
 ### Activate conda environment
 ```{BASH}
-conda activate Applied_Genomics
+mamba activate Applied_Genomics
 ```
 
 ### Make a directory for de novo assembly of T1 in the in_class_assignments directory
