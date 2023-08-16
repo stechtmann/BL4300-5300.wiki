@@ -14,6 +14,11 @@
 ## Install important programs
 See the [installing packages page](https://github.com/stechtmann/BL4300-5300/wiki/Installing-packages)
 
+## Activate environment
+```{BASH}
+mamba activate Applied_Genomics
+```
+
 ## Make a new directory.
 ```{BASH}
 cd InClass
