@@ -18,6 +18,9 @@ This is the jumping off point for BL4300-5300
 [Unix Filters](https://github.com/stechtmann/BL4300-5300/wiki/Unix-Filters-and-For-Loops)
 
 # Genome Sequence Analysis 
+## Fetching sequences from databases
+[NCBI Databases and Data Types](https://github.com/stechtmann/BL4300-5300/wiki/Genome-Sequencing-Data-and-Databases)
+
 ## Sequencing and QA/QC
 [Genome Sequencing](https://github.com/stechtmann/BL4300-5300/wiki/Genome-Sequencing)  
 [Fastq quality filtering 1](https://github.com/stechtmann/BL4300-5300/wiki/FastQ-files-and-Quality-Filtering)  
