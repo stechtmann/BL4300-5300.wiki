@@ -23,7 +23,6 @@ This is the jumping off point for BL4300-5300
 
 ## Sequencing and QA/QC
 [Fastq quality filtering 1](https://github.com/stechtmann/BL4300-5300/wiki/FastQ-files-and-Quality-Filtering)  
-[Fastq filtering 2](https://github.com/stechtmann/BL4300-5300/wiki/Quality-Assessment-and-Quality-Control-of-Sequencing-Data)  
 ## *De novo* Genome Assemblies  
 [*De novo* Assemblies 1](https://github.com/stechtmann/BL4300-5300/wiki/De-Novo-Assembly-Algorithms)  
 ## Reference Based Genome Assemblies
