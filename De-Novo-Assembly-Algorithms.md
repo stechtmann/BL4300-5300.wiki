@@ -12,10 +12,6 @@
 
 ### Add Megahit to your conda environment.
 
-```{BASH}
-conda install --name Applied_Genomics -c bioconda megahit
-```
-
 ### Activate conda environment
 ```{BASH}
 conda activate Applied_Genomics
@@ -25,21 +21,18 @@ conda activate Applied_Genomics
 Navigate to the directory with the cleaned reads
 
 ```{BASH}
+cd InClass
 cd Metagenome
 mkdir de_novo_assembly
 ```
-### Copy T1_filtered reads into this directory
-```{BASH}
-cp *.fq.gz de_novo_assembly
-```
-
 ### Perform Megahit alignment
-Activate a screen
+#### Activate a screen
 ```{BASH}
 screen
 ```
+#### Navigate into the
 ```{BASH}
-megahit -1 M1_paired_R1.fq.gz -2 M1_paired_R2.fq.gz -r M1_unpaired_R1.fq.gz, M1_unpaired_R2.fq.gz -o M1_megahit
+megahit -1 Trimming/Metagenome_R1_trimmed.fastq.gz -2 Trimming/Metagenome_R2_trimmed.fastq.gz -r Trimming/Metagenome_R1_unpaired_trimmed.fastq.gz -o de_novo_assembly/M1_megahit
 ```
 
 Detatch from the screen
@@ -51,5 +44,6 @@ screen -r
 ```
 ### Assess quality of the assembly.
 ```{BASH}
+cd de_novo_assembly/
 quast M1_megahit/final.contigs.fa -o M1_QUAST_output
 ```
