@@ -23,14 +23,14 @@ esearch -db pubmed -query "Techtmann"
 **Part 3** 
 -  Download fasta sequence for the E. coli genome (GCF_000005845.2).  
 ```{BASH}
-efetch -db=sequences -id=GCF_000005845.2 -format=fasta>HBB.fasta
+efetch -db sequences -id NC_007503.1 -format fasta > C.hydrogenoformans_Z-2901.fasta
 ```
 
 **Part 4** 
 -  Download the fasta sequence for the protein sequence for the human beta globin gene encoded by accession number  (NM_000518.5)  
 
 ```{BASH}
-efetch -db=sequences -id=NM_000518.5 -format=fasta_cds_aa>HBB_aa.fasta
+efetch -db sequences -id NC_007503.1 -format=fasta_cds_aa > C.hydrogenoformans_Z-2901_aa.fasta
 ``` 
 **Part 5** 
 - Download the genbank file for the whole genome of *H. influenzae*.  
@@ -41,7 +41,7 @@ efetch -db=sequences -id=LNKQ01000001 -format=gb>H_influ.gbk
 ```
 
 **Part 6**
-- Use a series of piped commands to extract the taxonomy (Lineage) for the following list of protein accession numbers.  
+- Use a series of piped commands to extract the taxonomy (Lineage) for the following list of anaerobic carbon monoxide protein accession numbers.  
     - WP_144390887.1
     - YP_001087193.1
     - WP_002599547.1
@@ -57,5 +57,33 @@ efetch -db=sequences -id=LNKQ01000001 -format=gb>H_influ.gbk
   - **xtract - to just collect the Lineage information**  
 
 ```BASH
-esearch -db=protein -query=WP_144390887.1,YP_001087193.1,WP_002599547.1,WP_130005424.1,WP_052886798.1,WP_088857273.1,WP_048196754.1  | elink -target taxonomy |efetch -format xml|xtract -pattern TaxaSet -sep "\n" -element Lineage>hemoglobin_taxonomy.txt
+esearch -db protein -query WP_144390887.1,YP_001087193.1,WP_002599547.1,WP_130005424.1,WP_052886798.1,WP_088857273.1,WP_048196754.1  | elink -target taxonomy |efetch -format xml|xtract -pattern TaxaSet -sep "\n" -element Lineage>hemoglobin_taxonomy.txt
+```
+Let's break this command out a bit and discuss the different portions of the pipe.
+
+## find the entries that map to these accession numbers
+```{BASH}
+esearch -db protein -query WP_144390887.1,YP_001087193.1,WP_002599547.1,WP_130005424.1,WP_052886798.1,WP_088857273.1,WP_048196754.1  
+```
+- `esearch` - Command to search NCBI
+- `-db protein` - Search for these in the protein database
+- `query` - a comma separated list of accession numbers
+
+The output from this command is a text file with the entries.
+
+## link those protein sequences to another database
+
+```{BASH}
+elink -target taxonomy
+```
+
+## Fetch the xml from the taxonomy database
+
+```{BASH}
+efetch -format xml
+```
+
+## Extract the lineage section from the xml file
+```{BASH}
+xtract -pattern TaxaSet -sep "\n" -element Lineage
 ```
