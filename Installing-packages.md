@@ -15,7 +15,7 @@ source ~/.bashrc
 
 # Install packages for genomics
 ```{BASH}
-mamba create -n Applied_Genomics -c bioconda -c conda-forge entrez-direct fastqc fastp megahit quast bowtie2 java-jdk samtools metabat2 bcftools checkm-genome gtdbtk muscle hmmer prokka
+mamba create -n Applied_Genomics -c bioconda -c conda-forge gdown entrez-direct fastqc fastp megahit quast bowtie2 java-jdk samtools metabat2 bcftools checkm-genome gtdbtk muscle hmmer prokka
 ```
 - During installation you will be asked if you want to proceed - you can say `y`  
 
