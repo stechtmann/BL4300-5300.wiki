@@ -60,9 +60,59 @@ cd Desktop
 ```{BASH}
 cd ..
 ```
+## Paths
+
+### Overview of paths and working directories.
+Files exist on the computer in specific directories. These directories are in relation to the root directory. The address of a file or directory is known as the path. The path can be used to identify a specific file on the computer.  
+
+Paths can be either relative or absolute.  
+
+**Relative Path** - The location of a file relative to your working directory. 
+
+The location of your Desktop directory relative your home directory (`~`) should be `~/Desktop/
+
+**Absolute Path** - The location of a file relative to the root directory (`/`).  
+
+The location of your Desktop directory relative to the root is some thing like `/home/campus14/smtechtm/Desktop`. Absolute paths always start at the root `/`
+
+### Symbolic links
+
+You can use shortcuts to link files that are in different paths to make accessing certain directories simpler.
+
+### Scratch Directory
+
+Many of the files that we will use in this class can be very large. Since the storage of our home directories is limited, we can use a directory on the server that is not limited by storage amount. This directory is known as the scratch directory. The path for the scratch directory is
+
+```{BASH}
+/scratch_30_day_tmp/USERNAME/
+```
+Your home directory path is something like
+```{BASH}
+/home/campusXX/USERNAME
+```
+
+Since these two directories are on different parts of the server, it is easier to create a symbolic link (shortcut) to link the two to each other.
+
+```{BASH}
+cd ~
+ln -s /scratch_30_day_tmp/smtechtm scratch
+```
+You can check to see if this worked by running
+```{BASH}
+ls -l
+```
+
+## Further activities
+
+### Change directories onto the scratch directory
+
+```{BASH}
+cd scratch
+```
 
 ### Create a directory
-- make a directory called `week1`
+
+- make a directory called `InClass`
 ```{BASH}
 mkdir InClass
 ```
