@@ -8,49 +8,34 @@
 
 # In-Class Assignment
 
-## Using `scratch`
-We're going to making `.sam` files today. These are Sequence Alignment and Mapping files.  They are very large files. All of us have a limit on the storage that we have in our home directory. So as to not max out this storage we will be working on a portion of the server that doesn't have the same size limitations.
-
-This portion of collossus is known as the scratch space.  It can be found at
-```{BASH}
-/scratch_30_day_tmp/USERNAME/
-```
-
-For today's class let's copy the `de_novo_assembly` directory over to the scratch space.
+## Change into the scratch InClass directory
 
 ```{BASH}
-cp -r Metagenome/de_novo_assembly /scratch_30_day_tmp/smtechtm/Assembly/
+cd scratch/InClass/Metagenome
 ```
-In this command here are the details  
-`cp` - copy command  
-`-r` - the option to perform copying recursively meaning it will copy all files in that directory  
-`Metagenome/de_novo_assembly`- This is the directory to be copied  
-`/scratch_30_day_tmp/smtechtm/Assembly/` - This is the destination    
-
 ### Make new directory for today's work
-- Navigate to `Metagenome/de_novo_assembly/` directory 
+
 ```{BASH}
-cd /scratch_30_day_tmp/smtechtm/Assembly/
 mkdir reference
 ```
 ### Make sure the data is in the directory
-- We're going to use our de novo assembly of our metagenome as the reference.  This should be in the `megahit_out` directory and is called `final.contigs.fa`
-- We're going to use the cleaned reads that you have cleaned using trimmomatic as a reads
+- We're going to use our de novo assembly of our metagenome as the reference.  This should be in the `M1_megahit` directory and is called `final.contigs.fa`
+- We're going to use the cleaned reads that you have cleaned using fastp as a reads
 
 ### Index reference database
 - Use bowtie2 to index your reference genome to make it possible for you to search it
 ```{BASH}
-bowtie2-build megahit_out/final.contigs.fa reference/M1_denov
+bowtie2-build de_novo_assembly/M1_megahit/final.contigs.fa reference/M1_denov
 ```
 Command details  
 `bowtie2-build` - command to build the indexed reference files  
-`megahit_out/final.contigs.fa` - Name of reference in `.fasta` format  
+`M1_megahit/final.contigs.fa` - Name of reference in `.fasta` format  
 `reference/M1_denov` - name of the referenced index and where to put it.  
 
 ### Map reads your indexed reference database
 - Use bowtie 2 to map your reads to your indexed reference genome
 ```{BASH}
-bowtie2 -x reference/M1_denov -1 M1_paired_R1.fq.gz -2 M1_paired_R2.fq.gz -S reference/M1_map.sam
+bowtie2 -x reference/M1_denov -1 Trimming/Metagenome_R1_trimmed.fastq.gz -2 Trimming/Metagenome_R2_trimmed.fastq.gz -S reference/M1_map.sam
 ```
 Command details
 
@@ -58,9 +43,9 @@ Command details
 `-x` - option to specify the reference  
 `reference/M1_denov`  - name of reference  
 `-1` - option to specify the read 1 (forward reads)  
-`M1_paired_R1.fq.gz`  - name of read 1 (forward reads)  
+`Trimming/Metagenome_R1_trimmed.fastq.gz`  - name of read 1 (forward reads)  
 `-2` - option to specify read 2 (reverse reads)  
-`M1_paired_R2.fq.gz` - name of read 2 (reverse reads)  
+`Trimming/Metagenome_R2_trimmed.fastq.gz` - name of read 2 (reverse reads)  
 `-S` - option to specify output file as a `.sam` file  
 `reference/M1_map.sam` - name of file to be created as the output.  
 - look at the last few lines your output `.sam` file  
