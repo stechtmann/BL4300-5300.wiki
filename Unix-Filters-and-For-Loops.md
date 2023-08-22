@@ -1,6 +1,5 @@
 # Pre class reading
 
-Computing Skills for Biologists Chapter 1 - Unix
 Sections 4 - 6 from [Software carpentry Unix shell introduction](https://swcarpentry.github.io/shell-novice/01-intro.html)  
 
 
