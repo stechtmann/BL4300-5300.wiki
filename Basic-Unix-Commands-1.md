@@ -1,11 +1,7 @@
 # Pre-class reading
 **Required Reading**  
 [Ten simple rules for biologists learning to program ](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005871)  
-
-**Helpful**  
-[Software carpentry Unix shell introduction ](https://v4.software-carpentry.org/shell/index.html)  (Introduction, Files and Directories, Creating and deleting)   
-[Software Carpentries Unix Shell - Sections on Pipes and Filters and the secure shell](https://v4.software-carpentry.org/shell/index.html)  
-For the secure shell section only watch the video to ~6:20.  
+Sections 1 - 3 from [Software carpentry Unix shell introduction](https://swcarpentry.github.io/shell-novice/01-intro.html)  
 
 # Class notes
 * Remotely logging onto a server.
