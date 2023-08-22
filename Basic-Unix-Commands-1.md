@@ -1,10 +1,5 @@
 # Pre-class reading
 **Required Reading**  
-Chapter 1 in the Computing Skills for Biologists up to 1.6.
- 
-[Identifying and Overcoming Threats to Reproducibility, Replicability, Robustness, and Generalizability in Microbiome Research ](https://mbio.asm.org/content/9/3/e00525-18)
-
-**Optional reading**  
 [Ten simple rules for biologists learning to program ](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005871)  
 
 **Helpful**  
