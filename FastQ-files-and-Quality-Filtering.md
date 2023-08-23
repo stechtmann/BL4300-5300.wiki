@@ -1,4 +1,7 @@
 # Pre class reading
+[Fastp Journal Article](https://academic.oup.com/bioinformatics/article/34/17/i884/5093234)
+
+# Helpful reading
 [A field guide to genome sequencing](https://onlinelibrary.wiley.com/doi/epdf/10.1111/eva.12178)  
 
 # Class notes  
