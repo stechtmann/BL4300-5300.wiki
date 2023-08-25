@@ -8,7 +8,6 @@ This is the jumping off point for BL4300-5300
 [First Day Questions](https://docs.google.com/forms/d/e/1FAIpQLSfw_G4wfgbuM7qlu_t75YlXIWM0xAIDkaGWnop5jZ_bWxvlUw/viewform)  
 [Early Term Survey]()  
 # Projects
-[Resource Announcement](https://github.com/stechtmann/BL4300-5300/wiki/Resource-Announcement-Project)  
 [Topic of Choice](https://github.com/stechtmann/BL4300-5300/wiki/Topic-of-Choice-Project)  
 [Install Packages](https://github.com/stechtmann/BL4300-5300/wiki/Installing-packages)
 
