@@ -1,18 +1,7 @@
-# Part 1 - Converting genbank files to `.fasta` files (4 points)
-- Use e-utilities to download the genbank file for the chloroplast from the coffee genome (Accession number = NC_008535.1)  
-- Use the python script `genbank_to_fasta.py` which was used in class to create a `.fasta` file of the protein sequences. 
-
-Use WinScp to download the `.fasta` file off colossus and upload that to the canvas assignment
-
-# Part 2 - Using unix filters (6 points)  
-Use some of the unix filters to determine the following.
-- Determine the number of protein sequences in the chloroplast.
-- Create a file of all of the names of protein sequences in Coffee plant's chloroplast sequences.
-- How many photosystem subunits are present in the chromosome?  
-- Make a `.fasta` file with the sequences for ATP synthase CF1 beta subunit protein sequence.
-
-Create an markdown on GitHub that includes the following  
--  Your code.
--  An annotation of what why you set it up that way.
--  The answer to the question.
--  Copy a link your GitHub markdown to the canvas assignment
+Answer the following questions in the [Canvas Assignment](https://mtu.instructure.com/courses/1471241/quizzes/2587166)
+1. You have a directory with ten fasta files that contain genome annotation for ten different genomes.  In each file of genome annotations some of the genes have been annotated as hypothetical proteins.  The naming system in these genomes is geneID followed by the annotation of the gene similar to the following `>WA3333_hypothetical_protein` Write a for loop to count the number of hypothetical protein in all of the .fasta files in this  directory.  
+1. What would you do to turn this for loop into an executable file?  
+1. Using e-utilities, download a fasta file with all of the coding sequences associated in Alcanivorax borkumensis genome (NC_008260.1). What is the Number_of_CDS?  
+1. What was the code that you wrote to answer question 3?  
+1. Alkanes are a common component of crude oil. Alcanivorax borkumensis is an oil degrading bacteria that is found in many marine environments. The alkane 1-monooxygenase is a key enzyme in alkane biodegradation, which converts alkanes into alcohols, which is the first step toward alkane biodegradation. What are the accession numbers for alkane 1-monooxygenase genes in A. borkumensis? (Select all that apply). 
+1. What are the accession numbers and names for the 5 genes upstream and 5 genes downstream of the alkB with accession number WP_011589978.1?  
