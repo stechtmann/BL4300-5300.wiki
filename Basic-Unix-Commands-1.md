@@ -1,6 +1,5 @@
 # Pre-class reading
 **Required Reading**  
-[Ten simple rules for biologists learning to program ](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005871)  
 Sections 1 - 3 from [Software carpentry Unix shell introduction](https://swcarpentry.github.io/shell-novice/01-intro.html)  
 
 # Class notes
