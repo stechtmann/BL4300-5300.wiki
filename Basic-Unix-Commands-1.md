@@ -4,7 +4,7 @@ Sections 1 - 3 from [Software carpentry Unix shell introduction](https://swcarpe
 
 # Class notes
 * Remotely logging onto a server.
-  - [MTU remote login instructions](https://michigantechit.teamdynamix.com/TDClient/KB/ArticleDet?ID=53584)
+  - [MTU remote login instructions](https://servicedesk.mtu.edu/TDClient/1801/Portal/KB/ArticleDet?ID=53584)
 * Paths.
 * Creating files and directories.
 * Text editors.  
