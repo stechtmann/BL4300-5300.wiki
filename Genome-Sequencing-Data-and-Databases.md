@@ -17,7 +17,7 @@ mamba activate Applied_Genomics
 ```
 ### Change into the directory for today's work
 ```{BASH}
-cd InClass/Sequences/
+cd scratch/InClass/Sequences/
 ```
 
 ## Use E-utilities to determine how many papers Dr. Techtmann has published.
