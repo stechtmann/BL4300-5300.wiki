@@ -24,7 +24,7 @@ mamba create -n Applied_Genomics -c bioconda -c conda-forge gdown entrez-direct 
 ## Check to make sure the environment was created
 
 ```{BASH}
-mamba Applied_Genomics
+mamba activate Applied_Genomics
 ```
 
 ## Finish set up for CheckM
