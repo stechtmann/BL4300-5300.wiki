@@ -32,7 +32,7 @@ This project is designed to give students applicable experience in developing a 
 
 # Approximate Timeline
 - Identify topic and dataset - **9/1/23**
-- Team meetings with Dr. Techtmann - **9/11/23**
+- Team meetings with Dr. Techtmann - ~~**9/11/23**~~ **10/2/23**
 - Submit Workplan as a team with the following - **10/15/23**
   - brief background (~ 1 paragraph)
   - List of at least 20 citations from primary literature to support your hypothesis and background
