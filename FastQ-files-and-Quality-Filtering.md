@@ -38,8 +38,11 @@ gdown -O Metagenome_R2.fastq.gz --fuzzy https://drive.google.com/file/d/11o24LT-
 ```
 Once we have the files downloaded let's assess the quality of the reads.
 ```{BASH}
-fastqc Metagenome1_R1.fastq.gz
+fastqc Metagenome_R1.fastq.gz
+fastqc Metagenome_R2.fastq.gz
 ```
+We will then use WinSCP to transfer the files from Colossus to our computers and then open the files to assess the quality of the sequencing data.
+
 Perform the Trimming
 ```{BASH}
 fastp --detect_adapter_for_pe --correction --html Trimming/Metagenome1.fastp.html --json Trimming/Metagenome1.fastp.json --thread 2 --trim_front1 10 --trim_tail1 10 --trim_front2 10 --trim_tail2 10 --cut_right --cut_right_window_size 4 --cut_right_mean_quality 20 -i Metagenome_R1.fastq.gz -I Metagenome_R2.fastq.gz -o Trimming/Metagenome_R1_trimmed.fastq.gz -O Trimming/Metagenome_R2_trimmed.fastq.gz --unpaired1 Trimming/Metagenome_R1_unpaired_trimmed.fastq.gz
