@@ -2,8 +2,8 @@
 
 1. Download the data using gdown
 ```{BASH}
-gdown -O HW1_R1.fastq --fuzzy https://drive.google.com/file/d/10wEy8qLmdXDXyu8_sMPBkqwboixncSl_/edit
-gdown -O HW1_R2.fastq --fuzzy https://drive.google.com/file/d/1Mr1Vyc2ICvjt3H76ZvZuvqban-tMX7Y3/edit
+gdown -O Ice_Feb_R1.fastq.gz --fuzzy https://drive.google.com/file/d/1MuUpaN35uY7y-WN0Sm-qN6tYb0Ml2y67/edit
+gdown -O Ice_Feb_R2.fastq.gz --fuzzy https://drive.google.com/file/d/135NXKptOikjG_I7DUBgfZr2KOoUP6pW-/edit
 ```
 2. Use fastp to quality filter these genomes
 3. Assess the quality of the genomic reads.
