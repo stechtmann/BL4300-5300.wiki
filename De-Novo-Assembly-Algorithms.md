@@ -31,7 +31,7 @@ mamba activate Applied_Genomics
 ```
 
 ### Run the assembly command.
-Megahit is a de brujin graph assembler. To see the potential options that could be chosen you can access the help page
+Megahit is a de Bruijn graph assembler. To see the potential options that could be chosen you can access the help page
 
 ```{BASH}
 megahit -h
