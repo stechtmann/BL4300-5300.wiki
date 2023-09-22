@@ -10,10 +10,7 @@
 
 # In-class Assignment
 
-### Add Megahit to your conda environment.
-
-### Make a directory for de novo assembly of T1 in the in_class_assignments directory
-Navigate to the directory with the cleaned reads
+### Navigate to the directory with the cleaned reads
 
 ```{BASH}
 cd scratch/InClass/Metagenome
