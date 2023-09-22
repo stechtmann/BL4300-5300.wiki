@@ -15,9 +15,9 @@
 ```{BASH}
 cd scratch/InClass/Metagenome
 ```
-### Perform Megahit alignment
+## Perform Megahit Assembly
 
-#### Activate a screen
+### Activate a screen
 ```{BASH}
 screen -S denovo
 ```
@@ -25,12 +25,12 @@ This will open a new screen for your to run the assembly command. We can name th
 
 To detach from the screen you can type `ctrl-a` followed by `d`. To reattach to the screen you can type `screen -r denovo`
 
-###$ Activate conda environment
+### Activate conda environment
 ```{BASH}
 mamba activate Applied_Genomics
 ```
 
-#### Run the assembly command.
+### Run the assembly command.
 Megahit is a de brujin graph assembler. To see the potential options that could be chosen you can access the help page
 
 ```{BASH}
