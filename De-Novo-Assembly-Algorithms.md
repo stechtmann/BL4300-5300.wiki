@@ -72,6 +72,6 @@ screen -r denovo
 The next step is to assess the quality of the assembly that was 
 
 ```{BASH}
-cd de_novo_assembly/
+cd InClass/Metagenome
 quast M1_megahit/final.contigs.fa -o M1_QUAST_output
 ```
