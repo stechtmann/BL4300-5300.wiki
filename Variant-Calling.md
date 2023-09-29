@@ -14,7 +14,7 @@
 
 ```{BASH}
 cd scratch/InClass/reference/
-
+```
 ### You need to convert your `.sam` file to binary form `.bam` and then sort it.
 
 ```{BASH}
