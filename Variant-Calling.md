@@ -18,7 +18,7 @@ cd scratch/InClass/reference/
 ### You need to convert your `.sam` file to binary form `.bam` and then sort it.
 
 ```{BASH}
-samtools view -b DBNPA_map.sam |samtools sort -  > DBNPA_out.bam
+samtools sort DBNPA_map.sam -o DBNPA_out.bam
 ```
 Command details
 `samtools` - name of the program  
@@ -99,6 +99,12 @@ bcftools filter --exclud 'QUAL < 30' DBNPA_raw.calls.bcf > DBNPA_calls.vcf
 ```{BASH}
 less DBNPA_calls.vcf
 ```
+
+- Summarize variants
+```{BASH}
+bcftools stats DBNPA_calls.vcf > summary.txt
+```
+
 - Extract only SNPs
 ```{BASH}
 bcftools view -v snps DBNPA_calls.vcf > DBNPA_snp.vcf
