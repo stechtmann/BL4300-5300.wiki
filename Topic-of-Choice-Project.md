@@ -35,7 +35,7 @@ This project is designed to give students applicable experience in developing a 
 - Team meetings with Dr. Techtmann - ~~**9/11/23**~~ **10/2/23**
 - Submit Workplan as a team with the following - **10/15/23**
   - brief background (~ 1 paragraph)
-  - List of at least 20 citations from primary literature to support your hypothesis and background
+  - List of at least 10 citations from primary literature to support your hypothesis and background
   - Hypothesis to be tested
   - Outline of pipeline for the analysis  
   - Description of propose figures to be generated
