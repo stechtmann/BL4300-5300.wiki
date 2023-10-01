@@ -1,0 +1,73 @@
+## How to assign taxonomy
+
+In this activity we will be using very large databases. Since we don't want to download these databases on colossus. So we are going to use the research server in my research lab.
+
+Follow the login instructions discussed in class
+
+## Get the data
+
+We will use the data that is in the data directory.
+
+```{BASH}
+cd data/
+```
+
+Make a directory for you to perform your work. This directory should be named after your mtu username
+
+```{BASH}
+mkdir smtechtm
+cd smtechtm
+```
+
+## Marker genes
+
+### Perform PhyloFlash
+[PhyloFlash](http://hrgv.github.io/phyloFlash/) extracts 16S rRNA genes from metagenomes. The 16S rRNA gene is used a phylogenetic marker for identification of taxonomic grouping. This program performs that following.
+
+[PhyloFlash Paper](https://journals.asm.org/doi/10.1128/msystems.00920-20)
+
+1. Aligns each of the reads using bowtie2 to database of 16S rRNA genes. If the reads align to the 16S rRNA then it separates out the read.  1. 16S rRNA reads are assembled using a de novo assembler to generate full-length 16S rRNA reads.  
+1. The assembled 16S rRNA reads are aligned and a phylogenetic tree is constructed.  
+1. Taxonomy is then assigned to the full-length 16S rRNA reads.  
+
+```{BASH}
+mkdir PhyloF
+cd PhyloF
+phyloFlash.pl -lib TEST -dbhome /data/home/sharedDatabases/phyloflash/138.1 -read1 ../../Metagenome_R1_trimmed.fastq.gz -read2 ../../Metagenome_R2_trimmed.fastq.gz 
+```
+`phyloFlash.pl` - Name of the program.  
+`-lib TEST` - The name for the library.  
+`-dbhome /data/home/sharedDatabases/phyloflash/138.1` - Location of the database.  
+`-read1 ../../Metagenome_R1_trimmed.fastq.gz` - Location for read 1.  
+`-read2 ../../Metagenome_R2_trimmed.fastq.gz` - Location of read 2.  
+
+### Perform MetaPhlan 
+[MetaPhlan](https://huttenhower.sph.harvard.edu/metaphlan/) aligns reads to marker genes from multiple whole genomes. 
+
+[Metaphlan paper](https://www.nature.com/articles/s41587-023-01688-w)
+
+```{BASH}
+metaphlan ../Metagenome_R1_trimmed.fastq.gz,../Metagenome_R2_trimmed.fastq.gz --bowtie2out metagenome.bowtie2.bz2 --nproc 2 --input_type fastq --bowtie2db /data/home/sharedDatabases/metaPhlan/ -o profiled_metagenome.txt
+```
+`metaphlan` - Name of the program
+`../Metagenome_R1_trimmed.fastq.gz,../Metagenome_R2_trimmed.fastq.gz` - Location of the reads separated by a comma.  
+`--bowtie2out metagenome.bowtie2.bz2` - Bowtie mapping file of reads mapped to the databased of marker genes.    
+`--nproc 2` - Number of processors.  
+`--input_type fastq` - Fastq data as input.  
+`--bowtie2db /data/home/sharedDatabases/metaPhlan/` - Location of bowtie2 formatted reference database.  
+`-o profiled_metagenome.txt` - output text file.  
+
+#### Look at the metaphlan output
+
+```{BASH}
+head profiled_metagenome.txt
+```
+
+If we want to extract taxonomic information from the text file, we can use some of the unix filters that we learned earlier.
+
+```{BASH}
+grep 's__' profiled_metagenome.txt | grep -v 't__' | cut -f1,3
+```
+`grep 's__' profiled_metagenome.txt` - Find every line that includes `s__`.  
+`grep -v t__` - `-v` means only include lines that do not have the search term `t__`.  
+`cut -f1,3` - keep fields 1 and 3.  
