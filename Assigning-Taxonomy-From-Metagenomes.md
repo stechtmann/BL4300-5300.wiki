@@ -64,7 +64,7 @@ Deactivate the Applied_Genomics environment and activate the MetaP environment
 ```{BASH}
 mamba deactivate
 mamba activate MetaP
-
+```
 ```{BASH}
 metaphlan ../Metagenome_R1_trimmed.fastq.gz,../Metagenome_R2_trimmed.fastq.gz --bowtie2out metagenome.bowtie2.bz2 --nproc 2 --input_type fastq --bowtie2db /data/home/sharedDatabases/metaPhlan/ -o profiled_metagenome.txt
 ```
