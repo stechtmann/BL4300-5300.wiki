@@ -8,7 +8,7 @@
 
 ### Navigate to the directory where your megahit assemblies and the mapping files are.
 ```{BASH}
-cd /scratch_30_day_tmp/smtechtm/de_novo_assembly/
+cd scratch/InClass/
 ```
 
 ### Calculate coverage from mapping file.
