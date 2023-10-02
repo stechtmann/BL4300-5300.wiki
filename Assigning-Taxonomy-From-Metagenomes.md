@@ -11,6 +11,7 @@ We will use the data that is in the data directory.
 ```{BASH}
 cd data/
 ```
+We're working with the cleaned data from the other InClass assignments 
 
 Make a directory for you to perform your work. This directory should be named after your mtu username
 
