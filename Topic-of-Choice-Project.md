@@ -40,8 +40,8 @@ This project is designed to give students applicable experience in developing a 
   - Outline of pipeline for the analysis  
   - Description of propose figures to be generated
 -  Execute your pipeline/prepare figures/make presentation/**Presentations start 11/27/23**
-- **BL5300 Students - Presentations begin on on 11/27/23**
-- **BL4300 and BL5300 Students - Papers are due 12/8/23**
+- **BL4300 and BL5300 Students - Presentations begin on on 11/27/23**
+- **BL5300 Students - Papers are due 12/8/23**
 
 # Presentation Signup Sheet and Rubric
 [Sign up sheet](https://docs.google.com/spreadsheets/d/1iKmY6O4F3ZS2N8jt2kuRdmenTgvEhxnWHM5EJc11TFg/edit#gid=0)  
