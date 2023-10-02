@@ -76,6 +76,13 @@ metaphlan ../Metagenome_R1_trimmed.fastq.gz,../Metagenome_R2_trimmed.fastq.gz --
 `--bowtie2db /data/home/sharedDatabases/metaPhlan/` - Location of bowtie2 formatted reference database.  
 `-o profiled_metagenome.txt` - output text file.  
 
+*This process takes about 20 minutes to run*
+We're going to download the file that is produced from metaphlan (cooking show style)
+
+```{BASH}
+wget https://github.com/stechtmann/BL4300-5300/raw/master/data/In_class/profiled_metagenome.txt
+```
+
 #### Look at the metaphlan output
 
 ```{BASH}
