@@ -20,6 +20,11 @@ mkdir smtechtm
 cd smtechtm
 ```
 
+Activate the Applied_Genomics environment
+```{BASH}
+mamba activate Applied_Genomics
+```
+
 ## Marker genes
 
 ### Perform PhyloFlash
@@ -32,20 +37,33 @@ cd smtechtm
 1. Taxonomy is then assigned to the full-length 16S rRNA reads.  
 
 ```{BASH}
-mkdir PhyloF
-cd PhyloF
-phyloFlash.pl -lib TEST -dbhome /data/home/sharedDatabases/phyloflash/138.1 -read1 ../../Metagenome_R1_trimmed.fastq.gz -read2 ../../Metagenome_R2_trimmed.fastq.gz 
+phyloFlash.pl -lib TEST -dbhome /data/home/sharedDatabases/phyloflash/138.1 -read1 ../Metagenome_R1_trimmed.fastq.gz -read2 ../Metagenome_R2_trimmed.fastq.gz -almosteverything
 ```
 `phyloFlash.pl` - Name of the program.  
 `-lib TEST` - The name for the library.  
 `-dbhome /data/home/sharedDatabases/phyloflash/138.1` - Location of the database.  
 `-read1 ../../Metagenome_R1_trimmed.fastq.gz` - Location for read 1.  
-`-read2 ../../Metagenome_R2_trimmed.fastq.gz` - Location of read 2.  
+`-read2 ../../Metagenome_R2_trimmed.fastq.gz` - Location of read 2. 
+` -almosteverything` - Performs that major analyses in phyloflash 
+
+Use WinSCP or equivalent to transfer the .html file to your computer and open up the file to observe the output information.
+
+You can determine the taxonomy of the recovered 16S rRNA reads by looking at the stacked bar chart as well as by clicking on Taxonomic affiliation of SSU rRNA reads in library
+
+More information on the information that is presented in the output .html can be found [HERE](http://hrgv.github.io/phyloFlash/output.html)
 
 ### Perform MetaPhlan 
 [MetaPhlan](https://huttenhower.sph.harvard.edu/metaphlan/) aligns reads to marker genes from multiple whole genomes. 
 
 [Metaphlan paper](https://www.nature.com/articles/s41587-023-01688-w)
+
+Metaphlan is installed in a different environment.
+
+Deactivate the Applied_Genomics environment and activate the MetaP environment
+
+```{BASH}
+mamba deactivate
+mamba activate MetaP
 
 ```{BASH}
 metaphlan ../Metagenome_R1_trimmed.fastq.gz,../Metagenome_R2_trimmed.fastq.gz --bowtie2out metagenome.bowtie2.bz2 --nproc 2 --input_type fastq --bowtie2db /data/home/sharedDatabases/metaPhlan/ -o profiled_metagenome.txt
