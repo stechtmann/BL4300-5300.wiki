@@ -8,12 +8,29 @@
 
 ### Navigate to the directory where your megahit assemblies and the mapping files are.
 ```{BASH}
-cd scratch/InClass/
+cd scratch/InClass/Metagenome
+```
+Make a new directory for Metagenome Assembled Genomes (MAGs)
+```{BASH}
+mkdir MAGs
+cd MAGs
+```
+
+### Download the sam for mapping the reads against the metagenome
+
+```{BASH}
+gdown
+```
+### Download the reference assembly
+
+This file should match the final.contigs.fa file that you generated with Megahit
+```{BASH}
+wget
 ```
 
 ### Calculate coverage from mapping file.
 ```{BASH}
-jgi_summarize_bam_contig_depths --outputDepth depth.txt --pairedContigs paired.txt reference/*.bam
+jgi_summarize_bam_contig_depths --outputDepth depth.txt --pairedContigs paired.txt Metagenome.bam
 ```
 Command Details
 `jgi_summarize_bam_contig_depths` - command  
@@ -24,11 +41,11 @@ Command Details
 ### Construct bins from mapping file and megahit contigs
 ```{BASH}
 mkdir bins
-metabat -i megahit_out/final.contigs.fa -a reference/depth.txt -o bins/bin_new --sensitive -v --saveTNF saved.tnf --saveDistance saved.gprob
+metabat -i final.contigs.fa -a depth.txt -o bins/bin_new --sensitive -v --saveTNF saved.tnf --saveDistance saved.gprob
 ```
 `metabat` - command  
-`-i megahit_out/final.contigs.fa` - input genome assembly
-`-a reference/depth.txt` - depth text from the mapping file
+`-i final.contigs.fa` - input genome assembly
+`-a depth.txt` - depth text from the mapping file
 `-o bin_new` - prefix for bin outputs 
 `--sensitive` -  Uses sensitive parameters for binning  
 `-v` - Verbose output   
