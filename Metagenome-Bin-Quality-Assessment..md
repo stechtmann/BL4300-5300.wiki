@@ -14,48 +14,34 @@ We are going to use the program CheckM to perform identification of bins based o
 
 We need to first install CheckM
 
-```{BASH}
-conda install --name Applied_Genomics -c bioconda checkm-genome
-```
-This will download checkm and the database to use.  We must tell the program where the database is.
+We must tell the program where the CheckM database is.
 
 ```{BASH}
-checkm data setRoot /home/campus14/smtechtm/miniconda3/envs/Applied_Genomics/checkm_data
+checkm data setRoot /home/campus14/smtechtm/mambaforge/envs/Applied_Genomics/checkm_data
 ```
 
 ## Check the quality of the bins that you generated.
 
-Make a directory for this activity.
+Navigate to the directory with your bins.
 
 ```{BASH}
-cd /scratch_30_day_tmp/smtechtm/
-mkdir bin
-cd bin
-wget https://raw.githubusercontent.com/stechtmann/BL4300-5300/master/data/In_class/S5metabat.45.fna
-cd ..
-```
-
-Navigate to the directory with your bins. Make sure your bins are labeled with the extension `.fna`
-
+cd scratch/InClass/Metagenome/MAGs/bins
 
 ### Change names of metabat output to `.fna`
 
 Navigate into the bin directory
-
 ```{BASH}
-for file in *.fa
-do 
-mv -- "$file" "${file%.fa}.fna"
-done
+cd scratch/Metagenome/MAGs
 ```
 
 ### Perform CheckM
 ```{BASH}
-checkm lineage_wf bin/ checkm_out/ --reduced_tree
+checkm lineage_wf -x .fa bins/ checkm_out/ --reduced_tree
 ```
 Command details
 `checkm` - Command  
-`lineage_wf` - Workflow to perform assessment of MAG bins  
+`lineage_wf` - Workflow to perform assessment of MAG bins 
+`-x .fa` - Use files with extension .fa 
 `bin/` - directory where your bins are.  
 `checkm_out/` - output directory to make for output files.  
 `--reduced_tree` - This is a faster way of performing assignment on a smaller database.  
