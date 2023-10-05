@@ -48,6 +48,11 @@ phyloFlash.pl -lib TEST -dbhome /data/home/sharedDatabases/phyloflash/138.1 -rea
 
 Use WinSCP or equivalent to transfer the .html file to your computer and open up the file to observe the output information.
 
+### Download the files here.
+HTML File - https://github.com/stechtmann/BL4300-5300/raw/master/data/In_class/TEST.phyloFlash.html  
+Log File - https://github.com/stechtmann/BL4300-5300/raw/master/data/In_class/TEST.phyloFlash.log  
+Combined output - https://github.com/stechtmann/BL4300-5300/raw/master/data/In_class/TEST.phyloFlash.tar.gz  
+
 You can determine the taxonomy of the recovered 16S rRNA reads by looking at the stacked bar chart as well as by clicking on Taxonomic affiliation of SSU rRNA reads in library
 
 More information on the information that is presented in the output .html can be found [HERE](http://hrgv.github.io/phyloFlash/output.html)
