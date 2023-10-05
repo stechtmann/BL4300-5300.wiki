@@ -12,8 +12,6 @@ We can use the completeness and contamination as a tool for assessing the qualit
 
 We are going to use the program CheckM to perform identification of bins based on 104 single copy marker genes.
 
-We need to first install CheckM
-
 We must tell the program where the CheckM database is.
 
 ```{BASH}
@@ -26,6 +24,7 @@ Navigate to the directory with your bins.
 
 ```{BASH}
 cd scratch/InClass/Metagenome/MAGs/bins
+```
 
 ### Change names of metabat output to `.fna`
 
