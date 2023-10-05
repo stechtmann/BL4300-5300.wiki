@@ -19,13 +19,13 @@ cd MAGs
 ### Download the sam for mapping the reads against the metagenome
 
 ```{BASH}
-gdown
+gdown -O Metagenome.bam --fuzzy https://drive.google.com/file/d/1y9CBPQMooAr0rB0etZRSZzILrQK8-vKA/edit
 ```
 ### Download the reference assembly
 
 This file should match the final.contigs.fa file that you generated with Megahit
 ```{BASH}
-wget
+gdown -O final.contigs.fa --fuzzy https://drive.google.com/file/d/1RmK-HgvPbeT8Ec8mUZt28hdFmsrY8nzh/edit 
 ```
 
 ### Calculate coverage from mapping file.
