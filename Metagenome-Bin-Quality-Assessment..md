@@ -23,14 +23,7 @@ checkm data setRoot /home/campus14/smtechtm/mambaforge/envs/Applied_Genomics/che
 Navigate to the directory with your bins.
 
 ```{BASH}
-cd scratch/InClass/Metagenome/MAGs/bins
-```
-
-### Change names of metabat output to `.fna`
-
-Navigate into the bin directory
-```{BASH}
-cd scratch/Metagenome/MAGs
+cd scratch/InClass/Metagenome/MAGs/
 ```
 
 ### Perform CheckM
