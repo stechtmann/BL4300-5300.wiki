@@ -40,7 +40,7 @@ Command Details
 
 ### Construct bins from mapping file and megahit contigs
 ```{BASH}
-metabat -i final.contigs.fa -a depth.txt -o bins/bin_new --sensitive -v --saveTNF saved.tnf --saveDistance saved.gprob
+metabat -i final.contigs.fa -a depth.txt -o bins/bin_new --sensitive -v --unbinned 
 ```
 `metabat` - command  
 `-i final.contigs.fa` - input genome assembly
@@ -48,6 +48,6 @@ metabat -i final.contigs.fa -a depth.txt -o bins/bin_new --sensitive -v --saveTN
 `-o bin_new` - prefix for bin outputs 
 `--sensitive` -  Uses sensitive parameters for binning  
 `-v` - Verbose output   
-`--saveTNF saved.tnf` - TNF matrix for each contig in input  
-`--saveDistance saved.gprob` - File to save (or load if exists) distance graph at lowest probability cutoff  
+`--unbinned` - save the remaining contigs as unbinned data
+ 
 
