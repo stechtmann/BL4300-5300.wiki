@@ -40,7 +40,6 @@ Command Details
 
 ### Construct bins from mapping file and megahit contigs
 ```{BASH}
-mkdir bins
 metabat -i final.contigs.fa -a depth.txt -o bins/bin_new --sensitive -v --saveTNF saved.tnf --saveDistance saved.gprob
 ```
 `metabat` - command  
