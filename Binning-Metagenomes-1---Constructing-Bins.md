@@ -16,7 +16,7 @@ mkdir MAGs
 cd MAGs
 ```
 
-### Download the sam for mapping the reads against the metagenome
+### Download the .bam from mapping the cleaned reads against the assembled metagenome
 
 ```{BASH}
 gdown -O Metagenome.bam --fuzzy https://drive.google.com/file/d/1y9CBPQMooAr0rB0etZRSZzILrQK8-vKA/edit
