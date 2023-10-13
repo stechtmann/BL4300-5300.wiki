@@ -38,11 +38,11 @@ prodigal -a annotation/bin3.faa -d annotation/bin3.fna -i bin_new.3.fa -o annota
 Here are some details on the command
 
 `prodigal` - name of the program
-`-a annotation/bin3.faa` - Save the amino acid sequences for the CDS that are identified in the genome
-`-d annotation/bin3.fna` - Save the nucleotide sequences for the CDS that are identified in the genome
-`-i bin_new.3.fa` - The input set of contigs in nucleotide format
-`-o annotation/bin3.genes` - The output from prodigal that lists details on the basis for the gene calling
-`-p single` - the method that should be used. Single specifies that it's a single organism (not a metagenome), in which case it will train a model based on the specific qualities of this sequence. the flag `-p meta` will use a generic model for gene calling since it's can't specifically train a model on the mixed community of a metagenome.
+`-a annotation/bin3.faa` - Save the amino acid sequences for the CDS that are identified in the genome.  
+`-d annotation/bin3.fna` - Save the nucleotide sequences for the CDS that are identified in the genome.  
+`-i bin_new.3.fa` - The input set of contigs in nucleotide format.  
+`-o annotation/bin3.genes` - The output from prodigal that lists details on the basis for the gene calling.  
+`-p single` - the method that should be used. Single specifies that it's a single organism (not a metagenome), in which case it will train a  model based on the specific qualities of this sequence. the flag `-p meta` will use a generic model for gene calling since it's can't specifically train a model on the mixed community of a metagenome.  
 
 ### Part 2 Annotate a prokaryotic genome with prokka
 
