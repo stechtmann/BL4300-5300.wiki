@@ -1,10 +1,5 @@
 # Pre-class reading
 [Pfam Overview - All sections up to summary](https://www.ebi.ac.uk/training/online/course/pfam-database-creating-protein-families/pfam-entry-types)
-# Pre-class installation
--  create an environment for annotation.
-```{BASH}
-conda install --name Applied_Genomics -c bioconda muscle hmmer prokka
-```
 
 # Class Notes
 - Bayesian Statistics
@@ -19,6 +14,36 @@ conda install --name Applied_Genomics -c bioconda muscle hmmer prokka
 
 # In class activity
 
+### Part 1: Identify elements using prodigal.
+
+We are going to use a program called prodigal to annotate the coding sequences in one of our high quality metagenomic bins. Prodigal will identify qualities of the genome that are useful for then training a model to identify genes in this specific organism.
+
+#### Navigate to the bins directory
+```{BASH}
+cd scratch/InClass/Metagenome/MAGs/bins/
+```
+
+#### Make a new directory for your annotations
+```{BASH}
+mkdir annotation
+````
+
+We will now run the prodigal command on bin 3. This bin was a high quality bin that was annotated as a being an Actinomycete.
+
+```{BASH}
+mamba activate Applied_Genomics
+prodigal -a annotation/bin3.faa -d annotation/bin3.fna -i bin_new.3.fa -o annotation/bin3.genes -p single
+```
+
+Here are some details on the command
+
+`prodigal` - name of the program
+`-a annotation/bin3.faa` - Save the amino acid sequences for the CDS that are identified in the genome
+`-d annotation/bin3.fna` - Save the nucleotide sequences for the CDS that are identified in the genome
+`-i bin_new.3.fa` - The input set of contigs in nucleotide format
+`-o annotation/bin3.genes` - The output from prodigal that lists details on the basis for the gene calling
+`-p single` - the method that should be used. Single specifies that it's a single organism (not a metagenome), in which case it will train a model based on the specific qualities of this sequence. the flag `-p meta` will use a generic model for gene calling since it's can't specifically train a model on the mixed community of a metagenome.
+
 ### Part 2 Annotate a prokaryotic genome with prokka
 
 Now that we understand the basis for gene calling and functional assignments let's use the prokka pipeline for annotating the T1 SPAdes assembly
@@ -26,18 +51,14 @@ Now that we understand the basis for gene calling and functional assignments let
 #### Set things up
 Navigate to where your metagenome assembly is
 ```{BASH}
-conda activate Applied_Genomics
-cd /scratch_30_day_tmp/username/de_novo_assembly
+mamba activate Applied_Genomics
+cd scratch/InClass/Metagenome/MAGs/bins/
 ```
-Check to make sure it's the right folder by looking at the log file
-```{BASH}
-head log
-```
-You should see the input files as M1
+You should see the input files as bin3
 
 #### Run the prokka pipeline on the `final.contigs.fa` file.
 ```{BASH}
-prokka --outdir prokka_M1 --prefix M1 final.contigs.fa
+prokka --outdir prokka_bin3 --prefix bin3 bin_new.3.fa
 ```
 
 ### Part 2 construct a hidden markov model
@@ -80,7 +101,7 @@ hmmbuild alkB.hmm alkB.aln
 
 Copy the annotation file in to the HMMs directory.
 ```{BASH}
-cp ../prokka_annotation/M1.faa .
+cp ../prokka_annotation/bin3.faa .
 ```
 Search the amino acid fasta file
 
