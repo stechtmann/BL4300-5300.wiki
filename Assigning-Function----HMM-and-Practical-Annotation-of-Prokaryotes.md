@@ -46,7 +46,7 @@ Here are some details on the command
 
 ### Part 2 Annotate a prokaryotic genome with prokka
 
-Now that we understand the basis for gene calling and functional assignments let's use the prokka pipeline for annotating the T1 SPAdes assembly
+Now that we understand the basis for gene calling and functional assignments let's use the prokka pipeline for annotating the bin3 assembly
 
 #### Set things up
 Navigate to where your metagenome assembly is
@@ -61,7 +61,7 @@ You should see the input files as bin3
 prokka --outdir prokka_bin3 --prefix bin3 bin_new.3.fa
 ```
 
-### Part 2 construct a hidden markov model
+### Part 3 construct a hidden markov model
 
 #### Background on HMMs and Multiple Sequence Alignments.
 Hidden Markov Models (HMMs) must start with a multiple sequence alignment (MSA).  An MSA is similar to a pairwise alignment, however it attempts to align multiple sequences to find conserved regions across as set of sequences.  In the case of the use HMMs for protein family identification an MSA is the first step.  The HMM will use this MSA to learn the important sequence regions that can be used for placing a protein into a particular family.  This class we're going to build an HMM to search for PETase genes.  PETases are proteins involved in the depolymerization of PET (plastic #1).  We're also going to build one for alkB (an important gene in oil biodegradation).
@@ -106,8 +106,8 @@ cp ../prokka_annotation/bin3.faa .
 Search the amino acid fasta file
 
 ```{BASH}
-hmmsearch PETase.hmm M1.faa > PETase.out
-hmmsearch alkB.hmm M1.faa > alkB.out
+hmmsearch PETase.hmm bin3.faa > PETase.out
+hmmsearch alkB.hmm bin3.faa > alkB.out
 ```
 
 **Are there any PETase homologs or alkB homologs in your database?**
