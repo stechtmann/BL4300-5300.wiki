@@ -58,7 +58,7 @@ You should see the input files as bin3
 
 #### Run the prokka pipeline on the `final.contigs.fa` file.
 ```{BASH}
-prokka --outdir prokka_bin3 --prefix bin3 bin_new.3.fa
+
 ```
 
 ### Part 3 construct a hidden markov model
@@ -189,4 +189,43 @@ Prokka outputs several files
 
 The `.tsv` file contains information for all features: locus_tag,ftype,len_bp,gene,EC_number,COG,product.  This can be used to identify which products have been classified as certain products as well as how many genes have been annotated as a specific protein
 
+### move to the directory with the files
 ```{BASH}
+cd scratch/InClass/Metagenome/MAGs/bins/prokka_bin3
+```
+
+### Search for specific genes by name
+```{BASH}
+grep "Alkane 1-monooxygenase" bin3.tsv
+```
+
+### Identify genes that were assigned COGs
+
+Since the tsv file has COGs as column 6, we can use a pipes with cut command to identify genes with COG categories.
+#### count the number of genes assigned to COGs
+```{BASH}
+grep -c "COG" bin3.tsv 
+```
+#### extract the numbers of each COGs
+```{BASH}
+cut -d$'\t' -f 6 bin3.tsv | sort | uniq -c |sort -n
+```
+- The cut command will cut the file based on the tab delimiter `-d$'\t' and extract field 6 '-f 6'.  
+- this output gets piped to the sort command which will sort the file to group COG numbers together
+- This output will be piped to the uniq -c command, which will count how many replicates there are in this file.
+- this output will be piped to the sort command again to sort based on the number (-n).
+
+### the genes with E.C. numbers
+
+#### Count the number of genes with E.C. numbers
+```{BASH}
+cut -d$'\t' -f 5 bin3.tsv | grep -c "."
+```
+This will cut the column with E.C. numbers and then count the number of lines with periods since E.C. numbers all have period in the line.
+
+Determine which E.C. number has the most duplicates
+```{BASH}
+cut -d$'\t' -f 6 bin3.tsv | sort | uniq -c |sort -n
+```
+
+
