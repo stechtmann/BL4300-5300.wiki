@@ -111,3 +111,76 @@ hmmsearch alkB.hmm bin3.faa > alkB.out
 ```
 
 **Are there any PETase homologs or alkB homologs in your database?**
+
+## Parsing Prokka and HMM outputs
+
+There are multiple ways of classifying proteins. Most of what we have discussed so far has been placing unknown elements into specific protein families. However often we are interested in grouping proteins from different families that perform similar functions. There are two main types of classification systems that we will be looking at .
+
+### Clusters of Orthologous genes (COGS)
+
+COGs are meant to group orthologs (homologs from different organisms) into groups with similar functions. These COGs are represented by a number that fits into a broad functional grouping. Prokka will assign genes to COGs if it can to be able to provide some additional functional information.
+#### COG categories
+CELLULAR PROCESSES AND SIGNALING
+[D] Cell cycle control, cell division, chromosome partitioning
+[M] Cell wall/membrane/envelope biogenesis
+[N] Cell motility
+[O] Post-translational modification, protein turnover, and chaperones
+[T] Signal transduction mechanisms
+[U] Intracellular trafficking, secretion, and vesicular transport
+[V] Defense mechanisms
+[W] Extracellular structures
+[Y] Nuclear structure
+[Z] Cytoskeleton
+
+INFORMATION STORAGE AND PROCESSING
+[A] RNA processing and modification
+[B] Chromatin structure and dynamics
+[J] Translation, ribosomal structure and biogenesis
+[K] Transcription
+[L] Replication, recombination and repair
+
+METABOLISM
+[C] Energy production and conversion
+[E] Amino acid transport and metabolism
+[F] Nucleotide transport and metabolism
+[G] Carbohydrate transport and metabolism
+[H] Coenzyme transport and metabolism
+[I] Lipid transport and metabolism
+[P] Inorganic ion transport and metabolism
+[Q] Secondary metabolites biosynthesis, transport, and catabolism
+
+POORLY CHARACTERIZED
+[R] General function prediction only
+[S] Function unknown
+
+### Enzyme Commission Numbers
+
+Enzyme Commission Numbers (E.C. numbers) are a functional taxonomy of enzymes that similar to phylogenetic taxonomy has different levels of classification. The E.C. number database can be browsed [here](https://enzyme.expasy.org/cgi-bin/enzyme/enzyme-search-cl?1)
+
+[1. -. -.-](https://enzyme.expasy.org/EC/1.-.-.-)  Oxidoreductases.
+[2. -. -.-](https://enzyme.expasy.org/EC/2.-.-.-)  Transferases.
+[3. -. -.-](https://enzyme.expasy.org/EC/3.-.-.-)  Hydrolases.
+[4. -. -.-](https://enzyme.expasy.org/EC/4.-.-.-)  Lyases.
+[5. -. -.-](https://enzyme.expasy.org/EC/5.-.-.-)  Isomerases.
+[6. -. -.-](https://enzyme.expasy.org/EC/6.-.-.-)  Ligases.
+[7. -. -.-](https://enzyme.expasy.org/EC/7.-.-.-)  Translocases.
+
+## Extracting information from the prokka output.
+
+Prokka outputs several files
+## Output Files
+
+| Extension | Description |
+| --------- | ----------- |
+| .gff | This is the master annotation in GFF3 format, containing both sequences and annotations. It can be viewed directly in Artemis or IGV. |
+| .gbk | This is a standard Genbank file derived from the master .gff. If the input to prokka was a multi-FASTA, then this will be a multi-Genbank, with one record for each sequence. |
+| .fna | Nucleotide FASTA file of the input contig sequences. |
+| .faa | Protein FASTA file of the translated CDS sequences. |
+| .ffn | Nucleotide FASTA file of all the prediction transcripts (CDS, rRNA, tRNA, tmRNA, misc_RNA) |
+| .sqn | An ASN1 format "Sequin" file for submission to Genbank. It needs to be edited to set the correct taxonomy, authors, related publication etc. |
+| .fsa | Nucleotide FASTA file of the input contig sequences, used by "tbl2asn" to create the .sqn file. It is mostly the same as the .fna file, but with extra Sequin tags in the sequence description lines. |
+| .tbl | Feature Table file, used by "tbl2asn" to create the .sqn file. |
+| .err | Unacceptable annotations - the NCBI discrepancy report. |
+| .log | Contains all the output that Prokka produced during its run. This is a record of what settings you used, even if the --quiet option was enabled. |
+| .txt | Statistics relating to the annotated features found. |
+| .tsv | Tab-separated file of all features: locus_tag,ftype,len_bp,gene,EC_number,COG,product |
