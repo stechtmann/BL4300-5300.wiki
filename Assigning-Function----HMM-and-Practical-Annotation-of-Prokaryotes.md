@@ -184,3 +184,9 @@ Prokka outputs several files
 | .log | Contains all the output that Prokka produced during its run. This is a record of what settings you used, even if the --quiet option was enabled. |
 | .txt | Statistics relating to the annotated features found. |
 | .tsv | Tab-separated file of all features: locus_tag,ftype,len_bp,gene,EC_number,COG,product |
+
+## Parsing the files
+
+The `.tsv` file contains information for all features: locus_tag,ftype,len_bp,gene,EC_number,COG,product.  This can be used to identify which products have been classified as certain products as well as how many genes have been annotated as a specific protein
+
+```{BASH}
