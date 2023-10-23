@@ -155,7 +155,7 @@ POORLY CHARACTERIZED
 
 ### Enzyme Commission Numbers
 
-Enzyme Commission Numbers (E.C. numbers) are a functional taxonomy of enzymes that similar to phylogenetic taxonomy has different levels of classification. The E.C. number database can be browsed [here](https://enzyme.expasy.org/cgi-bin/enzyme/enzyme-search-cl?1)
+Enzyme Commission Numbers (E.C. numbers) are a functional taxonomy of enzymes that similar to phylogenetic taxonomy has different levels of classification. The E.C. number database can be browsed [here](https://www.enzyme-database.org/class.php)
 
 [1. -. -.-](https://enzyme.expasy.org/EC/1.-.-.-)  Oxidoreductases.
 [2. -. -.-](https://enzyme.expasy.org/EC/2.-.-.-)  Transferases.
