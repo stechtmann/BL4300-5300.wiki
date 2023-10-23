@@ -56,9 +56,9 @@ cd scratch/InClass/Metagenome/MAGs/bins/
 ```
 You should see the input files as bin3
 
-#### Run the prokka pipeline on the `final.contigs.fa` file.
+#### Run the prokka pipeline on the `bin3` file.
 ```{BASH}
-
+prokka --outdir prokka_bin3 --prefix bin3 bin_new.3.fa
 ```
 
 ### Part 3 construct a hidden markov model
@@ -88,8 +88,8 @@ wget https://raw.githubusercontent.com/stechtmann/BL2700/master/data/alkB.txt
 #### Construct a multiple sequence alignment
 
 ```{BASH}
-muscle -in Alignment.fasta -out PETase.aln
-muscle -in alkB.fasta -out alkB.aln
+muscle -align Alignment.fasta -output PETase.aln
+muscle -align alkB.txt -output alkB.aln
 ```
 #### Build the HMM
 ```{BASH}
@@ -101,7 +101,7 @@ hmmbuild alkB.hmm alkB.aln
 
 Copy the annotation file in to the HMMs directory.
 ```{BASH}
-cp ../prokka_annotation/bin3.faa .
+cp ../bin3.faa .
 ```
 Search the amino acid fasta file
 
