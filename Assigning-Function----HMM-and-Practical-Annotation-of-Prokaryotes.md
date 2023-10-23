@@ -165,6 +165,14 @@ Enzyme Commission Numbers (E.C. numbers) are a functional taxonomy of enzymes th
 [6. -. -.-](https://enzyme.expasy.org/EC/6.-.-.-)  Ligases.
 [7. -. -.-](https://enzyme.expasy.org/EC/7.-.-.-)  Translocases.
 
+### KEGG Orthologs. 
+
+KEGG: Kyoto Encyclopedia of Genes and Genomes is a database of functional annotations based on metabolic pathways
+
+* Similarly to E.C. numbers and COGs, KEGG uses KEGG Orthology (KO) numbers.
+* Each step in a metabolic pathway is given a KO number.
+* By annotating the proteins in your genome to KO numbers, it’s possible to identify complete and incomplete pathways.
+
 ## Extracting information from the prokka output.
 
 Prokka outputs several files
@@ -184,6 +192,12 @@ Prokka outputs several files
 | .log | Contains all the output that Prokka produced during its run. This is a record of what settings you used, even if the --quiet option was enabled. |
 | .txt | Statistics relating to the annotated features found. |
 | .tsv | Tab-separated file of all features: locus_tag,ftype,len_bp,gene,EC_number,COG,product |
+
+## Annotation with KEGG
+
+* Use WinSCP to transfer the `bin3.faa` to your computer
+* Navigate to GhostKoala on the KEGG website [here](https://www.kegg.jp/ghostkoala/)
+* upload the `bin3.faa` to GhostKoala to annotate the bin.  
 
 ## Parsing the files
 
