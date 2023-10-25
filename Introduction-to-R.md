@@ -62,17 +62,7 @@ BiocManager::install("dada2", version = "3.11")
 
 ### Download the count table
 
-The count table an be downloaded from [here](https://raw.githubusercontent.com/stechtmann/BL4300-5300/master/data/In_class/GSE80323_normalized_gene_tpm.csv) 
-
-### Download the metadata file.
-
-The metadata file can be downloaded from [here](https://raw.githubusercontent.com/stechtmann/BL4300-5300/master/data/In_class/RNASeq_metadata.csv).
-
-### Download the annotation file.
-
-The annotation file is not necessary but helps to provide some information about what the gene symbols mean.
-
-You can download the annotation file [here](https://raw.githubusercontent.com/stechtmann/BL4300-5300/master/data/In_class/Drosophila_geneID_name.csv)
+The count table an be downloaded from [here](https://github.com/stechtmann/BL4300-5300/blob/master/data/In_class/Sediment_Microbial_Community.csv) 
 
 **Place the count table and the metadata table in to a folder in your working directory**
 
@@ -82,17 +72,15 @@ You can download the annotation file [here](https://raw.githubusercontent.com/st
 
 ```{R}
 library(tidyverse)
-library(DESeq2)
+library(dada1)
 ```
 ### Read in data
 
 ```{R}
-counts<-read.csv("GSE80323_normalized_gene_tpm.csv")
-metadata<-read.csv("RNASeq_metadata.csv")
-annotation<-read.csv("Drosophila_geneID_name.csv")
+counts<-read.csv("Sediment_Microbial_Community.csv")
 ```
 
-# Differential Gene Expression
+# Data wrangling
 
 
 ## Prepare the data
