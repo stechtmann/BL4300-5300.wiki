@@ -51,10 +51,11 @@ list
 install.packages(“tidyverse")
 ```
 
-### Install DESeq2
+### Install Dada2
 ```{R}
-if (!requireNamespace("BiocManager", quietly = TRUE)) install.packages("BiocManager")
-BiocManager::install("DESeq2")
+if (!requireNamespace("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+BiocManager::install("dada2", version = "3.11")
 ```
 
 ## Download data that we will work with in class.
