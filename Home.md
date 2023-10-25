@@ -36,12 +36,8 @@ This is the jumping off point for BL4300-5300
 ## Genome Annotation
 [Assigning Function and Practical Annotation](https://github.com/stechtmann/BL4300-5300/wiki/Assigning-Function----HMM-and-Practical-Annotation-of-Prokaryotes)  
 
-# Gene Expression  
-[Transcriptomics Lab](https://github.com/stechtmann/BL4300-5300/wiki/Transcriptomics_Lab.md)    
-[Data analysis in R: Importing data into R and Differential Gene Expression](https://github.com/stechtmann/BL4300-5300/wiki/Introduction-to-R)  
-[Data analysis in R: Tidyverse](https://github.com/stechtmann/BL4300-5300/wiki/Differential-Gene-Expression-and-Plotting)  
-[Data analysis in R: Plotting with ggplot2 Class 1](https://github.com/stechtmann/BL4300-5300/wiki/Differential-Gene-Expression-and-Plotting-with-ggplot)  
-[Data analysis in R: Plotting with ggplot2 Class 2](https://github.com/stechtmann/BL4300-5300/wiki/Plotting-with-ggplot2---Class-2-Volcano-plots-and-using-size-and-shape)
+## Amplicon Data
+[Introduction to R](https://github.com/stechtmann/BL4300-5300/wiki/Introduction-to-R)    
 
 # Helpful
 [Helpful Items](https://github.com/stechtmann/BL4300-5300/wiki/Helpful-Items)
