@@ -189,45 +189,12 @@ Asgard%>%
             sd_abund=sd(Abundance, na.rm = TRUE))
 ```
 
-
 This is summarizing the data for both basins together, if we want to separate the data by basin as well as order, we add basin to the `group_by` function
 
 ```{R}
 Asgard%>%
   group_by(Order,basin)%>%
-  summarize(mean_abund=mean(Abundance, na.rm = TRUE))
-```
-
-
-
-You can also summarize multiple columns as the same time
-
-```{R}
-Summary<-Buzzard_clean2 %>%
-group_by(spcode)%>%
-summarize(mean_abund=mean(Abund.n, na.rm = TRUE),
-sd_abund=sd(Abund.n, na.rm = TRUE),
-mean_biomass=mean(biomass, na.rm = TRUE),
-sd_biomass=sd(biomass, na.rm = TRUE),
-mean_area=mean(basal.area, na.rm = TRUE),
-sd_area=sd(basal.area, na.rm = TRUE))
-```
-
-
-### `arrange`
-To make displaying your data simpler, the `arrange` command can be used to order your data.
-
-```{R}
-Buzzard_clean2 %>%
-group_by(spcode)%>%
-summarize(mean_abund=mean(Abund.n, na.rm = TRUE))%>
-arrange(mean_abund)
-```
-This orders the data by lowest to highest (ascending).  To order your data in a descending manner you can use `desc()
-```{R}
-Buzzard_clean2 %>%
-group_by(spcode)%>%
-summarize(mean_abund=mean(Abund.n, na.rm = TRUE))%>
-arrange(desc(mean_abund))
+  summarize(mean_abund=mean(Abundance, na.rm = TRUE),
+            sd_abund=sd(Abundance, na.rm = TRUE))
 ```
 
