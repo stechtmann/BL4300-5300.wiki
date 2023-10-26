@@ -62,7 +62,7 @@ BiocManager::install("dada2", version = "3.11")
 
 ### Download the count table
 
-The count table an be downloaded from [here](https://github.com/stechtmann/BL4300-5300/blob/master/data/In_class/Sediment_Microbial_Community.csv) 
+The count table an be downloaded from [here](https://raw.githubusercontent.com/stechtmann/BL4300-5300/master/data/In_class/Sediment_Microbial_Community.csv) 
 
 **Download your file to your Desktop**  
 
