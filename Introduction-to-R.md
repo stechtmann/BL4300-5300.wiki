@@ -64,7 +64,16 @@ BiocManager::install("dada2", version = "3.11")
 
 The count table an be downloaded from [here](https://github.com/stechtmann/BL4300-5300/blob/master/data/In_class/Sediment_Microbial_Community.csv) 
 
-**Place the count table and the metadata table in to a folder in your working directory**
+**Download your file to your Desktop**  
+
+## Set your working directory.
+
+1. Click on "Session" in the Rstudio toolbar.  
+1. Click on "Set Working Directory".  
+1. Click "Choose Directory" in the menu. 
+1. Select the desktop of the working directory.
+
+It would be worthwhile to copy the command that ran in the console into your R script for future work.  
 
 ## Read in your count table and metadata file into R
 
@@ -72,7 +81,7 @@ The count table an be downloaded from [here](https://github.com/stechtmann/BL430
 
 ```{R}
 library(tidyverse)
-library(dada1)
+library(dada2)
 ```
 ### Read in data
 
