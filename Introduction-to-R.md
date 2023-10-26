@@ -58,6 +58,12 @@ if (!requireNamespace("BiocManager", quietly = TRUE))
 BiocManager::install("dada2", version = "3.11")
 ```
 
+# Asgard Archaea in Marine Sediments
+
+Asgard archaea a group of archaea that have been found in diverse marine locations. They are of interest because they are believe to be related to the protoeukaryotes. They contain many eukaryote specific genes and phylogenetically branch off of the tree of life between the Archaea and the Eukaryotes. Here we have dataset of samples from marine sediments from the Caspian Sea and Mediterranean Sea. This dataset is metagenomic data from multiple cores (two cores from the Caspian and one core from the Mediterranean). The shotgun metagenomic data was analyzed with phyloFlash to identify and annotate 16S rRNA genes from the metagenomes.
+
+Today we are interested in identifying if there is a higher abundance of asgard archaea in the Mediterranean relative to the Caspian Sea.
+
 ## Download data that we will work with in class.
 
 ### Download the count table
@@ -86,42 +92,11 @@ library(dada2)
 ### Read in data
 
 ```{R}
-counts<-read.csv("Sediment_Microbial_Community.csv")
+counts<-read.csv("Sediment_Microbial_Community.txt")
 ```
 
 # Data wrangling
 
+There are several tools within the tidyverse that can be used for parsing 
 
-## Prepare the data
-Combine the counts and metadata file into a DESeq2 object for differential gene expression analysis
-```{R}
-dds.data <- DESeqDataSetFromMatrix(countData=counts, 
-                                   colData=metadata, 
-                                   design=~dex, 
-                                   tidy=TRUE)
-```
-Here is the logic of this command.
-1. Create an object called `dds.data`
-2. Use the `DESeqDataSetFromMatrix` command
-3. Specify the count data `countData=counts`
-4. Specify the metadata `colData=metadata`
-5. Specify the statistical design `design=~dex` the `~` is the statistical comparison
-6. Specify the format of the data `tidy=TRUE`
 
-## Perform DESeq
-
-```{R}
-dds <- DESeq(dds.data)
-```
-
-## Extract the results
-
-```{R}
-res <- results(dds, contrast=c("dex","Normal","Three_times"))
-```
-
-## Look at the results file
-
-```{R}
-res
-```
