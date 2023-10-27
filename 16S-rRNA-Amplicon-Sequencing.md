@@ -1,9 +1,9 @@
 # Pre-class Exercise
 
 ### Download data
-Create a directory for `16S_Seq`
+Create a directory for `16S_Seq` in your desktop
 
-Download and unzip this [data directory](http://www.mothur.org/w/images/d/d6/MiSeqSOPData.zip) into the `16S_Seq` directory (You need to clear off some of the old space for this.  Best way to do this would to be to remove some of the old miniconda environments from your home directory to free up space).
+Download and unzip the data into the `16S_Seq` directory.
 
 Download the taxonomic dataset from SILVA into the `16S_Seq` directory.  
 [Taxa training set](https://zenodo.org/record/1172783/files/silva_nr_v132_train_set.fa.gz?download=1)  
