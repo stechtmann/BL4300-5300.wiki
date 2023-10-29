@@ -3,11 +3,11 @@
 ### Download data
 Create a directory for `16S_Seq` in your desktop
 
-Download and unzip the data into the `16S_Seq` directory.
+Download and unzip the [data](https://mothur.s3.us-east-2.amazonaws.com/wiki/miseqsopdata.zip) into the `16S_Seq` directory.
 
 Download the taxonomic dataset from SILVA into the `16S_Seq` directory.  
-[Taxa training set](https://zenodo.org/record/1172783/files/silva_nr_v132_train_set.fa.gz?download=1)  
-[Taxa Assignment](https://zenodo.org/record/1172783/files/silva_species_assignment_v132.fa.gz?download=1)  
+[Taxa training set](https://zenodo.org/records/4587955/files/silva_nr99_v138.1_train_set.fa.gz?download=1)  
+[Species Assignment](https://zenodo.org/records/4587955/files/silva_species_assignment_v138.1.fa.gz?download=1)  
 [SILVA License](https://zenodo.org/record/1172783/files/SILVA_LICENSE?download=1)  
 
 
@@ -33,7 +33,11 @@ BiocManager::install("phyloseq")
 Tell R where your data directory is
 ```{R}
 library(dada2)
-path <- "~/MiSeq_SOP" # CHANGE ME to the directory containing the fastq files after unzipping.
+```
+Set your working directory as the Desktop
+
+```{R}
+path <- "16S_Seq/MiSeq_SOP" # CHANGE ME to the directory containing the fastq files after unzipping.
 list.files(path)
 ```
 Make objects that point to your reads  
@@ -110,8 +114,8 @@ sum(seqtab.nochim)/sum(seqtab)
 ```
 ### Assigning Taxonomy
 ```{R}
-taxa <- assignTaxonomy(seqtab.nochim, "silva_nr_v132_train_set.fa.gz")
-taxa <- addSpecies(taxa, "silva_species_assignment_v132.fa.gz")
+taxa <- assignTaxonomy(seqtab.nochim, "~/Desktop/16S_Seq/silva_nr_v132_train_set.fa.gz")
+taxa <- addSpecies(taxa, "~/Desktop/16S_Seq/silva_species_assignment_v132.fa.gz")
 taxa.print <- taxa # Removing sequence rownames for display only
 rownames(taxa.print) <- NULL
 head(taxa.print)
