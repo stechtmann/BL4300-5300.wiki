@@ -78,12 +78,17 @@ out <- filterAndTrim(fnFs, filtFs, fnRs, filtRs, truncLen=c(240,160),
 
 ### Learning Error Rates and Correcting Error Rates
 
+The dada2 algorithm works by learning error rates and then correcting error rates prior to assigning amplicon sequence variants (ASV).  the `learnErrors` command will learn the error rates for reads. This data is used to correct error rates during ASV assignment.
+
 ```{R}
 errF <- learnErrors(filtFs)
 errR <- learnErrors(filtRs)
 plotErrors(errF, nominalQ=TRUE)
 ```
 ### Calling ASVs
+
+The dada2 algorithm works through clustering reads that are 100% identical together into groups meant to represent taxonomic groups. In order for this process to work, you need to correct errors prior to clustering.  The `dada` command is the main command in the dada2 package.
+
 ```{R}
 dadaFs <- dada(filtFs, err=errF)
 dadaRs <- dada(filtRs, err=errR)
@@ -94,16 +99,23 @@ dadaFs[[1]]
 ```
 
 ### Merging Reads
+
+Up to this point in the we have treated the forward (R1) and reverse (R2) reads separately. Since the R1 and R2 are from the same molecule we can merge these reads to assemble them into a longer segment of the 16S rRNA fragment.
+
 ```{R}
 mergers <- mergePairs(dadaFs, filtFs, dadaRs, filtRs, verbose=TRUE)
 head(mergers[[1]])
 ```
-Construct the sequence table
+### Construct the sequence table
+
 ```{R}
 seqtab <- makeSequenceTable(mergers)
 dim(seqtab)
 ```
 ### Removing Chimeras
+
+Chimeras are artefacts caused by PCR amplifying similar sequences from different organisms in the same tube of DNA. These can artificially increase the diversity that is observed and must be removed prior to downstream analyses.
+
 ```{R}
 seqtab.nochim <- removeBimeraDenovo(seqtab, method="consensus", verbose=TRUE)
 dim(seqtab.nochim)
@@ -113,18 +125,13 @@ Calculate the percentage of chimeras
 sum(seqtab.nochim)/sum(seqtab)
 ```
 ### Assigning Taxonomy
-```{R}
-taxa <- assignTaxonomy(seqtab.nochim, "16S_Seq/silva_nr_v132_train_set.fa.gz")
-taxa <- addSpecies(taxa, "16S_Seq/silva_species_assignment_v132.fa.gz")
-taxa.print <- taxa # Removing sequence rownames for display only
-rownames(taxa.print) <- NULL
-head(taxa.print)
-```
 
-### Assigning Taxonomy on the server
-This is the code for assigning taxonomy using the Techtmann lab server.  
+A this point in the pipeline, our clusters are defined by sequences. We will assign taxonomy to each ASV we will the SILVA database.
+
+
 ```{R}
-taxa <- assignTaxonomy(seqtab.nochim, "/data/home/sharedDatabases/Silva/silva_nr99_v138.1_train_set.fa.gz")
+taxa <- assignTaxonomy(seqtab.nochim, "16S_Seq/silva_nr99_v138.1_train_set.fa.gz", multithread=TRUE)
+taxa <- addSpecies(taxa, "16S_Seq/silva_species_assignment_v138.1.fa.gz")
 taxa.print <- taxa # Removing sequence rownames for display only
 rownames(taxa.print) <- NULL
 head(taxa.print)
