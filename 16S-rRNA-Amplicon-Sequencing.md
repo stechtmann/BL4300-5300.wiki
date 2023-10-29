@@ -114,8 +114,8 @@ sum(seqtab.nochim)/sum(seqtab)
 ```
 ### Assigning Taxonomy
 ```{R}
-taxa <- assignTaxonomy(seqtab.nochim, "~/Desktop/16S_Seq/silva_nr_v132_train_set.fa.gz")
-taxa <- addSpecies(taxa, "~/Desktop/16S_Seq/silva_species_assignment_v132.fa.gz")
+taxa <- assignTaxonomy(seqtab.nochim, "16S_Seq/silva_nr_v132_train_set.fa.gz")
+taxa <- addSpecies(taxa, "16S_Seq/silva_species_assignment_v132.fa.gz")
 taxa.print <- taxa # Removing sequence rownames for display only
 rownames(taxa.print) <- NULL
 head(taxa.print)
