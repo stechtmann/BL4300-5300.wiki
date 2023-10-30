@@ -37,7 +37,8 @@ This is the jumping off point for BL4300-5300
 [Assigning Function and Practical Annotation](https://github.com/stechtmann/BL4300-5300/wiki/Assigning-Function----HMM-and-Practical-Annotation-of-Prokaryotes)  
 
 ## Amplicon Data
-[Introduction to R](https://github.com/stechtmann/BL4300-5300/wiki/Introduction-to-R)    
+[Introduction to R](https://github.com/stechtmann/BL4300-5300/wiki/Introduction-to-R)  
+[16S rRNA Sequence Analysis](https://github.com/stechtmann/BL4300-5300/wiki/16S-rRNA-Amplicon-Sequencing)  
 
 # Helpful
 [Helpful Items](https://github.com/stechtmann/BL4300-5300/wiki/Helpful-Items)
