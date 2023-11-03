@@ -13,8 +13,8 @@ We're going to be working with the same dataset that was generated with dada2.
 Here are the R data files for the taxa table and the ASV table from that dataset.
 
 [Taxa file](https://github.com/stechtmann/BL4300-5300/raw/master/data/In_class/seqtab.nochim.RDS)  
-[ASV table](https://github.com/stechtmann/BL4300-5300/raw/master/data/In_class/seqtab.nochim.RDS)
-[Metadata file](https://github.com/stechtmann/BL4300-5300/raw/master/data/In_class/sampled_data.csv)
+[ASV table](https://github.com/stechtmann/BL4300-5300/raw/master/data/In_class/seqtab.nochim.RDS)  
+[Metadata file](https://github.com/stechtmann/BL4300-5300/raw/master/data/In_class/sampled_data.csv)  
 
 Download all of these files into the `16S_Seq` directory
 
@@ -153,7 +153,7 @@ ggplot(data=diff_summary, aes (x= Phylum, y = mean_Abund))+
 
 ## Explore the distribution in the full dataset
 
-Let's explore the difference across the whole dataset by creating box and whisker plot
+Let's explore the difference across the whole dataset by creating box and whisker plot. In this plot we are going to use When as our x-variable and plot abundance as our y variable. Because we have multiple phyla, ggplot will automatically draw box and whisker plots for each phylum.
 
 ```{R}
 ggplot(Bact)+
@@ -161,8 +161,8 @@ ggplot(Bact)+
 ```
 You can also layer on top of this the points
 ```{R}
-ggplot(data = diff, aes (x=spcode, y=Abund.n))+
-  geom_boxplot()+
+ggplot(Bact)+
+  geom_boxplot(aes(x=When, y=Abundance, color=Phylum))+
   geom_point()
 ```
 If you don't like the points overlaying you can plot this as a jitter
