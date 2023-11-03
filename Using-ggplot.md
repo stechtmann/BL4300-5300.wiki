@@ -156,44 +156,29 @@ ggplot(data=diff_summary, aes (x= Phylum, y = mean_Abund))+
 Let's explore the difference across the whole dataset by creating box and whisker plot. In this plot we are going to use When as our x-variable and plot abundance as our y variable. Because we have multiple phyla, ggplot will automatically draw box and whisker plots for each phylum.
 
 ```{R}
-ggplot(Bact)+
-  geom_boxplot(aes(x=When, y=Abundance, color=Phylum))
+ggplot(Bact, aes(x=Phylum, y=Abundance))+
+  geom_boxplot(aes(color=When))
 ```
-You can also layer on top of this the points
+## Use Facet
+We may also want to group plots together using the facet function. This function will split the data into separate plots based on some category in your metadata.
 ```{R}
-ggplot(Bact)+
-  geom_boxplot(aes(x=When, y=Abundance, color=Phylum))+
-  geom_point()
-```
-If you don't like the points overlaying you can plot this as a jitter
-```{R}
-ggplot(data = diff, aes (x=spcode, y=Abund.n))+
-  geom_boxplot()+
-  geom_jitter()
-```
-## Looking at correlation study.
-
-In Buzzard et al they made a plot of total biomass versus stand age to examine the relationship between the two.  Let's recreate this plot in ggplot.
-
-### Generate data
-```{R}
-age_biomass<-Buzzard_clean2%>%
-  select(age, biomass, Abund.n,basal.area)%>%
-  group_by(age)%>%
-  summarize(total_biomass=sum(biomass,na.rm = TRUE),
-            total_Abund=sum(Abund.n, na.rm = TRUE),
-            total_area=sum(basal.area, na.rm = TRUE))
+ggplot(Bact, aes(x=When, y=Abundance))+
+  geom_boxplot(aes(color=Phylum))+
+  facet_grid(~Genus)
 ```
 
-### Plot a point plot of age versus 
+This shows us a big overview of the genera and how they differ between early and late. We can see from this that there are a couple genera that have different distributions between early and late.
+
+We can extract those genera
 
 ```{R}
-ggplot(data = age_biomass, aes(x=age, y= total_biomass))+
-  geom_point()
+Bact_high<-Bact%>%
+  filter(Genus=="Lachnospiraceae NK4A136 group"|Genus=="Turicibacter")
 ```
 
-### Add some more detail by including area and abundance in the data.
+We can then plot those two genera
 ```{R}
-ggplot(data = age_biomass, aes(x=age, y= total_biomass))+
-  geom_point(aes(color=total_area, size=total_Abund))
+ggplot(Bact_high, aes(x=When, y=Abundance))+
+  geom_boxplot(aes(color=Phylum))+
+  facet_grid(~Genus)
 ```
