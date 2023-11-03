@@ -12,7 +12,7 @@ geom()
 We're going to be working with the same dataset that was generated with dada2.  
 Here are the R data files for the taxa table and the ASV table from that dataset.
 
-[Taxa file](https://github.com/stechtmann/BL4300-5300/raw/master/data/In_class/seqtab.nochim.RDS)  
+[Taxa file](https://github.com/stechtmann/BL4300-5300/raw/master/data/In_class/taxa.RDS)  
 [ASV table](https://github.com/stechtmann/BL4300-5300/raw/master/data/In_class/seqtab.nochim.RDS)  
 [Metadata file](https://github.com/stechtmann/BL4300-5300/raw/master/data/In_class/sampled_data.csv)  
 
