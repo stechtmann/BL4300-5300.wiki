@@ -18,6 +18,13 @@ Here are the R data files for the taxa table and the ASV table from that dataset
 
 Download all of these files into the `16S_Seq` directory
 
+### Install packages
+if (!requireNamespace("BiocManager", quietly = TRUE))
+  install.packages("BiocManager")
+BiocManager::install("dada2")
+BiocManager::install("phyloseq")
+BiocManager::install("tidyverse")
+
 ### Open your libraries
 ```{R}
 library(tidyverse)
@@ -181,4 +188,32 @@ We can then plot those two genera
 ggplot(Bact_high, aes(x=When, y=Abundance))+
   geom_boxplot(aes(color=Phylum))+
   facet_grid(~Genus)
+```
+# Diversity analysis
+
+## Alpha Diversity
+
+```{R}
+plot_richness(ps, x="When", color="When", measures=c("Observed", "Shannon"))+
+  geom_boxplot()+
+  geom_point(size=4)
+```
+
+## Beta diversity
+
+### Prepare dataset for diversity analysis - rarifying
+
+```{R}
+ps.rarefied = rarefy_even_depth(ps, rngseed=1, sample.size=0.9*min(sample_sums(ps)), replace=F)
+```
+
+### Performan an ordination
+```{R}
+GP.ord <- ordinate(ps.rarefied, "NMDS", "bray")
+```
+
+### Plot ordination
+```{R}
+plot_ordination(ps.rarefied, GP.ord, type="samples", color="When", shape="When")+
+  geom_point(size=4)
 ```
