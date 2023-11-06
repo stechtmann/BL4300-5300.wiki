@@ -19,11 +19,13 @@ Here are the R data files for the taxa table and the ASV table from that dataset
 Download all of these files into the `16S_Seq` directory
 
 ### Install packages
+```{R}
 if (!requireNamespace("BiocManager", quietly = TRUE))
   install.packages("BiocManager")
 BiocManager::install("dada2")
 BiocManager::install("phyloseq")
 BiocManager::install("tidyverse")
+```
 
 ### Open your libraries
 ```{R}
