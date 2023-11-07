@@ -99,6 +99,64 @@ Now that we have our phyloseq object we are going to summarize our data based on
 
 in order to test these hypotheses we need to wrangle our data into form that can be used for data visualization.
 
+# Diversity analysis
+
+## Alpha Diversity
+
+Alpha diversity is a measure of how many different types of organisms there are in a sample. This can often be divided into measures of Richness and Evenness.
+
+1. Richness - the number of species per sample.  The more species the ”richer” the sample.  
+1. Evenness - the measure of the relative abundance of the species make up the assemblage.  
+
+There are several measures of diversity that are often used in ecology. Two of the most common diversity measures are observed species and Shannon diversity. Observed species is a measure of richness and is just counting the number of unique species in a sample. With our dataset, this is a measure of the number of ASVs in the dataset. Shannon diversity takes into account both richness and evenness. [Diversity indices](https://en.wikipedia.org/wiki/Diversity_index).  
+
+We are going to use the `plot_richness` command to make a plot of the Observed ASV and Shannon diversity for these samples. In this example we are layering multiple things on the plot.  
+1. We are going to make a plot where the x axis is the category of when a sample was collected ("Early" or "Late").  
+1. We are going to plot the measures as our y axis.  
+1. In this case we are going to make a boxplot.  
+1. We will have points overlain on top of the plot.  
+1. We are going to create facets for each diversity metric.  
+```{R}
+plot_richness(ps, x="When", color="When", measures=c("Observed", "Shannon"))+
+  geom_boxplot()+
+  geom_point(size=4)
+```
+
+## Beta diversity
+
+Beta diversity is a comparison of the composition of the microbial community between two different samples. In order to determine beta diversity we will create a distance/dissimilarity matrix. This is a matrix that compares the overall composition between each sample in our dataset. There are multiple measures for distance between samples that are often used. [Bray Curtis](https://en.wikipedia.org/wiki/Bray%E2%80%93Curtis_dissimilarity) is a commonly used dissimilarity measure for microbial community. This distance matrix is then used to create an ordination plot that can visually demonstrate similiarites or differences between communities. These plots represent each sample as a point on a plot. The proximity of each point to each other is a measure of how similar the overall community composition is. So samples with similar community composition will cluster close to each other on the plot. 
+
+Sequencing depth is a major factor that can affect beta diversity measures. We will therefore first normalize the data using rarifying.
+
+### Prepare dataset for diversity analysis - rarifying
+
+In rarifying each sample is randomly sampled to a specific depth. This allows for communities to be normalized to the same depth. Often this depth is chosen to be the minimum sampling depth. Since this is a random process a random number generator is used. Therefore you can obtain slightly different tables each time this command is run. To ensure reproducibility the seed for the random number generator `rngseed` is defined. This will ensure each time the command is run the table will be the same.
+
+```{R}
+ps.rarefied = rarefy_even_depth(ps, rngseed=1, sample.size=min(sample_sums(ps)), replace=F)
+```
+
+### Performan an ordination
+
+There are multiple types of ordination that can be used to represent beta diversity. The two that are most commonly [ordinations](https://en.wikipedia.org/wiki/Multidimensional_scaling#Types) used are non-metric multidimensional scaling (NMDS) or Principal Coordinate Analysis (PCoA).
+
+The first command is to generate the ordination where you specify the type of ordination and distance/dissimilarity metric.
+```{R}
+GP.ord <- ordinate(ps.rarefied, "NMDS", "bray")
+```
+
+
+### Plot ordination
+The next command is to plot the ordination. This allows you to layer aesthetics on the plot.
+
+```{R}
+plot_ordination(ps.rarefied, GP.ord, type="samples", color="When", shape="When")+
+  geom_point(size=4)
+```
+
+
+
+
 ### Summarize data at the level of Genus
 ```{R}
 genusabundance <- ps %>%
@@ -190,32 +248,4 @@ We can then plot those two genera
 ggplot(Bact_high, aes(x=When, y=Abundance))+
   geom_boxplot(aes(color=Phylum))+
   facet_grid(~Genus)
-```
-# Diversity analysis
-
-## Alpha Diversity
-
-```{R}
-plot_richness(ps, x="When", color="When", measures=c("Observed", "Shannon"))+
-  geom_boxplot()+
-  geom_point(size=4)
-```
-
-## Beta diversity
-
-### Prepare dataset for diversity analysis - rarifying
-
-```{R}
-ps.rarefied = rarefy_even_depth(ps, rngseed=1, sample.size=0.9*min(sample_sums(ps)), replace=F)
-```
-
-### Performan an ordination
-```{R}
-GP.ord <- ordinate(ps.rarefied, "NMDS", "bray")
-```
-
-### Plot ordination
-```{R}
-plot_ordination(ps.rarefied, GP.ord, type="samples", color="When", shape="When")+
-  geom_point(size=4)
 ```
