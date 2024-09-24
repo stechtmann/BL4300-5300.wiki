@@ -102,3 +102,20 @@ grep 's__' profiled_metagenome.txt | grep -v 't__' | cut -f1,3
 `grep 's__' profiled_metagenome.txt` - Find every line that includes `s__`.  
 `grep -v t__` - `-v` means only include lines that do not have the search term `t__`.  
 `cut -f1,3` - keep fields 1 and 3.  
+
+
+## Kraken2
+
+Kraken2 is a program similar to metphlan, but is faster and only uses kmer content
+
+```{BASH}
+kraken2 --use-names --threads 4 --db /data/home/sharedDatabases/kraken_db/Plus_all_db/ --report QeS1_kraken_report.txt --gzip-compressed --paired QeS1_clean_R1.fastq.gz QeS1_clean_R2.fastq.gz > QeS1_kraken2_report_fungi
+```
+This command will use paired end data as input and the all taxa database
+
+
+```{BASH}
+bracken -d /data/home/sharedDatabases/kraken_db/Plus_all_db/ -i QeS1_kraken_report_fungi.txt -l S -o QeS1_kraken2_report_fungi.bracken_species.txt 
+```
+This command will summarize the kraken output at the species level to change the level that you're summarizing at, change the `-l` command
+`-l G` will summarize at genus `-l C` will summarize at class level.
