@@ -46,6 +46,12 @@ phyloFlash.pl -lib TEST -dbhome /data/home/sharedDatabases/phyloflash/138.1 -rea
 `-read2 ../../Metagenome_R2_trimmed.fastq.gz` - Location of read 2. 
 ` -almosteverything` - Performs that major analyses in phyloflash 
 
+## Interleaved
+```{BASH}
+phyloFlash.pl -lib TEST -dbhome /data/home/sharedDatabases/phyloflash/138.1 -read1 Interlaved.fastq.gz -interleaved -almosteverything
+```
+
+
 Use WinSCP or equivalent to transfer the .html file to your computer and open up the file to observe the output information.
 
 ### Download the files here.
