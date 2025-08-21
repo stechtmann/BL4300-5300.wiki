@@ -4,9 +4,7 @@ This is the jumping off point for BL4300-5300
 
 # Syllabus
 [Syllabus and Canvas Page](https://mtu.instructure.com/courses/1381089)  
-[Weekly Assignments](https://github.com/stechtmann/BL4300-5300/wiki/Weekly-Assignments)  
-[First Day Questions](https://docs.google.com/forms/d/e/1FAIpQLSfw_G4wfgbuM7qlu_t75YlXIWM0xAIDkaGWnop5jZ_bWxvlUw/viewform)  
-[Early Term Survey]()  
+
 # Projects
 [Topic of Choice](https://github.com/stechtmann/BL4300-5300/wiki/Topic-of-Choice-Project)  
 [Install Packages](https://github.com/stechtmann/BL4300-5300/wiki/Installing-packages)
